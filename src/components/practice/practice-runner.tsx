@@ -2,7 +2,7 @@
 
 import { useMemo, useState, useTransition } from "react";
 import { submitPractice } from "@/modules/practice/actions";
-import { TFNI_OPTIONS, type ItemFeedback, type Multi, type PracticeGroup, type PracticeItem, type PracticeResult } from "@/modules/practice/types";
+import { REVEAL_AFTER_ATTEMPTS, TFNI_OPTIONS, type ItemFeedback, type Multi, type PracticeGroup, type PracticeItem, type PracticeResult } from "@/modules/practice/types";
 import { AudioPlayer } from "./audio-player";
 
 export type RunnerText = {
@@ -24,7 +24,14 @@ export type RunnerText = {
   practiceMode: string;
   examMode: string;
   modeHint: string;
+  attempt: string;
+  hiddenNote: string;
+  fixAnswers: string;
+  revealedNote: string;
+  startOver: string;
 };
+
+const fill = (tpl: string, v: Record<string, string | number>) => tpl.replace(/\{(\w+)\}/g, (_, k) => String(v[k] ?? ""));
 
 function pick(m: Multi | null | undefined, lang: string): string {
   if (!m) return "";
@@ -46,12 +53,15 @@ function Passage({ text }: { text: string }) {
 export function PracticeRunner({
   group,
   explanationLang,
+  previousAttempts = 0,
   t,
 }: {
   group: PracticeGroup;
   /** Interface language (reserved for future use). */
   lang?: string;
   explanationLang: "uz" | "ru" | "en";
+  /** Completed attempts at this set before the page was opened. */
+  previousAttempts?: number;
   t: RunnerText;
 }) {
   const [answers, setAnswers] = useState<Record<string, string>>({});
@@ -61,6 +71,9 @@ export function PracticeRunner({
   const [startedAt, setStartedAt] = useState(() => new Date().toISOString());
   const [examMode, setExamMode] = useState(true);
   const [pending, startTransition] = useTransition();
+  const [attemptsDone, setAttemptsDone] = useState(previousAttempts);
+  /** Right/wrong marks from the last check, kept while the student fixes answers (attempts 1–2). */
+  const [marks, setMarks] = useState<Record<string, boolean> | null>(null);
   const s = group.stimulus;
   const done = result !== null;
 
@@ -74,16 +87,29 @@ export function PracticeRunner({
       if ("error" in r) setError(t.error);
       else {
         setResult(r);
+        setAttemptsDone(r.attempt);
         window.scrollTo({ top: 0, behavior: "smooth" });
       }
     });
   }
 
-  function reset() {
-    setAnswers({});
+  /** Attempts 1–2: keep the answers and the red/green marks so the student can fix the wrong ones. */
+  function fixAnswers() {
+    if (!result) return;
+    setMarks(Object.fromEntries(Object.entries(result.feedback).map(([id, f]) => [id, f.correct])));
     setResult(null);
     setStartedAt(new Date().toISOString());
   }
+
+  /** After the answers were shown: a clean new attempt. */
+  function reset() {
+    setAnswers({});
+    setMarks(null);
+    setResult(null);
+    setStartedAt(new Date().toISOString());
+  }
+
+  const nextAttempt = attemptsDone + 1;
 
   const onlyLetters = s.options?.every((o) => o.text.trim() === o.key) ?? false;
   const sectionFor = (n: number) => s.sections?.find((sec) => sec.from === n);
@@ -99,18 +125,28 @@ export function PracticeRunner({
             </span>
             <span className="text-muted"> / {result.max}</span>
           </p>
+          <p className="mt-1 text-sm text-muted">{fill(t.attempt, { n: result.attempt, max: REVEAL_AFTER_ATTEMPTS })}</p>
+          <p className={`mt-3 rounded-xl px-4 py-2.5 text-sm ${result.revealed ? "bg-mint-50 text-ink" : "bg-brand-50 text-brand-700"}`}>
+            {result.revealed ? t.revealedNote : fill(t.hiddenNote, { max: REVEAL_AFTER_ATTEMPTS })}
+          </p>
           <div className="mt-4 flex flex-wrap items-center gap-3">
-            <button onClick={reset} className="rounded-xl border border-line bg-white px-4 py-2 text-sm font-semibold hover:bg-brand-50">
-              {t.tryAgain}
-            </button>
-            <label className="flex items-center gap-2 text-sm text-muted">
+            {result.revealed ? (
+              <button onClick={reset} className="rounded-xl border border-line bg-white px-4 py-2 text-sm font-semibold hover:bg-brand-50">
+                {t.startOver}
+              </button>
+            ) : (
+              <button onClick={fixAnswers} className="rounded-xl bg-brand-600 px-4 py-2 text-sm font-semibold text-white hover:bg-brand-700">
+                {t.fixAnswers}
+              </button>
+            )}
+            {result.revealed && <label className="flex items-center gap-2 text-sm text-muted">
               {t.explainIn}
               <select value={explLang} onChange={(e) => setExplLang(e.target.value as "uz" | "ru" | "en")} className="rounded-lg border border-line px-2 py-1 text-sm">
                 <option value="uz">O‘zbekcha</option>
                 <option value="ru">Русский</option>
                 <option value="en">English</option>
               </select>
-            </label>
+            </label>}
           </div>
         </div>
       )}
@@ -220,6 +256,7 @@ export function PracticeRunner({
                   value={answers[item.id] ?? ""}
                   onChange={(v) => set(item.id, v)}
                   feedback={result?.feedback[item.id]}
+                  mark={marks?.[item.id]}
                   explLang={explLang}
                   t={t}
                 />
@@ -233,6 +270,9 @@ export function PracticeRunner({
               <div className="flex items-center justify-between gap-3">
                 <span className="text-sm text-muted">
                   {t.answered}: {answeredCount} / {group.items.length}
+                  {nextAttempt <= REVEAL_AFTER_ATTEMPTS && (
+                    <span className="ml-3">{fill(t.attempt, { n: nextAttempt, max: REVEAL_AFTER_ATTEMPTS })}</span>
+                  )}
                 </span>
                 <button
                   onClick={submit}
@@ -258,6 +298,7 @@ function Question({
   value,
   onChange,
   feedback,
+  mark,
   explLang: el,
   t: tt,
 }: {
@@ -267,10 +308,13 @@ function Question({
   value: string;
   onChange: (v: string) => void;
   feedback?: ItemFeedback;
+  /** right/wrong from the previous check while the student fixes answers */
+  mark?: boolean;
   explLang: "uz" | "ru" | "en";
   t: RunnerText;
 }) {
-  const border = feedback ? (feedback.correct ? "border-mint-600 bg-mint-50/40" : "border-danger-600 bg-danger-50/40") : "border-line bg-white";
+  const ok = feedback ? feedback.correct : mark;
+  const border = ok === true ? "border-mint-600 bg-mint-50/40" : ok === false ? "border-danger-600 bg-danger-50/40" : "border-line bg-white";
   const options =
     item.task_type === "tfni" ? TFNI_OPTIONS : item.task_type === "mcq" || item.task_type === "choose_reply" ? (item.options ?? []) : null;
   const name = `q-${item.id}`;
@@ -337,7 +381,11 @@ function Question({
             />
           )}
 
-          {feedback && (
+          {feedback && feedback.correctAnswer === null && feedback.reason === "word_limit" && (
+            <p className="text-xs text-danger-600">{tt.wordLimit}</p>
+          )}
+
+          {feedback && feedback.correctAnswer !== null && (
             <div className="space-y-1 border-t border-line pt-2 text-sm">
               {!feedback.correct && (
                 <p>

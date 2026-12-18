@@ -218,6 +218,11 @@
     "practiceMode": "Mashq rejimi",
     "examMode": "Imtihon rejimi",
     "modeHint": "Imtihon rejimi: yozuv haqiqiy imtihondagidek ikki marta eshittiriladi.",
-    "label": "CEFR75.uz original amaliy materiali"
+    "label": "CEFR75.uz original amaliy materiali",
+    "attempt": "Urinish: {n} / {max}",
+    "hiddenNote": "Noto‘g‘ri javoblar qizil bilan belgilangan. Ularni tuzating va yana tekshiring. To‘g‘ri javoblar va tushuntirishlar {max}-urinishdan keyin ko‘rsatiladi.",
+    "fixAnswers": "Javoblarni tuzatish",
+    "revealedNote": "To‘g‘ri javoblar va tushuntirishlar ochildi.",
+    "startOver": "Boshidan boshlash"
   }
 }

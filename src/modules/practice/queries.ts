@@ -81,3 +81,15 @@ export async function myBestScores(studentId: string) {
   }
   return best;
 }
+
+/** Completed attempts by this student at one set (own rows only, via RLS). */
+export async function myAttemptCount(studentId: string, groupId: string): Promise<number> {
+  const supabase = await createClient();
+  const { count } = await supabase
+    .from("exercise_attempts")
+    .select("id", { count: "exact", head: true })
+    .eq("student_id", studentId)
+    .eq("item_group_id", groupId)
+    .not("completed_at", "is", null);
+  return count ?? 0;
+}

@@ -5,7 +5,7 @@ import { createClient } from "@/lib/supabase/server";
 import { createAdminClient } from "@/lib/supabase/admin";
 import { getSessionProfile } from "@/modules/auth/session";
 import { scoreAll, type ItemKey, type TaskType } from "./marking";
-import type { ItemFeedback, PracticeResult } from "./types";
+import { REVEAL_AFTER_ATTEMPTS, type ItemFeedback, type PracticeResult } from "./types";
 
 const input = z.object({
   groupId: z.uuid(),
@@ -51,6 +51,17 @@ export async function submitPractice(raw: unknown): Promise<PracticeResult | { e
 
   const { results, score, max } = scoreAll(items, answers, keys);
 
+  // Attempts 1 and 2: only right/wrong marks. From attempt 3: correct answers, explanations, transcript.
+  // Decided here on the server, so hidden answers never reach the browser early.
+  const { count: previous } = await admin
+    .from("exercise_attempts")
+    .select("id", { count: "exact", head: true })
+    .eq("item_group_id", groupId)
+    .eq("student_id", profile.id)
+    .not("completed_at", "is", null);
+  const attempt = (previous ?? 0) + 1;
+  const revealed = attempt >= REVEAL_AFTER_ATTEMPTS;
+
   const feedback: Record<string, ItemFeedback> = {};
   for (const item of items) {
     const key = keys[item.id];
@@ -61,8 +72,8 @@ export async function submitPractice(raw: unknown): Promise<PracticeResult | { e
     feedback[item.id] = {
       ...results[item.id],
       given: answers[item.id] ?? "",
-      correctAnswer,
-      explanation: explanations[item.id] ?? null,
+      correctAnswer: revealed ? correctAnswer : null,
+      explanation: revealed ? (explanations[item.id] ?? null) : null,
     };
   }
 
@@ -102,5 +113,12 @@ export async function submitPractice(raw: unknown): Promise<PracticeResult | { e
     duration_seconds: durationSeconds,
   });
 
-  return { score, max, feedback, transcript: group.skill === "listening" ? group.transcript : null };
+  return {
+    score,
+    max,
+    feedback,
+    transcript: revealed && group.skill === "listening" ? group.transcript : null,
+    attempt,
+    revealed,
+  };
 }

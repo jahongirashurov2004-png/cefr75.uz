@@ -218,6 +218,11 @@
     "practiceMode": "Practice mode",
     "examMode": "Exam mode",
     "modeHint": "Exam mode: the recording plays twice, like the real exam.",
-    "label": "CEFR75.uz original practice material"
+    "label": "CEFR75.uz original practice material",
+    "attempt": "Attempt: {n} / {max}",
+    "hiddenNote": "Wrong answers are marked in red. Fix them and check again. The correct answers and explanations appear after attempt {max}.",
+    "fixAnswers": "Fix my answers",
+    "revealedNote": "The correct answers and explanations are now shown.",
+    "startOver": "Start again"
   }
 }

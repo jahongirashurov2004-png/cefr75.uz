@@ -4,7 +4,7 @@ import { z } from "zod";
 import { hasLocale } from "@/i18n/config";
 import { getDictionary } from "@/i18n/get-dictionary";
 import { getSessionProfile } from "@/modules/auth/session";
-import { getPracticeGroup } from "@/modules/practice/queries";
+import { getPracticeGroup, myAttemptCount } from "@/modules/practice/queries";
 import { PART_NAMES } from "@/modules/practice/types";
 import { Badge } from "@/components/ui";
 import { PracticeRunner } from "@/components/practice/practice-runner";
@@ -14,6 +14,7 @@ export default async function PracticeSetPage({ params }: PageProps<"/[lang]/pra
   if (!hasLocale(lang) || !z.uuid().safeParse(id).success) notFound();
   const [dict, profile, group] = await Promise.all([getDictionary(lang), getSessionProfile(), getPracticeGroup(id)]);
   if (!group || !profile) notFound();
+  const previousAttempts = await myAttemptCount(profile.id, group.id);
   const instr = group.instructions as Record<string, string> | null;
 
   return (
@@ -30,7 +31,7 @@ export default async function PracticeSetPage({ params }: PageProps<"/[lang]/pra
         </div>
         {instr?.en && <p className="mt-4 rounded-xl border border-brand-100 bg-brand-50 px-4 py-3 text-sm font-medium text-brand-700">{instr.en}</p>}
       </div>
-      <PracticeRunner group={group} lang={lang} explanationLang={lang === "ru" ? "ru" : lang === "en" ? "en" : "uz"} t={dict.practice} />
+      <PracticeRunner group={group} lang={lang} explanationLang={lang === "ru" ? "ru" : lang === "en" ? "en" : "uz"} previousAttempts={previousAttempts} t={dict.practice} />
     </div>
   );
 }

@@ -43,11 +43,15 @@ export type PracticeGroup = {
   items: PracticeItem[];
 };
 
+/** Correct answers, explanations and transcripts are revealed only from this attempt on (per student, per set). */
+export const REVEAL_AFTER_ATTEMPTS = 3;
+
 export type ItemFeedback = {
   correct: boolean;
   reason?: "empty" | "word_limit";
   given: string;
-  correctAnswer: string;
+  /** null until the answers are revealed */
+  correctAnswer: string | null;
   explanation: Multi | null;
 };
 
@@ -56,6 +60,10 @@ export type PracticeResult = {
   max: number;
   feedback: Record<string, ItemFeedback>;
   transcript: string | null;
+  /** Which attempt this was (1, 2, 3 …) */
+  attempt: number;
+  /** true once correct answers, explanations and the transcript are included */
+  revealed: boolean;
 };
 
 export const TFNI_OPTIONS: OptionDef[] = [
