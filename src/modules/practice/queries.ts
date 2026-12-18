@@ -10,6 +10,8 @@ async function signedUrl(assetId: string | null): Promise<string | null> {
   const admin = createAdminClient();
   const { data: asset } = await admin.from("media_assets").select("bucket, path").eq("id", assetId).maybeSingle();
   if (!asset) return null;
+  // Files shipped with the site (public/…) are served directly; everything else via a short-lived signed URL.
+  if (asset.bucket === "public") return asset.path;
   const { data } = await admin.storage.from(asset.bucket ?? MEDIA_BUCKET).createSignedUrl(asset.path, 60 * 60 * 3);
   return data?.signedUrl ?? null;
 }

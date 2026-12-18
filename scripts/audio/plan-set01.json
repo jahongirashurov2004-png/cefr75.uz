@@ -1,0 +1,285 @@
+{
+ "batches": {
+  "NAR": [
+   "Question one.",
+   "Question two.",
+   "Question three.",
+   "Question four.",
+   "Question five.",
+   "Question six.",
+   "Question seven.",
+   "Question eight.",
+   "Speaker one.",
+   "Speaker two.",
+   "Speaker three.",
+   "Speaker four.",
+   "Extract one.",
+   "Extract two.",
+   "Extract three."
+  ],
+  "ROGER": [
+   "Would you mind if I opened the window?",
+   "Welcome to Navruz Park. Let me explain where everything is. You're standing at the main entrance, at the bottom of the map. Immediately on your right as you come in is the bicycle hire, so if you'd like to explore the park on two wheels, that's the place to start. Now, follow the main path north, towards the lake. About halfway along, on the left-hand side, you'll see the children's playground. It's next to the big oak tree. Opposite the playground, on the other side of the path, there's a small building that used to be the toilets, but it's only a storage room now. The new toilets are further on. When you reach the lake, turn left. The café is on the western side of the lake, so you can sit outside and watch the water. If you keep walking round the lake to the far side, the northern shore, you'll find the open-air theatre, where we have concerts every Saturday. And the new toilets? They're on the eastern side of the lake, directly opposite the café.",
+   "Is there a problem? He reads every evening.",
+   "So what do you suggest?"
+  ],
+  "SARAH": [
+   "How long have you been learning English?",
+   "The nurse said I should wait here until my name is called. They want to check my blood pressure again before I see the doctor, so it might be a while. Could you pick up the kids from school if I'm late?",
+   "Thanks for coming in, Mr Rahimov. I wanted to talk to you about Jasur's reading.",
+   "That's exactly it. He reads a lot, but always the same kind of thing – football magazines. His vocabulary is good, but in exams he struggles with longer, more academic texts.",
+   "I'm not asking him to stop reading about football. But perhaps once a week he could read a newspaper article about science or history, and tell you about it at dinner."
+  ],
+  "CHARLIE": [
+   "Shall we get a taxi or take the metro?",
+   "Right, I've checked in my suitcase, but they say the gate won't open for another forty minutes. Apparently there's fog at the other end, so we might not take off on time. I'll grab a coffee and keep an eye on the screens.",
+   "Today I'm talking to Nodira, who keeps bees in the Fergana Valley. Nodira, how did you start?",
+   "Is it difficult work?"
+  ],
+  "LILY": [
+   "I'm afraid I've lost the tickets.",
+   "Good morning, everyone, and welcome to the information session for the Silk Road Summer Camp. I'm Diana, and I'm the camp coordinator. Let me give you the key details. The camp takes place in the mountains near Chimgan, and it lasts for twelve days, from the third to the fourteenth of July. Students sleep in wooden cabins, with six people in each cabin. Every morning there are English classes from nine until half past twelve. On Wednesday evenings we have a talent show, which is always very popular – last year a group of students performed a whole play in English! In the afternoons you can choose an activity: hiking, photography or volleyball. The price is three million two hundred thousand sum, and that includes all meals and transport from Tashkent. Please don't bring expensive electronics. Honestly, the only thing you really need is a good pair of boots. To book a place, fill in the form on our website and pay a deposit by the thirtieth of May. Right, are there any questions?"
+  ],
+  "ERIC": [
+   "Could you tell me where the library is?",
+   "Excuse me, could you keep your voice down? I'm trying to finish this essay. And by the way, you can't take those reference books home – they have to stay on this floor. You could photocopy the pages you need, though.",
+   "Good afternoon. Today's lecture is about one of the most important inventions in history: paper. Most historians agree that paper was first made in China, around two thousand years ago. Early Chinese paper was made from the bark of trees, old fishing nets and pieces of cloth, which were soaked in water and beaten into a pulp. For several centuries, the technique was kept secret. It reached Central Asia in the eighth century, and Samarkand soon became famous for producing paper of very high quality. Samarkand paper was smooth and strong, and it was valued by scholars across the Islamic world. From there, papermaking spread to Baghdad, and later to Europe. In Europe, paper was at first considered less durable than parchment, which was made from animal skin. But paper had one great advantage: it was much cheaper. So when printing was invented in the fifteenth century, books became available to far more people than ever before."
+  ],
+  "MATILDA": [
+   "Congratulations on passing your exam!",
+   "Can you believe it? Twenty thousand people, and we've ended up right behind the goal! If our team scores in this half, we'll have the best view in the place. Pass me the scarf, would you? It's getting cold.",
+   "Actually, it was an accident. My neighbour was moving to the city and couldn't take his hives with him. He asked me to look after them for one summer – and I never gave them back!",
+   "Physically, not really. The hardest part is the weather. If spring is too cold, the flowers come late and the bees have nothing to eat. Last year I had to feed them sugar water for almost a month."
+  ],
+  "WILL": [
+   "Do you fancy coming to the cinema tonight?",
+   "Almost. I've done the slides on the history of the Silk Road, but I'm still not happy with the ending.",
+   "It just stops. I think we need a question for the audience at the end – something to make them think.",
+   "True. I'll cut the two slides about trade routes, then. They repeat what Aziz says anyway."
+  ],
+  "JESSICA": [
+   "What's the weather going to be like tomorrow?",
+   "Have you finished your part of the presentation, Tom?",
+   "What's wrong with it?",
+   "Good idea. But remember, Professor Karimova said we only have ten minutes. Last time our group went over the time and lost marks."
+  ]
+ },
+ "plan": [
+  {
+   "slug": "l1-everyday-replies",
+   "part": "L1",
+   "seq": [
+    [
+     "NAR",
+     1
+    ],
+    [
+     "ROGER",
+     1
+    ],
+    [
+     "NAR",
+     2
+    ],
+    [
+     "SARAH",
+     1
+    ],
+    [
+     "NAR",
+     3
+    ],
+    [
+     "CHARLIE",
+     1
+    ],
+    [
+     "NAR",
+     4
+    ],
+    [
+     "LILY",
+     1
+    ],
+    [
+     "NAR",
+     5
+    ],
+    [
+     "ERIC",
+     1
+    ],
+    [
+     "NAR",
+     6
+    ],
+    [
+     "MATILDA",
+     1
+    ],
+    [
+     "NAR",
+     7
+    ],
+    [
+     "WILL",
+     1
+    ],
+    [
+     "NAR",
+     8
+    ],
+    [
+     "JESSICA",
+     1
+    ]
+   ]
+  },
+  {
+   "slug": "l2-summer-camp",
+   "part": "L2",
+   "seq": [
+    [
+     "LILY",
+     2
+    ]
+   ]
+  },
+  {
+   "slug": "l3-where-are-they",
+   "part": "L3",
+   "seq": [
+    [
+     "NAR",
+     9
+    ],
+    [
+     "CHARLIE",
+     2
+    ],
+    [
+     "NAR",
+     10
+    ],
+    [
+     "SARAH",
+     2
+    ],
+    [
+     "NAR",
+     11
+    ],
+    [
+     "ERIC",
+     2
+    ],
+    [
+     "NAR",
+     12
+    ],
+    [
+     "MATILDA",
+     2
+    ]
+   ]
+  },
+  {
+   "slug": "l4-navruz-park",
+   "part": "L4",
+   "seq": [
+    [
+     "ROGER",
+     2
+    ]
+   ]
+  },
+  {
+   "slug": "l5-three-extracts",
+   "part": "L5",
+   "seq": [
+    [
+     "NAR",
+     13
+    ],
+    [
+     "JESSICA",
+     2
+    ],
+    [
+     "WILL",
+     2
+    ],
+    [
+     "JESSICA",
+     3
+    ],
+    [
+     "WILL",
+     3
+    ],
+    [
+     "JESSICA",
+     4
+    ],
+    [
+     "WILL",
+     4
+    ],
+    [
+     "NAR",
+     14
+    ],
+    [
+     "CHARLIE",
+     3
+    ],
+    [
+     "MATILDA",
+     3
+    ],
+    [
+     "CHARLIE",
+     4
+    ],
+    [
+     "MATILDA",
+     4
+    ],
+    [
+     "NAR",
+     15
+    ],
+    [
+     "SARAH",
+     3
+    ],
+    [
+     "ROGER",
+     3
+    ],
+    [
+     "SARAH",
+     4
+    ],
+    [
+     "ROGER",
+     4
+    ],
+    [
+     "SARAH",
+     5
+    ]
+   ]
+  },
+  {
+   "slug": "l6-history-of-paper",
+   "part": "L6",
+   "seq": [
+    [
+     "ERIC",
+     3
+    ]
+   ]
+  }
+ ]
+}
