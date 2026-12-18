@@ -85,7 +85,8 @@
       "guardianRequired": "16 yoshgacha bo‘lgan o‘quvchilar uchun ota-ona/vasiy pochtasi shart.",
       "guardianSameEmail": "Ota-ona/vasiy pochtasi sizning pochtangizdan farq qilishi kerak.",
       "consentRequired": "Iltimos, ma’lumotlarni qayta ishlashga rozilik bering.",
-      "rateLimited": "Urinishlar juda ko‘p. Bir necha daqiqa kutib, qaytadan urinib ko‘ring."
+      "rateLimited": "Urinishlar juda ko‘p. Bir necha daqiqa kutib, qaytadan urinib ko‘ring.",
+      "emailLimit": "Pochta xizmatimiz soatlik limitga yetdi (sinov rejimi). Iltimos, taxminan bir soatdan keyin qayta urinib ko‘ring."
     }
   },
   "pending": {

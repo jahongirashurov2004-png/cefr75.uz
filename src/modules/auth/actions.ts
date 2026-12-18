@@ -22,6 +22,7 @@ function authErrorKey(message: string | undefined): string {
   if (m.includes("invalid login")) return "invalidCredentials";
   if (m.includes("not confirmed")) return "emailNotConfirmed";
   if (m.includes("already registered") || m.includes("already exists")) return "userExists";
+  if (m.includes("email rate limit") || m.includes("over_email_send_rate_limit")) return "emailLimit";
   if (m.includes("password")) return "weakPassword";
   if (m.includes("rate") || m.includes("too many")) return "rateLimited";
   if (m.includes("email")) return "invalidEmail";
@@ -134,7 +135,8 @@ export async function requestPasswordReset(_: FormState, fd: FormData): Promise<
     redirectTo: `${origin}/auth/callback?next=/${lang}/reset-password`,
   });
   // Same answer whether or not the account exists (no account enumeration).
-  if (error && authErrorKey(error.message) === "rateLimited") return { error: "rateLimited" };
+  const key = error ? authErrorKey(error.message) : null;
+  if (key === "rateLimited" || key === "emailLimit") return { error: key };
   return { ok: true };
 }
 

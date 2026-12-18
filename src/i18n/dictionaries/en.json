@@ -85,7 +85,8 @@
       "guardianRequired": "A parent/guardian email is required for students under 16.",
       "guardianSameEmail": "The parent/guardian email must be different from yours.",
       "consentRequired": "Please accept the data processing consent.",
-      "rateLimited": "Too many attempts. Please wait a few minutes and try again."
+      "rateLimited": "Too many attempts. Please wait a few minutes and try again.",
+      "emailLimit": "Our email service has reached its hourly limit (test mode). Please try again in about an hour."
     }
   },
   "pending": {
