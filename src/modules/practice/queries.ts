@@ -1,0 +1,77 @@
+import "server-only";
+import { createClient } from "@/lib/supabase/server";
+import { createAdminClient } from "@/lib/supabase/admin";
+import type { PracticeGroup } from "./types";
+
+const MEDIA_BUCKET = "media";
+
+async function signedUrl(assetId: string | null): Promise<string | null> {
+  if (!assetId) return null;
+  const admin = createAdminClient();
+  const { data: asset } = await admin.from("media_assets").select("bucket, path").eq("id", assetId).maybeSingle();
+  if (!asset) return null;
+  const { data } = await admin.storage.from(asset.bucket ?? MEDIA_BUCKET).createSignedUrl(asset.path, 60 * 60 * 3);
+  return data?.signedUrl ?? null;
+}
+
+/** Published (or own/admin-visible) set with its questions. NEVER includes answer keys. */
+export async function getPracticeGroup(id: string): Promise<PracticeGroup | null> {
+  const supabase = await createClient(); // RLS decides visibility
+  const { data: g } = await supabase
+    .from("item_groups")
+    .select("id, skill, exam_part, level, title, instructions, stimulus, audio_asset_id, image_asset_id, play_count, items(id, number, task_type, stem, options)")
+    .eq("id", id)
+    .maybeSingle();
+  if (!g || (g.skill !== "reading" && g.skill !== "listening")) return null;
+  const items = [...(g.items ?? [])].sort((a, b) => a.number - b.number);
+  const [audio_url, image_url] = await Promise.all([signedUrl(g.audio_asset_id), signedUrl(g.image_asset_id)]);
+  return {
+    id: g.id,
+    skill: g.skill,
+    exam_part: g.exam_part ?? "",
+    level: g.level,
+    title: g.title,
+    instructions: g.instructions,
+    stimulus: g.stimulus ?? {},
+    transcript: null, // only revealed after submitting
+    audio_url,
+    image_url,
+    play_count: g.play_count,
+    items: items as PracticeGroup["items"],
+  };
+}
+
+export async function listPracticeGroups(skill: "reading" | "listening") {
+  const supabase = await createClient();
+  const { data } = await supabase
+    .from("item_groups")
+    .select("id, exam_part, level, title, status, items(count)")
+    .eq("skill", skill)
+    .eq("status", "published")
+    .order("exam_part")
+    .order("created_at");
+  return (data ?? []).map((g) => ({
+    id: g.id,
+    exam_part: g.exam_part ?? "",
+    level: g.level,
+    title: g.title,
+    count: (g.items as unknown as { count: number }[])?.[0]?.count ?? 0,
+  }));
+}
+
+/** Best previous result per set, for the list page. */
+export async function myBestScores(studentId: string) {
+  const supabase = await createClient();
+  const { data } = await supabase
+    .from("exercise_attempts")
+    .select("item_group_id, score, max_score")
+    .eq("student_id", studentId)
+    .not("completed_at", "is", null);
+  const best: Record<string, { score: number; max: number }> = {};
+  for (const a of data ?? []) {
+    if (!a.item_group_id) continue;
+    const cur = best[a.item_group_id];
+    if (!cur || Number(a.score) > cur.score) best[a.item_group_id] = { score: Number(a.score), max: Number(a.max_score) };
+  }
+  return best;
+}

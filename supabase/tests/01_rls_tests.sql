@@ -168,4 +168,25 @@ insert into auth.users (email, raw_user_meta_data) values ('young@test.uz', '{"b
 select tests.ok((select status from public.profiles where email = 'young@test.uz') = 'pending_consent',
                 'Under-16 sign-up needs guardian consent');
 
+
+-- ======================= Stage 4: hidden columns =======================
+begin;
+select set_config('request.jwt.claim.sub', :S1, true);
+set local role authenticated;
+do $$ begin
+  begin
+    perform transcript from public.item_groups limit 1;
+    raise exception 'FAIL: student read a transcript';
+  exception when insufficient_privilege then
+    raise notice 'PASS: S1 cannot read listening transcripts';
+  end;
+  begin
+    perform explanation from public.items limit 1;
+    raise exception 'FAIL: student read explanations before answering';
+  exception when insufficient_privilege then
+    raise notice 'PASS: S1 cannot read explanations before answering';
+  end;
+end $$;
+select tests.ok((select count(*) from public.items where stem is not null or stem is null) >= 1, 'S1 can still read question stems');
+commit;
 \echo ALL SECURITY TESTS PASSED

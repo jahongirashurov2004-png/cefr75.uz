@@ -115,7 +115,9 @@
     "overview": "Umumiy",
     "groups": "Guruhlar",
     "users": "Foydalanuvchilar",
-    "outbox": "Chiquvchi xatlar"
+    "outbox": "Chiquvchi xatlar",
+    "reading": "Reading",
+    "listening": "Listening"
   },
   "student": {
     "welcome": "Xush kelibsiz, {name}!",
@@ -188,5 +190,34 @@
     "outboxEmpty": "Hali xatlar yo‘q.",
     "to": "Kimga",
     "sent": "Yaratilgan"
+  },
+  "practice": {
+    "readingTitle": "O‘qish (Reading) mashqlari",
+    "listeningTitle": "Tinglash (Listening) mashqlari",
+    "intro": "Rasmiy imtihon formatining har bir qismini mashq qiling. Javoblaringiz darhol tekshiriladi va tushuntiriladi.",
+    "noSets": "Bu qism uchun hali mashqlar yo‘q.",
+    "questions": "{n} ta savol",
+    "best": "Eng yaxshi: {score}/{max}",
+    "start": "Boshlash",
+    "back": "Barcha qismlar",
+    "submit": "Javoblarni tekshirish",
+    "submitting": "Tekshirilmoqda…",
+    "tryAgain": "Qaytadan urinish",
+    "score": "Natijangiz",
+    "correctAnswer": "To‘g‘ri javob",
+    "yourAnswer": "Sizning javobingiz",
+    "noAnswer": "javob yo‘q",
+    "wordLimit": "so‘zlar soni ko‘p",
+    "explanation": "Nega",
+    "transcript": "Matnni ko‘rsatish",
+    "answered": "Javob berildi",
+    "explainIn": "Tushuntirish tili",
+    "error": "Javoblarni tekshirib bo‘lmadi. Qaytadan urinib ko‘ring.",
+    "playsLeft": "Qolgan tinglashlar",
+    "play": "Yozuvni ijro etish",
+    "practiceMode": "Mashq rejimi",
+    "examMode": "Imtihon rejimi",
+    "modeHint": "Imtihon rejimi: yozuv haqiqiy imtihondagidek ikki marta eshittiriladi.",
+    "label": "CEFR75.uz original amaliy materiali"
   }
 }

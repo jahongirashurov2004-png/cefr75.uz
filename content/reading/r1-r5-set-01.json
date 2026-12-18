@@ -1,0 +1,770 @@
+{
+  "_note": "CEFR75.uz original practice material. Reading set 01 (one set per official part R1–R5). Format verified against the official UZBMB sample (Stage 1 spec, A4).",
+  "groups": [
+    {
+      "slug": "r1-sleep-and-the-brain",
+      "exam_part": "R1",
+      "level": "B1",
+      "title": "Sleep and the brain",
+      "instructions": {
+        "en": "Read the text. Fill in each gap with ONE word. You must use a word which is somewhere in the rest of the text."
+      },
+      "stimulus": {
+        "title": "Sleep and the brain",
+        "passage": "Scientists have studied sleep for more than a hundred years, and they still make new discoveries about it. We now know that sleep is not just rest for the body. It is also important work for the (1) ________. While we sleep, the brain sorts the information it has collected during the day and keeps what is useful. This is a serious matter for teenagers, because their brains are still developing.\n\nDoctors say that (2) ________ need about nine hours of sleep every night – more than adults – but most young people sleep less than seven. One reason is the light from phones. This (3) ________ tells the brain that it is still daytime, so it becomes harder to fall asleep.\n\nWhat happens if we do not sleep enough? We find it difficult to remember new (4) ________, and we make more mistakes. Our mood changes too: tired people get angry more easily.\n\nThe good news is that small changes can help. Doctors advise putting the (5) ________ away an hour before bed and going to sleep at the same time every night. After a few weeks, most people notice that they feel better and can (6) ________ facts more easily."
+      },
+      "items": [
+        {
+          "number": 1,
+          "task_type": "gap_fill_open",
+          "accepted": [
+            "brain"
+          ],
+          "rule": "ONE WORD",
+          "explanation": {
+            "en": "The text contrasts 'rest for the body' with work for another part of us; the next sentence says 'the brain sorts the information'.",
+            "uz": "Matnda 'tana uchun dam olish' boshqa a’zo uchun ish bilan solishtiriladi; keyingi gapda 'the brain sorts the information' deyilgan.",
+            "ru": "В тексте «отдых для тела» противопоставлен работе для другого органа; следующее предложение говорит: «the brain sorts the information»."
+          }
+        },
+        {
+          "number": 2,
+          "task_type": "gap_fill_open",
+          "accepted": [
+            "teenagers"
+          ],
+          "rule": "ONE WORD",
+          "explanation": {
+            "en": "The gap is compared with 'adults' and followed by 'young people', so the word is 'teenagers' (used in the first paragraph).",
+            "uz": "Bo‘shliq 'adults' (kattalar) bilan solishtirilgan va 'young people' bilan davom etadi, demak so‘z – 'teenagers' (birinchi xatboshida bor).",
+            "ru": "Пропуск сравнивается со словом «adults», а затем идёт «young people», значит нужно «teenagers» (оно есть в первом абзаце)."
+          }
+        },
+        {
+          "number": 3,
+          "task_type": "gap_fill_open",
+          "accepted": [
+            "light"
+          ],
+          "rule": "ONE WORD",
+          "explanation": {
+            "en": "'This ___' refers back to 'the light from phones' in the previous sentence.",
+            "uz": "'This ___' oldingi gapdagi 'the light from phones' ga ishora qiladi.",
+            "ru": "«This ___» отсылает к «the light from phones» из предыдущего предложения."
+          }
+        },
+        {
+          "number": 4,
+          "task_type": "gap_fill_open",
+          "accepted": [
+            "information"
+          ],
+          "rule": "ONE WORD",
+          "explanation": {
+            "en": "We remember 'information'; the word appears in paragraph 1 ('the information it has collected').",
+            "uz": "Biz 'information' (ma’lumot)ni eslab qolamiz; bu so‘z 1-xatboshida bor.",
+            "ru": "Запоминаем «information» (информацию); это слово есть в 1-м абзаце."
+          }
+        },
+        {
+          "number": 5,
+          "task_type": "gap_fill_open",
+          "accepted": [
+            "phones",
+            "phone"
+          ],
+          "rule": "ONE WORD",
+          "explanation": {
+            "en": "Doctors advise putting the phones away, because their light keeps the brain awake (paragraph 2).",
+            "uz": "Shifokorlar telefonlarni chetga qo‘yishni maslahat beradi, chunki ularning yorug‘ligi miyani uyg‘otib turadi (2-xatboshi).",
+            "ru": "Врачи советуют убрать телефоны, потому что их свет не даёт мозгу уснуть (2-й абзац)."
+          }
+        },
+        {
+          "number": 6,
+          "task_type": "gap_fill_open",
+          "accepted": [
+            "remember"
+          ],
+          "rule": "ONE WORD",
+          "explanation": {
+            "en": "Paragraph 3 says tired people find it difficult to 'remember'; after sleeping well they can remember facts more easily.",
+            "uz": "3-xatboshida charchagan odamlar 'remember' qilishda qiynalishi aytilgan; yaxshi uxlagach, faktlarni osonroq eslab qolishadi.",
+            "ru": "В 3-м абзаце сказано, что уставшим трудно «remember»; выспавшись, люди легче запоминают факты."
+          }
+        }
+      ]
+    },
+    {
+      "slug": "r2-courses-and-activities",
+      "exam_part": "R2",
+      "level": "B1",
+      "title": "Courses and activities in the city",
+      "instructions": {
+        "en": "Read the texts 7–14 and the statements A–J. Decide which text matches the situation described in the statements. Each statement can be used ONCE only. There are TWO extra statements which you do not need to use."
+      },
+      "stimulus": {
+        "texts": [
+          {
+            "number": 7,
+            "title": "Photo Walks",
+            "body": "Every Saturday our group meets at Amir Timur Square and walks through the old city with cameras. Bring your own camera or just your phone. Beginners are welcome. 50,000 sum per walk."
+          },
+          {
+            "number": 8,
+            "title": "Morning Swim Club",
+            "body": "The pool opens at 6:00 for club members. Our coaches help adults improve their technique before work. Member sessions finish at 8:30, when the pool opens to the public."
+          },
+          {
+            "number": 9,
+            "title": "Little Stars English",
+            "body": "Songs, games and stories in English for children aged 3 to 5. Groups of six. Parents are invited to watch the last lesson of every month."
+          },
+          {
+            "number": 10,
+            "title": "Web Design from Zero",
+            "body": "Twelve evening lessons in Uzbek. Learn to build simple websites and find your first clients on freelance platforms – many of our students now work from their own living rooms."
+          },
+          {
+            "number": 11,
+            "title": "City Library Talks",
+            "body": "Every Thursday at 18:00, writers and scientists talk about their work. Entry costs nothing and there is no need to book. Tea is served after each talk."
+          },
+          {
+            "number": 12,
+            "title": "Flavours of Asia",
+            "body": "Learn to prepare Korean kimchi, Indian curry and Japanese sushi with chef Aziza. All ingredients are included, and you take home what you cook."
+          },
+          {
+            "number": 13,
+            "title": "Accounting Basics",
+            "body": "A two-month course for beginners. It ends with a written exam, and successful students receive an official document that employers recognise."
+          },
+          {
+            "number": 14,
+            "title": "Family Fun Park",
+            "body": "Open on Saturdays and Sundays. Mini-golf for parents, a climbing wall for teenagers and a safe play area for little ones. One ticket for everyone in the family."
+          }
+        ],
+        "optionsTitle": "Statements",
+        "options": [
+          {
+            "key": "A",
+            "text": "You want to practise speaking English with native speakers online."
+          },
+          {
+            "key": "B",
+            "text": "You need a course that gives you a certificate at the end."
+          },
+          {
+            "key": "C",
+            "text": "You want to learn a skill you can use to earn money from home."
+          },
+          {
+            "key": "D",
+            "text": "You want an activity that the whole family can enjoy at the weekend."
+          },
+          {
+            "key": "E",
+            "text": "You want to do sport, but you are only free early in the morning."
+          },
+          {
+            "key": "F",
+            "text": "You want to learn something without paying for it."
+          },
+          {
+            "key": "G",
+            "text": "You want to practise a hobby outdoors."
+          },
+          {
+            "key": "H",
+            "text": "You want a course that is taught in Russian."
+          },
+          {
+            "key": "I",
+            "text": "You want to learn to cook dishes from other countries."
+          },
+          {
+            "key": "J",
+            "text": "You are looking for lessons for very young children."
+          }
+        ]
+      },
+      "items": [
+        {
+          "number": 7,
+          "task_type": "matching_with_extras",
+          "correct": "G",
+          "stem": "Text 7",
+          "explanation": {
+            "en": "Photography walks through the old city: a hobby practised outdoors.",
+            "uz": "Eski shahar bo‘ylab fotosuratga olish sayri – ochiq havoda shug‘ullaniladigan hobbi.",
+            "ru": "Фотопрогулки по старому городу – хобби на открытом воздухе."
+          }
+        },
+        {
+          "number": 8,
+          "task_type": "matching_with_extras",
+          "correct": "E",
+          "stem": "Text 8",
+          "explanation": {
+            "en": "Swimming sessions from 6:00 to 8:30, 'before work' – sport early in the morning.",
+            "uz": "Suzish mashg‘ulotlari 6:00 dan 8:30 gacha, 'ishdan oldin' – erta tongda sport.",
+            "ru": "Плавание с 6:00 до 8:30, «перед работой» – спорт рано утром."
+          }
+        },
+        {
+          "number": 9,
+          "task_type": "matching_with_extras",
+          "correct": "J",
+          "stem": "Text 9",
+          "explanation": {
+            "en": "Children aged 3 to 5 are very young children. It is not A: there is no mention of native speakers or online lessons.",
+            "uz": "3–5 yoshli bolalar – juda kichik bolalar. A emas: ona tili egalari yoki onlayn darslar haqida gap yo‘q.",
+            "ru": "Дети 3–5 лет – очень маленькие дети. Не A: нет речи о носителях языка или онлайн-уроках."
+          }
+        },
+        {
+          "number": 10,
+          "task_type": "matching_with_extras",
+          "correct": "C",
+          "stem": "Text 10",
+          "explanation": {
+            "en": "Students find clients and 'work from their own living rooms' – earning money from home. It is not H: the course is in Uzbek.",
+            "uz": "O‘quvchilar mijoz topib, 'o‘z uylaridan' ishlaydi – uydan pul topish. H emas: kurs o‘zbek tilida.",
+            "ru": "Ученики находят клиентов и работают «из своей гостиной» – заработок из дома. Не H: курс на узбекском."
+          }
+        },
+        {
+          "number": 11,
+          "task_type": "matching_with_extras",
+          "correct": "F",
+          "stem": "Text 11",
+          "explanation": {
+            "en": "'Entry costs nothing' = learning without paying.",
+            "uz": "'Entry costs nothing' = pul to‘lamasdan o‘rganish.",
+            "ru": "«Entry costs nothing» = учиться бесплатно."
+          }
+        },
+        {
+          "number": 12,
+          "task_type": "matching_with_extras",
+          "correct": "I",
+          "stem": "Text 12",
+          "explanation": {
+            "en": "Korean, Indian and Japanese dishes – cooking food from other countries.",
+            "uz": "Koreya, Hindiston va Yaponiya taomlari – boshqa mamlakatlar taomlarini pishirish.",
+            "ru": "Корейские, индийские и японские блюда – кухня других стран."
+          }
+        },
+        {
+          "number": 13,
+          "task_type": "matching_with_extras",
+          "correct": "B",
+          "stem": "Text 13",
+          "explanation": {
+            "en": "An 'official document that employers recognise' after the exam is a certificate.",
+            "uz": "Imtihondan so‘ng beriladigan 'ish beruvchilar tan oladigan rasmiy hujjat' – bu sertifikat.",
+            "ru": "«Официальный документ, который признают работодатели» после экзамена – это сертификат."
+          }
+        },
+        {
+          "number": 14,
+          "task_type": "matching_with_extras",
+          "correct": "D",
+          "stem": "Text 14",
+          "explanation": {
+            "en": "Open at weekends, with something for parents, teenagers and little ones – an activity for the whole family.",
+            "uz": "Dam olish kunlari ochiq, ota-onalar, o‘smirlar va kichkintoylar uchun – butun oila uchun mashg‘ulot.",
+            "ru": "Открыт по выходным, есть занятия для родителей, подростков и малышей – отдых для всей семьи."
+          }
+        }
+      ]
+    },
+    {
+      "slug": "r3-two-wheels-in-the-city",
+      "exam_part": "R3",
+      "level": "B2",
+      "title": "Two wheels in the city",
+      "instructions": {
+        "en": "Read the text and choose the correct heading for each paragraph from the list of headings below. There are more headings than paragraphs, so you will not use all of them. You cannot use any heading more than once."
+      },
+      "stimulus": {
+        "title": "Two wheels in the city",
+        "paragraphs": [
+          {
+            "label": "I",
+            "text": "Ten years ago, anyone cycling to work in a big Central Asian city was seen as slightly unusual. Today the picture is different. On a spring morning you can see students, office workers and even pensioners riding through the streets, and bicycle shops report that sales have risen every year. What was once a hobby for a few enthusiasts is quickly becoming an ordinary way to travel."
+          },
+          {
+            "label": "II",
+            "text": "Doctors are among the strongest supporters of this change. Thirty minutes of cycling a day, they say, strengthens the heart and lungs and helps people control their weight. There are benefits for the mind as well: regular cyclists often report that they sleep better and feel less stressed than when they spent the same time sitting in traffic."
+          },
+          {
+            "label": "III",
+            "text": "For many families, however, the deciding factor is the cost. A good second-hand bicycle can be bought for less than a month of fuel for a car, and it needs no parking fees, insurance or expensive repairs. Students in particular have discovered that cycling allows them to spend their limited budgets on books and food rather than on bus fares."
+          },
+          {
+            "label": "IV",
+            "text": "None of this means that cycling is easy. In most cities, roads were designed for cars, and drivers are not used to sharing them. Cyclists complain about vehicles that pass too closely, doors that open without warning and junctions where it is difficult to turn safely. Parents, understandably, are often reluctant to let their children ride to school."
+          },
+          {
+            "label": "V",
+            "text": "Planners say the answer can be found in places that faced the same problems decades ago. Cities such as Copenhagen and Amsterdam built networks of separate lanes, protected from traffic by kerbs or small walls, and the number of cyclists grew rapidly once people felt safe. Several cities in the region are now drawing up similar plans."
+          },
+          {
+            "label": "VI",
+            "text": "One challenge, though, cannot be solved by engineers: the summer heat. When temperatures reach forty degrees, even keen cyclists hesitate. Many have adapted by setting off very early, carrying a change of clothes, or persuading their employers to install showers. In winter, by contrast, the dry and mild weather makes cycling surprisingly pleasant."
+          }
+        ],
+        "optionsTitle": "List of headings",
+        "options": [
+          {
+            "key": "A",
+            "text": "A sport for professionals only"
+          },
+          {
+            "key": "B",
+            "text": "Lessons from other cities"
+          },
+          {
+            "key": "C",
+            "text": "From hobby to habit"
+          },
+          {
+            "key": "D",
+            "text": "Living with the climate"
+          },
+          {
+            "key": "E",
+            "text": "Good for body and mind"
+          },
+          {
+            "key": "F",
+            "text": "The history of the bicycle"
+          },
+          {
+            "key": "G",
+            "text": "Dangers on the road"
+          },
+          {
+            "key": "H",
+            "text": "A cheaper way to travel"
+          }
+        ]
+      },
+      "items": [
+        {
+          "number": 15,
+          "task_type": "matching_with_extras",
+          "correct": "C",
+          "stem": "Paragraph I",
+          "explanation": {
+            "en": "The paragraph describes how cycling changed from 'a hobby for a few enthusiasts' to 'an ordinary way to travel'.",
+            "uz": "Xatboshi velosipedning 'bir necha ishqibozlar hobbisi'dan 'oddiy yurish usuli'ga aylanganini tasvirlaydi.",
+            "ru": "Абзац описывает, как велосипед из «хобби немногих» стал «обычным способом передвижения»."
+          }
+        },
+        {
+          "number": 16,
+          "task_type": "matching_with_extras",
+          "correct": "E",
+          "stem": "Paragraph II",
+          "explanation": {
+            "en": "Heart, lungs and weight (body) plus sleep and stress (mind).",
+            "uz": "Yurak, o‘pka va vazn (tana), shuningdek uyqu va stress (ruhiyat).",
+            "ru": "Сердце, лёгкие и вес (тело), а также сон и стресс (психика)."
+          }
+        },
+        {
+          "number": 17,
+          "task_type": "matching_with_extras",
+          "correct": "H",
+          "stem": "Paragraph III",
+          "explanation": {
+            "en": "The paragraph is about cost: cheaper than fuel, no parking fees, money saved by students.",
+            "uz": "Xatboshi xarajat haqida: yoqilg‘idan arzon, to‘xtash joyi uchun to‘lov yo‘q, talabalar pul tejaydi.",
+            "ru": "Абзац о стоимости: дешевле бензина, нет платы за парковку, студенты экономят."
+          }
+        },
+        {
+          "number": 18,
+          "task_type": "matching_with_extras",
+          "correct": "G",
+          "stem": "Paragraph IV",
+          "explanation": {
+            "en": "Cars passing too closely, opening doors, difficult junctions: dangers on the road.",
+            "uz": "Juda yaqindan o‘tadigan mashinalar, ochiladigan eshiklar, qiyin chorrahalar – yo‘ldagi xavflar.",
+            "ru": "Машины проезжают слишком близко, открываются двери, сложные перекрёстки – опасности на дороге."
+          }
+        },
+        {
+          "number": 19,
+          "task_type": "matching_with_extras",
+          "correct": "B",
+          "stem": "Paragraph V",
+          "explanation": {
+            "en": "Copenhagen and Amsterdam are examples that other cities can learn from.",
+            "uz": "Kopengagen va Amsterdam – boshqa shaharlar o‘rganishi mumkin bo‘lgan misollar.",
+            "ru": "Копенгаген и Амстердам – примеры, у которых могут учиться другие города."
+          }
+        },
+        {
+          "number": 20,
+          "task_type": "matching_with_extras",
+          "correct": "D",
+          "stem": "Paragraph VI",
+          "explanation": {
+            "en": "Summer heat, winter weather and how cyclists adapt: living with the climate.",
+            "uz": "Yozgi issiq, qishki ob-havo va velosipedchilar qanday moslashishi – iqlim bilan yashash.",
+            "ru": "Летняя жара, зимняя погода и то, как велосипедисты приспосабливаются, – жизнь с климатом."
+          }
+        }
+      ]
+    },
+    {
+      "slug": "r4-my-grandmothers-carpets",
+      "exam_part": "R4",
+      "level": "B2",
+      "title": "My grandmother's carpets",
+      "instructions": {
+        "en": "Read the following text for questions 21–29."
+      },
+      "stimulus": {
+        "title": "My grandmother's carpets",
+        "passage": "When I was a child, the most important room in my grandmother's house was not the kitchen or the guest room, but a small, bright room at the back where she kept her loom. Every afternoon, after the dishes were washed, she sat there for three or four hours, tying thousands of tiny knots. I was allowed to watch as long as I stayed silent, which, for a seven-year-old, was a kind of torture.\n\nMy grandmother had learned to weave from her own mother, who had learned from hers. Nobody in the family could say exactly when the tradition had started. What I remember most is that she never used a written pattern. The designs – flowers, birds, geometric borders – were all in her head, and she could describe each one as if it were a story. A red border, she told me once, meant protection for the family; a small tree in the centre was a wish for a long life.\n\nA medium-sized carpet took her almost a year. When I asked why she did not buy a machine, she laughed. A machine, she said, could make a carpet in a week, but it would have no mistakes, and a carpet without mistakes has no soul. Only later did I understand that the small irregularities I had noticed in her work were not accidents. She left them on purpose.\n\nIn those days, the carpets were rarely sold. They were given as wedding presents, hung on walls in winter to keep rooms warm, and passed from one generation to the next. When my parents married, three of my grandmother's carpets arrived with my mother, and they are still in my parents' flat today.\n\nThings changed in the 1990s, when tourists began to visit the old cities in larger numbers. Suddenly, handmade carpets became valuable, and dealers started knocking on doors. Some families sold carpets that had been in their homes for a hundred years. My grandmother refused every offer, even when one dealer offered her more money than my grandfather earned in a year.\n\nToday, I am the only person in my family who has learned to weave, although I do it only at weekends. My carpets are simpler than hers, and they take me even longer. But whenever I sit at the loom, I leave one small mistake somewhere in the pattern, exactly as she taught me.",
+        "sections": [
+          {
+            "from": 21,
+            "to": 24,
+            "instructions": "For questions 21–24, choose the correct answer A, B, C or D."
+          },
+          {
+            "from": 25,
+            "to": 29,
+            "instructions": "For questions 25–29, decide if the following statements agree with the information given in the text."
+          }
+        ]
+      },
+      "items": [
+        {
+          "number": 21,
+          "task_type": "mcq",
+          "correct": "B",
+          "stem": "As a child, the writer found it difficult to …",
+          "options": [
+            {
+              "key": "A",
+              "text": "tie the knots correctly."
+            },
+            {
+              "key": "B",
+              "text": "keep quiet while watching."
+            },
+            {
+              "key": "C",
+              "text": "sit in the room for hours."
+            },
+            {
+              "key": "D",
+              "text": "help with the dishes."
+            }
+          ],
+          "explanation": {
+            "en": "She could watch 'as long as I stayed silent, which, for a seven-year-old, was a kind of torture'.",
+            "uz": "U 'jim o‘tirsam' kuzatishi mumkin edi va bu 'yetti yoshli bola uchun qiynoq' edi.",
+            "ru": "Ей разрешали смотреть, «если я молчала», а для семилетней это была «настоящая пытка»."
+          }
+        },
+        {
+          "number": 22,
+          "task_type": "mcq",
+          "correct": "D",
+          "stem": "According to the text, the grandmother's designs …",
+          "options": [
+            {
+              "key": "A",
+              "text": "were copied from her mother's notebook."
+            },
+            {
+              "key": "B",
+              "text": "always showed birds and flowers."
+            },
+            {
+              "key": "C",
+              "text": "were sold to other weavers."
+            },
+            {
+              "key": "D",
+              "text": "had meanings she could explain."
+            }
+          ],
+          "explanation": {
+            "en": "She could describe each design 'as if it were a story', e.g. a red border meant protection. A is wrong: she never used a written pattern.",
+            "uz": "U har bir naqshni 'xuddi hikoya kabi' tushuntira olardi: masalan, qizil hoshiya himoyani anglatardi. A noto‘g‘ri: u hech qachon yozma naqshdan foydalanmagan.",
+            "ru": "Она описывала каждый узор «как историю»: например, красная кайма означала защиту. A неверно: она никогда не пользовалась записанными схемами."
+          }
+        },
+        {
+          "number": 23,
+          "task_type": "mcq",
+          "correct": "A",
+          "stem": "Why did the grandmother leave small mistakes in her carpets?",
+          "options": [
+            {
+              "key": "A",
+              "text": "She believed they gave a carpet character."
+            },
+            {
+              "key": "B",
+              "text": "She could not see the pattern clearly."
+            },
+            {
+              "key": "C",
+              "text": "She wanted to work more quickly."
+            },
+            {
+              "key": "D",
+              "text": "She was copying machine-made carpets."
+            }
+          ],
+          "explanation": {
+            "en": "'A carpet without mistakes has no soul' – the mistakes were deliberate and gave the carpet character.",
+            "uz": "'Xatosiz gilamning ruhi yo‘q' – xatolar ataylab qoldirilgan va gilamga o‘ziga xoslik bergan.",
+            "ru": "«У ковра без ошибок нет души» – ошибки были намеренными и придавали ковру характер."
+          }
+        },
+        {
+          "number": 24,
+          "task_type": "mcq",
+          "correct": "C",
+          "stem": "When dealers came to her house, the grandmother …",
+          "options": [
+            {
+              "key": "A",
+              "text": "sold only her newest carpets."
+            },
+            {
+              "key": "B",
+              "text": "asked her husband to decide."
+            },
+            {
+              "key": "C",
+              "text": "did not accept any offer."
+            },
+            {
+              "key": "D",
+              "text": "asked for more money."
+            }
+          ],
+          "explanation": {
+            "en": "'My grandmother refused every offer.'",
+            "uz": "'My grandmother refused every offer' – buvisi barcha takliflarni rad etgan.",
+            "ru": "«My grandmother refused every offer» – бабушка отказала всем."
+          }
+        },
+        {
+          "number": 25,
+          "task_type": "tfni",
+          "correct": "C",
+          "stem": "The writer's grandmother started weaving when she was seven years old.",
+          "explanation": {
+            "en": "The text says the writer was seven, but it never says at what age the grandmother started weaving.",
+            "uz": "Matnda muallif yetti yoshda bo‘lgani aytilgan, ammo buvisi necha yoshida to‘qishni boshlagani aytilmagan.",
+            "ru": "В тексте сказано, что семь лет было автору, но не сказано, в каком возрасте начала ткать бабушка."
+          }
+        },
+        {
+          "number": 26,
+          "task_type": "tfni",
+          "correct": "B",
+          "stem": "A medium-sized carpet took the grandmother about a month to make.",
+          "explanation": {
+            "en": "False: it took her 'almost a year'.",
+            "uz": "Noto‘g‘ri: bunga 'deyarli bir yil' ketgan.",
+            "ru": "Неверно: на это уходил «почти год»."
+          }
+        },
+        {
+          "number": 27,
+          "task_type": "tfni",
+          "correct": "A",
+          "stem": "In the past, carpets were sometimes used to keep rooms warm.",
+          "explanation": {
+            "en": "True: they were 'hung on walls in winter to keep rooms warm'.",
+            "uz": "To‘g‘ri: ular 'qishda xonalarni issiq saqlash uchun devorga osilgan'.",
+            "ru": "Верно: их «вешали на стены зимой, чтобы в комнатах было тепло»."
+          }
+        },
+        {
+          "number": 28,
+          "task_type": "tfni",
+          "correct": "C",
+          "stem": "The dealer who made the biggest offer came from abroad.",
+          "explanation": {
+            "en": "No information: the text mentions tourists and a large offer, but not where that dealer came from.",
+            "uz": "Ma’lumot yo‘q: matnda sayyohlar va katta taklif haqida aytilgan, lekin o‘sha sotuvchi qayerdan kelgani aytilmagan.",
+            "ru": "Нет информации: упоминаются туристы и крупное предложение, но не сказано, откуда был этот торговец."
+          }
+        },
+        {
+          "number": 29,
+          "task_type": "tfni",
+          "correct": "B",
+          "stem": "The writer weaves faster than her grandmother did.",
+          "explanation": {
+            "en": "False: her carpets 'take me even longer'.",
+            "uz": "Noto‘g‘ri: uning gilamlari 'menga yanada ko‘proq vaqt oladi'.",
+            "ru": "Неверно: её ковры «занимают у меня ещё больше времени»."
+          }
+        }
+      ]
+    },
+    {
+      "slug": "r5-when-languages-disappear",
+      "exam_part": "R5",
+      "level": "C1",
+      "title": "When languages disappear",
+      "instructions": {
+        "en": "Read the following text for questions 30–35."
+      },
+      "stimulus": {
+        "title": "When languages disappear",
+        "passage": "Linguists estimate that around seven thousand languages are spoken in the world today, yet the distribution of speakers is remarkably uneven. A few dozen major languages account for the majority of the world's population, while thousands of others are spoken by small communities, some by only a handful of elderly people. When the last fluent speaker of such a language dies, the language disappears with them – and some researchers believe that a large proportion of today's languages could vanish before the end of this century.\n\nLanguages rarely die because a community suddenly decides to abandon them. More often, the process is gradual. Parents who speak a minority language may believe that their children will have better opportunities if they grow up speaking the dominant language of education, business and the media. Over two or three generations, the older language is used less and less at home, until it survives only in songs, prayers or conversations between grandparents.\n\nWhy should this matter to anyone outside the community concerned? One answer is that every language represents a unique way of organising human experience. Some languages have detailed vocabulary for local plants, animals and weather patterns that has never been recorded elsewhere; others encode distinctions of time or direction that speakers of major languages rarely consider. When such knowledge is lost, scientists lose a source of information, and the community loses part of its identity.\n\nThe picture is not entirely pessimistic, however. Digital technology has given small communities new tools: online dictionaries, recordings of elderly speakers and social media groups in which young people use the language every day. In several countries, schools that teach partly in a minority language have produced a new generation of speakers. Such projects demonstrate that decline is not inevitable – provided that a community values its language and has the resources to pass it on.",
+        "sections": [
+          {
+            "from": 30,
+            "to": 33,
+            "instructions": "For questions 30–33, fill in the missing information in the numbered spaces. Write no more than ONE WORD and/or A NUMBER for each question."
+          },
+          {
+            "from": 34,
+            "to": 35,
+            "instructions": "For questions 34–35, choose the correct answer A, B, C or D."
+          }
+        ]
+      },
+      "items": [
+        {
+          "number": 30,
+          "task_type": "gap_fill_open",
+          "accepted": [
+            "7000",
+            "7,000"
+          ],
+          "rule": "ONE WORD and/or A NUMBER",
+          "stem": "There are thought to be about (30) ________ languages in the world.",
+          "explanation": {
+            "en": "'Linguists estimate that around seven thousand languages are spoken'. Write 7000 (a number).",
+            "uz": "'Taxminan yetti ming til' – raqam bilan 7000 deb yozing.",
+            "ru": "«Около семи тысяч языков» – запишите числом: 7000."
+          }
+        },
+        {
+          "number": 31,
+          "task_type": "gap_fill_open",
+          "accepted": [
+            "gradual",
+            "gradually",
+            "slow",
+            "slowly"
+          ],
+          "rule": "ONE WORD and/or A NUMBER",
+          "stem": "A language usually disappears through a (31) ________ process rather than a sudden decision.",
+          "explanation": {
+            "en": "'Languages rarely die because a community suddenly decides… More often, the process is gradual.'",
+            "uz": "'Tillar kamdan-kam hollarda birdaniga yo‘qoladi… Ko‘pincha bu jarayon asta-sekin (gradual) kechadi.'",
+            "ru": "«Языки редко исчезают внезапно… Чаще процесс постепенный (gradual).»"
+          }
+        },
+        {
+          "number": 32,
+          "task_type": "gap_fill_open",
+          "accepted": [
+            "opportunities",
+            "chances"
+          ],
+          "rule": "ONE WORD and/or A NUMBER",
+          "stem": "Some parents think the dominant language will give their children better (32) ________.",
+          "explanation": {
+            "en": "'…their children will have better opportunities if they grow up speaking the dominant language'.",
+            "uz": "'…agar farzandlari ustun tilda gapirib ulg‘aysa, ularda yaxshiroq imkoniyatlar (opportunities) bo‘ladi'.",
+            "ru": "«…у их детей будет больше возможностей (opportunities), если они вырастут, говоря на доминирующем языке»."
+          }
+        },
+        {
+          "number": 33,
+          "task_type": "gap_fill_open",
+          "accepted": [
+            "identity"
+          ],
+          "rule": "ONE WORD and/or A NUMBER",
+          "stem": "When a language is lost, its community loses part of its (33) ________.",
+          "explanation": {
+            "en": "'…the community loses part of its identity.'",
+            "uz": "'…jamiyat o‘z o‘zligining (identity) bir qismini yo‘qotadi.'",
+            "ru": "«…сообщество теряет часть своей идентичности (identity).»"
+          }
+        },
+        {
+          "number": 34,
+          "task_type": "mcq",
+          "correct": "C",
+          "stem": "According to the passage, digital technology …",
+          "options": [
+            {
+              "key": "A",
+              "text": "has replaced the need for schools."
+            },
+            {
+              "key": "B",
+              "text": "mainly helps major languages."
+            },
+            {
+              "key": "C",
+              "text": "gives small communities new ways to keep a language alive."
+            },
+            {
+              "key": "D",
+              "text": "has stopped young people from learning minority languages."
+            }
+          ],
+          "explanation": {
+            "en": "Online dictionaries, recordings and social media groups are described as 'new tools' for small communities.",
+            "uz": "Onlayn lug‘atlar, yozuvlar va ijtimoiy tarmoq guruhlari kichik jamoalar uchun 'yangi vositalar' sifatida tasvirlangan.",
+            "ru": "Онлайн-словари, записи и группы в соцсетях описаны как «новые инструменты» для малых сообществ."
+          }
+        },
+        {
+          "number": 35,
+          "task_type": "mcq",
+          "correct": "D",
+          "stem": "What is the writer's main purpose in the passage?",
+          "options": [
+            {
+              "key": "A",
+              "text": "to argue that minority languages should replace major ones"
+            },
+            {
+              "key": "B",
+              "text": "to criticise parents who do not teach their children"
+            },
+            {
+              "key": "C",
+              "text": "to explain how linguists count languages"
+            },
+            {
+              "key": "D",
+              "text": "to explain why languages disappear and why that matters"
+            }
+          ],
+          "explanation": {
+            "en": "The passage describes how languages are lost, why the loss matters and what can be done – not only one of these details.",
+            "uz": "Matn tillar qanday yo‘qolishi, bu nima uchun muhimligi va nima qilish mumkinligini tushuntiradi – faqat bitta tafsilotni emas.",
+            "ru": "Текст объясняет, как исчезают языки, почему это важно и что можно сделать, – а не одну деталь."
+          }
+        }
+      ]
+    }
+  ]
+}

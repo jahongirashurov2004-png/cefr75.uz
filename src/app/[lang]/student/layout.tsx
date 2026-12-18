@@ -10,7 +10,11 @@ export default async function StudentLayout({ children, params }: LayoutProps<"/
   const profile = await requireRole(lang, ["student"]);
   const dict = await getDictionary(lang);
   return (
-    <PanelShell roleLabel={dict.roles.student} name={profile.full_name ?? profile.email ?? ""} nav={[{ href: `/${lang}/student`, label: dict.nav.overview }]}>
+    <PanelShell roleLabel={dict.roles.student} name={profile.full_name ?? profile.email ?? ""} nav={[
+        { href: `/${lang}/student`, label: dict.nav.overview },
+        { href: `/${lang}/practice/reading`, label: dict.nav.reading },
+        { href: `/${lang}/practice/listening`, label: dict.nav.listening },
+      ]}>
       {children}
     </PanelShell>
   );

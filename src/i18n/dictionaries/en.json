@@ -115,7 +115,9 @@
     "overview": "Overview",
     "groups": "Groups",
     "users": "Users",
-    "outbox": "Outbox"
+    "outbox": "Outbox",
+    "reading": "Reading",
+    "listening": "Listening"
   },
   "student": {
     "welcome": "Welcome, {name}!",
@@ -188,5 +190,34 @@
     "outboxEmpty": "No messages yet.",
     "to": "To",
     "sent": "Created"
+  },
+  "practice": {
+    "readingTitle": "Reading practice",
+    "listeningTitle": "Listening practice",
+    "intro": "Practise each part of the official exam format. Your answers are marked instantly, with explanations.",
+    "noSets": "No practice sets for this part yet.",
+    "questions": "{n} questions",
+    "best": "Best: {score}/{max}",
+    "start": "Start",
+    "back": "All parts",
+    "submit": "Check my answers",
+    "submitting": "Checking…",
+    "tryAgain": "Try again",
+    "score": "Your score",
+    "correctAnswer": "Correct answer",
+    "yourAnswer": "Your answer",
+    "noAnswer": "no answer",
+    "wordLimit": "too many words",
+    "explanation": "Why",
+    "transcript": "Show transcript",
+    "answered": "Answered",
+    "explainIn": "Explanations in",
+    "error": "Could not check your answers. Please try again.",
+    "playsLeft": "Plays left",
+    "play": "Play recording",
+    "practiceMode": "Practice mode",
+    "examMode": "Exam mode",
+    "modeHint": "Exam mode: the recording plays twice, like the real exam.",
+    "label": "CEFR75.uz original practice material"
   }
 }

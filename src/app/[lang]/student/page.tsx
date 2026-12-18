@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { notFound } from "next/navigation";
 import { hasLocale } from "@/i18n/config";
 import { fmt, getDictionary } from "@/i18n/get-dictionary";
@@ -20,7 +21,11 @@ export default async function StudentHome({ params }: PageProps<"/[lang]/student
   type G = { id: string; name: string; level: string | null; teacher: { full_name: string | null } | { full_name: string | null }[] | null };
   const groups = (memberships ?? []).map((m) => (Array.isArray(m.group) ? m.group[0] : m.group) as G | null).filter(Boolean) as G[];
   const s = dict.student.sections;
-  const sections = [s.mock, s.reading, s.listening, s.writing, s.speaking, s.grammar, s.vocabulary];
+  const open = [
+    { name: s.reading, href: `/${lang}/practice/reading`, tone: "from-brand-50" },
+    { name: s.listening, href: `/${lang}/practice/listening`, tone: "from-violet-50" },
+  ];
+  const sections = [s.mock, s.writing, s.speaking, s.grammar, s.vocabulary];
 
   return (
     <div className="space-y-6">
@@ -55,6 +60,15 @@ export default async function StudentHome({ params }: PageProps<"/[lang]/student
           </ul>
         )}
       </Card>
+      <div className="grid gap-3 sm:grid-cols-2">
+        {open.map((o) => (
+          <Link key={o.href} href={o.href} className={`rounded-card border border-line bg-gradient-to-br ${o.tone} to-white p-6 shadow-sm transition hover:border-brand-500`}>
+            <h3 className="text-lg font-semibold">{o.name}</h3>
+            <p className="mt-1 text-sm text-muted">{dict.practice.intro}</p>
+            <p className="mt-3 text-sm font-semibold text-brand-700">{dict.practice.start} →</p>
+          </Link>
+        ))}
+      </div>
       <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
         {sections.map((name) => (
           <Card key={name} className="opacity-80">
