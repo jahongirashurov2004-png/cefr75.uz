@@ -1,0 +1,191 @@
+{
+  "meta": {
+    "title": "CEFR75 — Multilevel imtihoniga tayyorgarlik",
+    "description": "O‘zbekiston Multilevel CEFR imtihoniga tayyorlaning: amaliy testlar, grammatika, lug‘at, yozish va gapirish."
+  },
+  "common": {
+    "appName": "CEFR75",
+    "login": "Kirish",
+    "signup": "Ro‘yxatdan o‘tish",
+    "logout": "Chiqish",
+    "dashboard": "Mening sahifam",
+    "language": "Til",
+    "save": "Saqlash",
+    "saving": "Saqlanmoqda…",
+    "cancel": "Bekor qilish",
+    "back": "Orqaga",
+    "home": "Bosh sahifa",
+    "email": "Elektron pochta",
+    "password": "Parol",
+    "fullName": "Ism-familiya",
+    "comingSoon": "Tez orada",
+    "comingSoonText": "Bu bo‘lim ishlab chiqilmoqda va keyingi bosqichda ochiladi.",
+    "estimateNote": "CEFR75 dagi barcha ballar taxminiy amaliy natijalardir, UZBMBning rasmiy natijasi emas.",
+    "genericError": "Xatolik yuz berdi. Iltimos, qaytadan urinib ko‘ring.",
+    "required": "Bu maydonni to‘ldirish shart.",
+    "loggedInAs": "{name} sifatida kirgansiz"
+  },
+  "roles": {
+    "student": "O‘quvchi",
+    "teacher": "O‘qituvchi",
+    "school_admin": "Maktab administratori",
+    "platform_admin": "Platforma administratori",
+    "guardian": "Ota-ona / vasiy"
+  },
+  "status": {
+    "active": "Faol",
+    "pending_consent": "Ota-ona roziligi kutilmoqda",
+    "pending_approval": "Tasdiqlash kutilmoqda",
+    "suspended": "To‘xtatilgan",
+    "deactivated": "O‘chirilgan"
+  },
+  "home": {
+    "heroTitle": "Multilevel imtihoniga ishonch bilan tayyorlaning",
+    "heroText": "Rasmiy formatdagi amaliy testlar, o‘zbek va rus tillarida tushunarli grammatika, esda qoladigan lug‘at hamda yozish va gapirish bo‘yicha fikr-mulohaza — B1 dan C1 gacha.",
+    "ctaStart": "Bepul boshlash",
+    "ctaLogin": "Menda akkaunt bor",
+    "feature1Title": "Rasmiy imtihon formati",
+    "feature1Text": "Listening (6 qism, 35 savol), Reading (5 qism, 35 savol), Writing va Speaking — tekshirilgan UZBMB formati asosida.",
+    "feature2Title": "O‘z tilingizda o‘rganing",
+    "feature2Text": "Grammatika va lug‘at o‘zbek yoki rus tilida tushuntiriladi, har bir CEFR darajasi uchun mashqlar bilan.",
+    "feature3Title": "O‘qituvchilar va maktablar",
+    "feature3Text": "O‘qituvchilar guruh yaratadi, uy vazifasi beradi va har bir o‘quvchiga qayerda yordam kerakligini aniq ko‘radi.",
+    "disclaimer": "CEFR75 — mustaqil amaliy platforma. U UZBMB bilan bog‘liq emas, amaliy ballar rasmiy natija hisoblanmaydi."
+  },
+  "auth": {
+    "loginTitle": "CEFR75 ga kirish",
+    "signupTitle": "Akkaunt yaratish",
+    "signupText": "Boshlash bepul. O‘qituvchilar: shu yerda ro‘yxatdan o‘ting, so‘ng o‘qituvchi akkauntini faollashtirishni platforma administratoridan so‘rang.",
+    "birthYear": "Tug‘ilgan yil",
+    "birthYearHint": "16 yoshgacha bo‘lgan o‘quvchilar akkauntini ota-onasi yoki vasiysi tasdiqlashi kerak.",
+    "guardianEmail": "Ota-ona / vasiy elektron pochtasi",
+    "guardianEmailHint": "Ularga tasdiqlash havolasini yuboramiz.",
+    "consent": "CEFR75 da o‘qish maqsadida shaxsiy ma’lumotlarimni qayta ishlashga roziman (maxfiylik siyosati).",
+    "passwordHint": "Kamida 8 ta belgi.",
+    "noAccount": "Akkauntingiz yo‘qmi?",
+    "haveAccount": "Akkauntingiz bormi?",
+    "forgot": "Parolni unutdingizmi?",
+    "forgotTitle": "Parolni tiklash",
+    "forgotText": "Elektron pochtangizni kiriting — yangi parol o‘rnatish uchun havola yuboramiz.",
+    "sendLink": "Havolani yuborish",
+    "linkSent": "Agar bu pochta bilan akkaunt mavjud bo‘lsa, tiklash havolasi yuborildi.",
+    "resetTitle": "Yangi parol o‘rnatish",
+    "newPassword": "Yangi parol",
+    "passwordUpdated": "Parolingiz yangilandi.",
+    "checkEmailTitle": "Pochtangizni tekshiring",
+    "checkEmailText": "{email} manziliga tasdiqlash havolasini yubordik. Akkauntni faollashtirish uchun uni oching.",
+    "checkEmailGuardian": "Ota-onangiz/vasiyingizga ham rozilik so‘rovi yuborildi.",
+    "errors": {
+      "invalidCredentials": "Elektron pochta yoki parol noto‘g‘ri.",
+      "emailNotConfirmed": "Avval elektron pochtangizni tasdiqlang. Pochta qutingizni tekshiring.",
+      "userExists": "Bu elektron pochta bilan akkaunt allaqachon mavjud.",
+      "weakPassword": "Parol kamida 8 ta belgidan iborat bo‘lishi kerak.",
+      "invalidEmail": "To‘g‘ri elektron pochta manzilini kiriting.",
+      "invalidBirthYear": "To‘g‘ri tug‘ilgan yilni kiriting.",
+      "guardianRequired": "16 yoshgacha bo‘lgan o‘quvchilar uchun ota-ona/vasiy pochtasi shart.",
+      "guardianSameEmail": "Ota-ona/vasiy pochtasi sizning pochtangizdan farq qilishi kerak.",
+      "consentRequired": "Iltimos, ma’lumotlarni qayta ishlashga rozilik bering.",
+      "rateLimited": "Urinishlar juda ko‘p. Bir necha daqiqa kutib, qaytadan urinib ko‘ring."
+    }
+  },
+  "pending": {
+    "title": "Akkauntingiz deyarli tayyor",
+    "consentText": "Siz 16 yoshga to‘lmaganingiz sababli akkauntingizni ota-onangiz yoki vasiyingiz tasdiqlashi kerak. Ularga tasdiqlash havolasi bilan xat yubordik.",
+    "approvalText": "Akkauntingiz administrator tasdiqlashini kutmoqda.",
+    "resend": "So‘rovni qayta yuborish",
+    "resent": "So‘rov qayta yuborildi.",
+    "changeGuardian": "Ota-ona / vasiy pochtasi"
+  },
+  "guardian": {
+    "title": "Farzandingizning CEFR75 akkauntini tasdiqlang",
+    "text": "Farzandingiz {name} Multilevel imtihoniga tayyorlanish uchun ingliz tili platformasi — CEFR75 da akkaunt yaratdi. Iltimos, platformadan foydalanishiga va uning shaxsiy ma’lumotlari o‘qish maqsadida qayta ishlanishiga roziligingizni tasdiqlang.",
+    "confirm": "Tasdiqlayman va rozilik beraman",
+    "success": "Rahmat. Akkaunt endi faol.",
+    "invalid": "Havola noto‘g‘ri yoki muddati o‘tgan. Farzandingizdan yangi so‘rov yuborishini so‘rang.",
+    "emailSubject": "Farzandingizning CEFR75 akkauntini tasdiqlang",
+    "emailBody": "Assalomu alaykum,\n\n{name} CEFR75 da akkaunt yaratdi va 16 yoshga to‘lmagani sababli sizning roziligingiz kerak.\n\nTasdiqlash: {link}\n\nHavola 7 kun amal qiladi. Agar bu xatni kutmagan bo‘lsangiz, e’tibor bermang."
+  },
+  "noAccess": {
+    "title": "Ruxsat yo‘q",
+    "text": "Bu sahifani ochishga ruxsatingiz yo‘q.",
+    "toDashboard": "Mening sahifamga o‘tish"
+  },
+  "nav": {
+    "overview": "Umumiy",
+    "groups": "Guruhlar",
+    "users": "Foydalanuvchilar",
+    "outbox": "Chiquvchi xatlar"
+  },
+  "student": {
+    "welcome": "Xush kelibsiz, {name}!",
+    "intro": "Bu sizning o‘quv maydoningiz. Yangi bo‘limlar bosqichma-bosqich ochiladi.",
+    "currentLevel": "Joriy daraja",
+    "targetLevel": "Maqsad daraja",
+    "notSet": "Hali belgilanmagan",
+    "myGroups": "Mening guruhlarim",
+    "noGroups": "Siz hali hech qaysi guruhda emassiz. O‘qituvchingiz sizni elektron pochtangiz orqali qo‘shishi mumkin.",
+    "teacher": "O‘qituvchi",
+    "sections": {
+      "mock": "Sinov imtihonlari",
+      "reading": "O‘qish (Reading)",
+      "listening": "Tinglash (Listening)",
+      "writing": "Yozish (Writing)",
+      "speaking": "Gapirish (Speaking)",
+      "grammar": "Grammatika",
+      "vocabulary": "Lug‘at"
+    }
+  },
+  "teacher": {
+    "welcome": "Xush kelibsiz, {name}",
+    "intro": "Guruh yarating va o‘quvchilaringizni qo‘shing. Topshiriqlar va baholash navbati keyingi bosqichlarda qo‘shiladi.",
+    "groups": "Mening guruhlarim",
+    "createGroup": "Guruh yaratish",
+    "groupName": "Guruh nomi",
+    "level": "Daraja",
+    "anyLevel": "Aralash",
+    "create": "Yaratish",
+    "noGroups": "Sizda hali guruh yo‘q.",
+    "students": "O‘quvchilar",
+    "noStudents": "Bu guruhda hali o‘quvchi yo‘q.",
+    "addStudent": "O‘quvchi qo‘shish",
+    "studentEmail": "O‘quvchining elektron pochtasi",
+    "add": "Qo‘shish",
+    "remove": "Olib tashlash",
+    "added": "O‘quvchi qo‘shildi.",
+    "notFound": "Bu pochta bilan o‘quvchi akkaunti topilmadi. O‘quvchidan avval ro‘yxatdan o‘tishini so‘rang.",
+    "alreadyIn": "Bu o‘quvchi allaqachon guruhda.",
+    "notStudent": "Bu akkaunt o‘quvchi akkaunti emas."
+  },
+  "school": {
+    "title": "Maktab boshqaruvi",
+    "intro": "O‘rinlar, o‘qituvchilar va maktab hisobotlari 3-bosqichda shu yerda paydo bo‘ladi."
+  },
+  "admin": {
+    "title": "Platforma boshqaruvi",
+    "stats": {
+      "users": "Foydalanuvchilar",
+      "students": "O‘quvchilar",
+      "teachers": "O‘qituvchilar",
+      "pending": "Rozilik kutilmoqda"
+    },
+    "users": "Foydalanuvchilar",
+    "search": "Ism yoki pochta bo‘yicha qidirish",
+    "name": "Ism",
+    "role": "Rol",
+    "status": "Holat",
+    "joined": "Qo‘shilgan",
+    "changeRole": "Rolni o‘zgartirish",
+    "apply": "Qo‘llash",
+    "roleChanged": "Rol yangilandi.",
+    "cannotChangeSelf": "O‘z rolingizni o‘zgartira olmaysiz.",
+    "inviteTeacher": "Yangi o‘qituvchini taklif qilish",
+    "inviteText": "Taklif xati yuboriladi. Akkaunt o‘qituvchi sifatida yaratiladi.",
+    "invite": "Taklif yuborish",
+    "invited": "Taklif yuborildi.",
+    "outbox": "Chiquvchi xatlar (sinov rejimi)",
+    "outboxText": "Hali email/SMS xizmati ulanmagan, shuning uchun xatlar yuborilmasdan shu yerda saqlanadi. Ota-ona rozilik havolalarini sinash uchun shu sahifadan foydalaning.",
+    "outboxEmpty": "Hali xatlar yo‘q.",
+    "to": "Kimga",
+    "sent": "Yaratilgan"
+  }
+}

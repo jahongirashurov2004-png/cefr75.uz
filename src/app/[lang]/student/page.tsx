@@ -1,0 +1,71 @@
+import { notFound } from "next/navigation";
+import { hasLocale } from "@/i18n/config";
+import { fmt, getDictionary } from "@/i18n/get-dictionary";
+import { getSessionProfile } from "@/modules/auth/session";
+import { createClient } from "@/lib/supabase/server";
+import { Badge, Card, PageTitle } from "@/components/ui";
+
+export default async function StudentHome({ params }: PageProps<"/[lang]/student">) {
+  const { lang } = await params;
+  if (!hasLocale(lang)) notFound();
+  const dict = await getDictionary(lang);
+  const profile = (await getSessionProfile())!;
+  const supabase = await createClient();
+
+  const [{ data: sp }, { data: memberships }] = await Promise.all([
+    supabase.from("student_profiles").select("current_level, target_level").eq("user_id", profile.id).maybeSingle(),
+    supabase.from("group_members").select("group:groups(id, name, level, teacher:profiles!groups_teacher_id_fkey(full_name))").eq("student_id", profile.id),
+  ]);
+
+  type G = { id: string; name: string; level: string | null; teacher: { full_name: string | null } | { full_name: string | null }[] | null };
+  const groups = (memberships ?? []).map((m) => (Array.isArray(m.group) ? m.group[0] : m.group) as G | null).filter(Boolean) as G[];
+  const s = dict.student.sections;
+  const sections = [s.mock, s.reading, s.listening, s.writing, s.speaking, s.grammar, s.vocabulary];
+
+  return (
+    <div className="space-y-6">
+      <PageTitle title={fmt(dict.student.welcome, { name: profile.full_name ?? "" })} subtitle={dict.student.intro} />
+      <div className="grid gap-4 sm:grid-cols-2">
+        <Card>
+          <p className="text-sm text-muted">{dict.student.currentLevel}</p>
+          <p className="mt-1 text-2xl font-bold">{sp?.current_level ?? <span className="text-base font-medium text-muted">{dict.student.notSet}</span>}</p>
+        </Card>
+        <Card>
+          <p className="text-sm text-muted">{dict.student.targetLevel}</p>
+          <p className="mt-1 text-2xl font-bold">{sp?.target_level ?? <span className="text-base font-medium text-muted">{dict.student.notSet}</span>}</p>
+        </Card>
+      </div>
+      <Card>
+        <h2 className="font-semibold">{dict.student.myGroups}</h2>
+        {groups.length === 0 ? (
+          <p className="mt-2 text-sm text-muted">{dict.student.noGroups}</p>
+        ) : (
+          <ul className="mt-3 divide-y divide-line">
+            {groups.map((g) => {
+              const t = Array.isArray(g.teacher) ? g.teacher[0] : g.teacher;
+              return (
+                <li key={g.id} className="flex items-center justify-between py-2.5 text-sm">
+                  <span className="font-medium">{g.name}</span>
+                  <span className="text-muted">
+                    {dict.student.teacher}: {t?.full_name ?? "—"} {g.level && <Badge>{g.level}</Badge>}
+                  </span>
+                </li>
+              );
+            })}
+          </ul>
+        )}
+      </Card>
+      <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+        {sections.map((name) => (
+          <Card key={name} className="opacity-80">
+            <div className="flex items-center justify-between gap-2">
+              <h3 className="font-semibold">{name}</h3>
+              <Badge tone="grey">{dict.common.comingSoon}</Badge>
+            </div>
+            <p className="mt-2 text-xs text-muted">{dict.common.comingSoonText}</p>
+          </Card>
+        ))}
+      </div>
+    </div>
+  );
+}

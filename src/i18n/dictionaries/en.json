@@ -1,0 +1,191 @@
+{
+  "meta": {
+    "title": "CEFR75 — Multilevel exam preparation",
+    "description": "Prepare for the Uzbekistan Multilevel CEFR exam: practice tests, grammar, vocabulary, writing and speaking."
+  },
+  "common": {
+    "appName": "CEFR75",
+    "login": "Log in",
+    "signup": "Sign up",
+    "logout": "Log out",
+    "dashboard": "My dashboard",
+    "language": "Language",
+    "save": "Save",
+    "saving": "Saving…",
+    "cancel": "Cancel",
+    "back": "Back",
+    "home": "Home",
+    "email": "Email",
+    "password": "Password",
+    "fullName": "Full name",
+    "comingSoon": "Coming soon",
+    "comingSoonText": "This section is being built and will open in a later stage.",
+    "estimateNote": "All scores on CEFR75 are practice estimates, not official UZBMB results.",
+    "genericError": "Something went wrong. Please try again.",
+    "required": "This field is required.",
+    "loggedInAs": "Logged in as {name}"
+  },
+  "roles": {
+    "student": "Student",
+    "teacher": "Teacher",
+    "school_admin": "School admin",
+    "platform_admin": "Platform admin",
+    "guardian": "Parent / guardian"
+  },
+  "status": {
+    "active": "Active",
+    "pending_consent": "Waiting for parent consent",
+    "pending_approval": "Waiting for approval",
+    "suspended": "Suspended",
+    "deactivated": "Deactivated"
+  },
+  "home": {
+    "heroTitle": "Prepare for the Multilevel exam with confidence",
+    "heroText": "Practice tests in the official format, clear grammar in Uzbek and Russian, vocabulary that sticks, and feedback on your writing and speaking — from B1 to C1.",
+    "ctaStart": "Start free",
+    "ctaLogin": "I already have an account",
+    "feature1Title": "Official exam format",
+    "feature1Text": "Listening (6 parts, 35 questions), Reading (5 parts, 35 questions), Writing and Speaking — built on the verified UZBMB format.",
+    "feature2Title": "Learn in your language",
+    "feature2Text": "Grammar and vocabulary explained in Uzbek or Russian, with exercises at every CEFR level.",
+    "feature3Title": "Teachers and schools",
+    "feature3Text": "Teachers create groups, set homework and see exactly where each student needs help.",
+    "disclaimer": "CEFR75 is an independent practice platform. It is not affiliated with UZBMB, and practice scores are not official results."
+  },
+  "auth": {
+    "loginTitle": "Log in to CEFR75",
+    "signupTitle": "Create your account",
+    "signupText": "Free to start. Teachers: sign up here, then ask the platform admin to activate your teacher account.",
+    "birthYear": "Year of birth",
+    "birthYearHint": "Students under 16 need a parent or guardian to confirm the account.",
+    "guardianEmail": "Parent / guardian email",
+    "guardianEmailHint": "We will send them a confirmation link.",
+    "consent": "I agree to the processing of my personal data for learning on CEFR75 (privacy policy).",
+    "passwordHint": "At least 8 characters.",
+    "noAccount": "No account yet?",
+    "haveAccount": "Already have an account?",
+    "forgot": "Forgot password?",
+    "forgotTitle": "Reset your password",
+    "forgotText": "Enter your email and we will send you a link to set a new password.",
+    "sendLink": "Send link",
+    "linkSent": "If an account exists for this email, a reset link has been sent.",
+    "resetTitle": "Set a new password",
+    "newPassword": "New password",
+    "passwordUpdated": "Your password has been updated.",
+    "checkEmailTitle": "Check your email",
+    "checkEmailText": "We sent a confirmation link to {email}. Open it to activate your account.",
+    "checkEmailGuardian": "We also sent a consent request to your parent/guardian.",
+    "errors": {
+      "invalidCredentials": "Email or password is incorrect.",
+      "emailNotConfirmed": "Please confirm your email first. Check your inbox.",
+      "userExists": "An account with this email already exists.",
+      "weakPassword": "The password must be at least 8 characters.",
+      "invalidEmail": "Please enter a valid email address.",
+      "invalidBirthYear": "Please enter a valid year of birth.",
+      "guardianRequired": "A parent/guardian email is required for students under 16.",
+      "guardianSameEmail": "The parent/guardian email must be different from yours.",
+      "consentRequired": "Please accept the data processing consent.",
+      "rateLimited": "Too many attempts. Please wait a few minutes and try again."
+    }
+  },
+  "pending": {
+    "title": "Your account is almost ready",
+    "consentText": "Because you are under 16, a parent or guardian needs to confirm your account. We sent them an email with a confirmation link.",
+    "approvalText": "Your account is waiting for approval by an administrator.",
+    "resend": "Send the request again",
+    "resent": "The request has been sent again.",
+    "changeGuardian": "Parent / guardian email"
+  },
+  "guardian": {
+    "title": "Confirm your child's CEFR75 account",
+    "text": "Your child {name} has created an account on CEFR75, an English learning platform for the Multilevel exam. Please confirm that you agree to their use of the platform and the processing of their personal data for learning purposes.",
+    "confirm": "I confirm and give consent",
+    "success": "Thank you. The account is now active.",
+    "invalid": "This link is invalid or has expired. Ask your child to send a new request.",
+    "emailSubject": "Please confirm your child's CEFR75 account",
+    "emailBody": "Hello,\n\n{name} has created an account on CEFR75 and needs your consent because they are under 16.\n\nConfirm here: {link}\n\nThis link expires in 7 days. If you did not expect this message, you can ignore it."
+  },
+  "noAccess": {
+    "title": "No access",
+    "text": "You do not have permission to open this page.",
+    "toDashboard": "Go to my dashboard"
+  },
+  "nav": {
+    "overview": "Overview",
+    "groups": "Groups",
+    "users": "Users",
+    "outbox": "Outbox"
+  },
+  "student": {
+    "welcome": "Welcome, {name}!",
+    "intro": "This is your learning space. New sections open stage by stage.",
+    "currentLevel": "Current level",
+    "targetLevel": "Target level",
+    "notSet": "Not set yet",
+    "myGroups": "My groups",
+    "noGroups": "You are not in a group yet. Your teacher can add you using your email.",
+    "teacher": "Teacher",
+    "sections": {
+      "mock": "Mock exams",
+      "reading": "Reading",
+      "listening": "Listening",
+      "writing": "Writing",
+      "speaking": "Speaking",
+      "grammar": "Grammar",
+      "vocabulary": "Vocabulary"
+    }
+  },
+  "teacher": {
+    "welcome": "Welcome, {name}",
+    "intro": "Create groups and add your students. Assignments and the marking queue come in the next stages.",
+    "groups": "My groups",
+    "createGroup": "Create a group",
+    "groupName": "Group name",
+    "level": "Level",
+    "anyLevel": "Mixed",
+    "create": "Create",
+    "noGroups": "You have no groups yet.",
+    "students": "Students",
+    "noStudents": "No students in this group yet.",
+    "addStudent": "Add a student",
+    "studentEmail": "Student's email",
+    "add": "Add",
+    "remove": "Remove",
+    "added": "Student added.",
+    "notFound": "No student account with this email. Ask the student to sign up first.",
+    "alreadyIn": "This student is already in the group.",
+    "notStudent": "This account is not a student account."
+  },
+  "school": {
+    "title": "School administration",
+    "intro": "Seats, teachers and school reports will appear here in Stage 3."
+  },
+  "admin": {
+    "title": "Platform administration",
+    "stats": {
+      "users": "Users",
+      "students": "Students",
+      "teachers": "Teachers",
+      "pending": "Waiting for consent"
+    },
+    "users": "Users",
+    "search": "Search by name or email",
+    "name": "Name",
+    "role": "Role",
+    "status": "Status",
+    "joined": "Joined",
+    "changeRole": "Change role",
+    "apply": "Apply",
+    "roleChanged": "Role updated.",
+    "cannotChangeSelf": "You cannot change your own role.",
+    "inviteTeacher": "Invite a new teacher",
+    "inviteText": "Sends an invitation email. The account is created as a teacher.",
+    "invite": "Send invitation",
+    "invited": "Invitation sent.",
+    "outbox": "Outbox (test mode)",
+    "outboxText": "No email/SMS provider is connected yet, so messages are stored here instead of being sent. Use this page to test parent consent links.",
+    "outboxEmpty": "No messages yet.",
+    "to": "To",
+    "sent": "Created"
+  }
+}
