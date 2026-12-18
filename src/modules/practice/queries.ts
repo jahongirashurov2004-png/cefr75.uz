@@ -19,11 +19,12 @@ async function signedUrl(assetId: string | null): Promise<string | null> {
 /** Published (or own/admin-visible) set with its questions. NEVER includes answer keys. */
 export async function getPracticeGroup(id: string): Promise<PracticeGroup | null> {
   const supabase = await createClient(); // RLS decides visibility
-  const { data: g } = await supabase
+  const { data: g, error } = await supabase
     .from("item_groups")
     .select("id, skill, exam_part, level, title, instructions, stimulus, audio_asset_id, image_asset_id, play_count, items(id, number, task_type, stem, options)")
     .eq("id", id)
     .maybeSingle();
+  if (error) console.error("getPracticeGroup failed:", error.message);
   if (!g || (g.skill !== "reading" && g.skill !== "listening")) return null;
   const items = [...(g.items ?? [])].sort((a, b) => a.number - b.number);
   const [audio_url, image_url] = await Promise.all([signedUrl(g.audio_asset_id), signedUrl(g.image_asset_id)]);
@@ -45,19 +46,22 @@ export async function getPracticeGroup(id: string): Promise<PracticeGroup | null
 
 export async function listPracticeGroups(skill: "reading" | "listening") {
   const supabase = await createClient();
-  const { data } = await supabase
+  // Name item columns explicitly: students may read only some columns of `items` (explanations are hidden),
+  // so an aggregate like items(count) — which needs the whole row — is refused with "permission denied".
+  const { data, error } = await supabase
     .from("item_groups")
-    .select("id, exam_part, level, title, status, items(count)")
+    .select("id, exam_part, level, title, status, items(id)")
     .eq("skill", skill)
     .eq("status", "published")
     .order("exam_part")
     .order("created_at");
+  if (error) console.error("listPracticeGroups failed:", error.message);
   return (data ?? []).map((g) => ({
     id: g.id,
     exam_part: g.exam_part ?? "",
     level: g.level,
     title: g.title,
-    count: (g.items as unknown as { count: number }[])?.[0]?.count ?? 0,
+    count: (g.items ?? []).length,
   }));
 }
 
