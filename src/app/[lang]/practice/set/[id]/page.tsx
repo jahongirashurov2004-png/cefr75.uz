@@ -30,7 +30,7 @@ export default async function PracticeSetPage({ params }: PageProps<"/[lang]/pra
         </div>
         {instr?.en && <p className="mt-4 rounded-xl border border-brand-100 bg-brand-50 px-4 py-3 text-sm font-medium text-brand-700">{instr.en}</p>}
       </div>
-      <PracticeRunner group={group} lang={lang} explanationLang={profile.explanation_locale} t={dict.practice} />
+      <PracticeRunner group={group} lang={lang} explanationLang={lang === "ru" ? "ru" : lang === "en" ? "en" : "uz"} t={dict.practice} />
     </div>
   );
 }

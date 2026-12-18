@@ -51,7 +51,7 @@ export function PracticeRunner({
   group: PracticeGroup;
   /** Interface language (reserved for future use). */
   lang?: string;
-  explanationLang: "uz" | "ru";
+  explanationLang: "uz" | "ru" | "en";
   t: RunnerText;
 }) {
   const [answers, setAnswers] = useState<Record<string, string>>({});
@@ -85,6 +85,7 @@ export function PracticeRunner({
     setStartedAt(new Date().toISOString());
   }
 
+  const onlyLetters = s.options?.every((o) => o.text.trim() === o.key) ?? false;
   const sectionFor = (n: number) => s.sections?.find((sec) => sec.from === n);
 
   return (
@@ -186,10 +187,14 @@ export function PracticeRunner({
               )}
             </div>
           )}
-          {s.options && (
-            <div className="rounded-card border border-line bg-white p-5 shadow-sm">
+        </div>
+
+        {/* Questions — the list of statements / headings / places stays in view above them */}
+        <div className="space-y-3">
+          {s.options && !onlyLetters && (
+            <div className="z-10 rounded-card border border-brand-100 bg-white p-4 shadow-sm lg:sticky lg:top-20 lg:max-h-[45vh] lg:overflow-y-auto">
               {s.optionsTitle && <p className="mb-2 text-sm font-semibold">{s.optionsTitle}</p>}
-              <ul className="space-y-1.5 text-sm">
+              <ul className="space-y-1 text-sm leading-6">
                 {s.options.map((o) => (
                   <li key={o.key}>
                     <span className="font-bold text-brand-700">{o.key})</span> {o.text}
@@ -198,10 +203,6 @@ export function PracticeRunner({
               </ul>
             </div>
           )}
-        </div>
-
-        {/* Questions */}
-        <div className="space-y-3">
           {group.items.map((item) => {
             const sec = sectionFor(item.number);
             return (
@@ -278,7 +279,11 @@ function Question({
       <div className="flex gap-3">
         <span className="grid h-7 w-7 shrink-0 place-items-center rounded-lg bg-brand-50 text-sm font-bold text-brand-700">{item.number}</span>
         <div className="min-w-0 flex-1 space-y-2.5">
-          {item.stem && <p className="text-[15px] leading-6">{item.stem}</p>}
+          {item.stem ? (
+            <p className="text-[15px] leading-6">{item.stem}</p>
+          ) : item.task_type === "choose_reply" ? (
+            <p className="text-[15px] leading-6 text-muted">🎧 Listen to sentence {item.number}. Choose the best reply.</p>
+          ) : null}
 
           {options && (
             <div className="space-y-1.5" role="radiogroup" aria-label={`Question ${item.number}`}>
