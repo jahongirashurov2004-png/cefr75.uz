@@ -262,4 +262,37 @@ delete from public.items where id = '00000000-0000-0000-0000-0000000000e2';
 commit;
 select tests.ok((select title from public.item_groups where id = '00000000-0000-0000-0000-0000000000e1') = 'T1 draft', 'Author cannot change a published set');
 select tests.ok((select count(*) from public.items where id = '00000000-0000-0000-0000-0000000000e2') = 1, 'Author cannot delete questions of a published set');
+-- ======================= Stage 3: assignments =======================
+begin;
+select set_config('request.jwt.claim.sub', :T1, true);
+set local role authenticated;
+insert into public.assignments (id, teacher_id, group_id, title, content_ref)
+  values ('00000000-0000-0000-0000-0000000000a1', :T1, '00000000-0000-0000-0000-0000000000f1', 'R1 homework', '{"kind":"item_group","id":"00000000-0000-0000-0000-0000000000c1"}');
+insert into public.assignment_submissions (assignment_id, student_id) values ('00000000-0000-0000-0000-0000000000a1', :S1);
+select tests.ok((select count(*) from public.assignments) = 1, 'Teacher can give an assignment to own group');
+commit;
+begin;
+select set_config('request.jwt.claim.sub', :T2, true);
+set local role authenticated;
+do $$ begin
+  begin
+    insert into public.assignments (teacher_id, group_id, title) values ('00000000-0000-0000-0000-00000000000c', '00000000-0000-0000-0000-0000000000f1', 'not my group');
+    raise exception 'FAIL: teacher assigned work to another teacher''s group';
+  exception when insufficient_privilege then
+    raise notice 'PASS: Teacher CANNOT give assignments to another teacher''s group';
+  end;
+end $$;
+select tests.ok((select count(*) from public.assignments) = 0, 'Other teacher cannot see the assignment');
+commit;
+begin;
+select set_config('request.jwt.claim.sub', :S1, true);
+set local role authenticated;
+select tests.ok((select count(*) from public.assignments) = 1, 'Student in the group sees the assignment');
+select tests.ok((select count(*) from public.assignment_submissions) = 1, 'Student sees own assignment record');
+commit;
+begin;
+select set_config('request.jwt.claim.sub', :S2, true);
+set local role authenticated;
+select tests.ok((select count(*) from public.assignments) = 0, 'Student outside the group does not see it');
+commit;
 \echo ALL SECURITY TESTS PASSED

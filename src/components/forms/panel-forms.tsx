@@ -5,6 +5,7 @@ import { Alert, Button, Field, Input, Select } from "@/components/ui";
 import type { FormState } from "@/modules/auth/actions";
 import { addStudentToGroup, createGroup } from "@/modules/teacher/actions";
 import { changeRole, inviteTeacher } from "@/modules/admin/actions";
+import { createAssignment } from "@/modules/assignments/actions";
 
 type Msgs = Record<string, unknown>;
 /** Text lookup: only string entries are used (dictionaries also contain nested objects). */
@@ -107,6 +108,60 @@ export function InviteTeacherForm({ lang, m }: { lang: string; m: Msgs }) {
       {(state?.ok || state?.error) && (
         <div className="sm:col-span-3">
           {state.ok ? <Alert tone="success">{str(m, "invited")}</Alert> : <Alert tone="error">{msg(m, state.error)}</Alert>}
+        </div>
+      )}
+    </form>
+  );
+}
+
+export function CreateAssignmentForm({
+  lang,
+  m,
+  groups,
+  sets,
+}: {
+  lang: string;
+  m: Msgs;
+  groups: { id: string; name: string }[];
+  sets: { id: string; label: string; skill: string }[];
+}) {
+  const [state, action, pending] = useActionState<FormState, FormData>(createAssignment, undefined);
+  const today = new Date().toISOString().slice(0, 10);
+  return (
+    <form action={action} className="grid gap-3 sm:grid-cols-2">
+      <input type="hidden" name="lang" value={lang} />
+      <Field label={str(m, "group")} htmlFor="groupId">
+        <Select id="groupId" name="groupId" required defaultValue="">
+          <option value="" disabled>{str(m, "choose")}</option>
+          {groups.map((g) => (
+            <option key={g.id} value={g.id}>{g.name}</option>
+          ))}
+        </Select>
+      </Field>
+      <Field label={str(m, "set")} htmlFor="setId">
+        <Select id="setId" name="setId" required defaultValue="">
+          <option value="" disabled>{str(m, "choose")}</option>
+          {["reading", "listening"].map((skill) => (
+            <optgroup key={skill} label={str(m, skill)}>
+              {sets.filter((x) => x.skill === skill).map((x) => (
+                <option key={x.id} value={x.id}>{x.label}</option>
+              ))}
+            </optgroup>
+          ))}
+        </Select>
+      </Field>
+      <Field label={str(m, "due")} htmlFor="due">
+        <Input id="due" name="due" type="date" min={today} />
+      </Field>
+      <Field label={str(m, "note")} htmlFor="note">
+        <Input id="note" name="note" maxLength={1000} />
+      </Field>
+      <div className="sm:col-span-2">
+        <Button type="submit" disabled={pending}>{str(m, "create")}</Button>
+      </div>
+      {state?.error && (
+        <div className="sm:col-span-2">
+          <Alert tone="error">{msg(m, state.error)}</Alert>
         </div>
       )}
     </form>

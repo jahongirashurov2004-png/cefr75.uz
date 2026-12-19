@@ -1,5 +1,6 @@
 "use server";
 
+import { recordAssignmentProgress } from "@/modules/assignments/progress";
 import { z } from "zod";
 import { createClient } from "@/lib/supabase/server";
 import { createAdminClient } from "@/lib/supabase/admin";
@@ -102,6 +103,7 @@ export async function submitPractice(raw: unknown): Promise<PracticeResult | { e
       total: 1,
     })),
   );
+  await recordAssignmentProgress(profile.id, groupId, score);
   await admin.from("progress_events").insert({
     student_id: profile.id,
     event_type: "practice_completed",

@@ -5,6 +5,7 @@ import { fmt, getDictionary } from "@/i18n/get-dictionary";
 import { getSessionProfile } from "@/modules/auth/session";
 import { createClient } from "@/lib/supabase/server";
 import { Badge, Card, PageTitle } from "@/components/ui";
+import { listStudentAssignments } from "@/modules/assignments/queries";
 
 export default async function StudentHome({ params }: PageProps<"/[lang]/student">) {
   const { lang } = await params;
@@ -13,10 +14,13 @@ export default async function StudentHome({ params }: PageProps<"/[lang]/student
   const profile = (await getSessionProfile())!;
   const supabase = await createClient();
 
-  const [{ data: sp }, { data: memberships }] = await Promise.all([
+  const [{ data: sp }, { data: memberships }, assignments] = await Promise.all([
     supabase.from("student_profiles").select("current_level, target_level").eq("user_id", profile.id).maybeSingle(),
     supabase.from("group_members").select("group:groups(id, name, level, teacher:profiles!groups_teacher_id_fkey(full_name))").eq("student_id", profile.id),
+    listStudentAssignments(profile),
   ]);
+  const a = dict.assign;
+  const date = new Intl.DateTimeFormat(lang === "uz" ? "uz-Latn" : lang, { dateStyle: "medium", timeZone: "Asia/Tashkent" });
 
   type G = { id: string; name: string; level: string | null; teacher: { full_name: string | null } | { full_name: string | null }[] | null };
   const groups = (memberships ?? []).map((m) => (Array.isArray(m.group) ? m.group[0] : m.group) as G | null).filter(Boolean) as G[];
@@ -40,6 +44,40 @@ export default async function StudentHome({ params }: PageProps<"/[lang]/student
           <p className="mt-1 text-2xl font-bold">{sp?.target_level ?? <span className="text-base font-medium text-muted">{dict.student.notSet}</span>}</p>
         </Card>
       </div>
+      <Card>
+        <h2 className="font-semibold">{a.myAssignments}</h2>
+        {assignments.length === 0 ? (
+          <p className="mt-2 text-sm text-muted">{a.noAssignments}</p>
+        ) : (
+          <ul className="mt-3 divide-y divide-line">
+            {assignments.map((x) => {
+              const overdue = x.overdue;
+              return (
+                <li key={x.id} className="flex flex-wrap items-center justify-between gap-2 py-2.5 text-sm">
+                  <span>
+                    <span className="font-medium">{x.title}</span>
+                    <span className="ml-2 text-muted">{x.group_name}</span>
+                    {x.due_at && <span className="ml-2 text-muted">· {fmt(a.dueOn, { date: date.format(new Date(x.due_at)) })}</span>}
+                    {x.instructions && <span className="mt-0.5 block text-xs text-muted">{x.instructions}</span>}
+                  </span>
+                  <span className="flex items-center gap-2">
+                    {x.done ? (
+                      <Badge tone="mint">{fmt(a.doneScore, { score: x.done.score, max: x.done.max })}</Badge>
+                    ) : (
+                      <Badge tone={overdue ? "violet" : "grey"}>{overdue ? a.overdue : a.todo}</Badge>
+                    )}
+                    {x.set_id && (
+                      <Link href={`/${lang}/practice/set/${x.set_id}`} className="font-semibold text-brand-700 hover:underline">
+                        {a.start} →
+                      </Link>
+                    )}
+                  </span>
+                </li>
+              );
+            })}
+          </ul>
+        )}
+      </Card>
       <Card>
         <h2 className="font-semibold">{dict.student.myGroups}</h2>
         {groups.length === 0 ? (
