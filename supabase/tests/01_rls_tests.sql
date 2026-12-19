@@ -189,4 +189,77 @@ do $$ begin
 end $$;
 select tests.ok((select count(*) from public.items where stem is not null or stem is null) >= 1, 'S1 can still read question stems');
 commit;
+-- ======================= Stage 4.5: content studio =======================
+-- T1 writes a draft set with a question and a key
+begin;
+select set_config('request.jwt.claim.sub', :T1, true);
+set local role authenticated;
+insert into public.item_groups (id, skill, exam_part, title, status, author_id)
+  values ('00000000-0000-0000-0000-0000000000e1', 'reading', 'R1', 'T1 draft', 'draft', :T1);
+insert into public.items (id, group_id, number, task_type, explanation)
+  values ('00000000-0000-0000-0000-0000000000e2', '00000000-0000-0000-0000-0000000000e1', 1, 'gap_fill_open', '{"en":"why"}');
+insert into public.item_keys (item_id, accepted_answers) values ('00000000-0000-0000-0000-0000000000e2', '{brain}');
+update public.item_groups set status = 'in_review', submitted_at = now() where id = '00000000-0000-0000-0000-0000000000e1';
+select tests.ok((select status from public.item_groups where id = '00000000-0000-0000-0000-0000000000e1') = 'in_review', 'Teacher can write a draft set and submit it for review');
+select tests.ok((select count(*) from public.item_groups where id = '00000000-0000-0000-0000-0000000000e1' and review_note is null) = 1, 'Teacher can read the review note column');
+do $$ begin
+  begin
+    update public.item_groups set status = 'published' where id = '00000000-0000-0000-0000-0000000000e1';
+    raise exception 'FAIL: teacher published own set';
+  exception when insufficient_privilege then
+    raise notice 'PASS: Teacher CANNOT publish (only admins publish)';
+  end;
+  begin
+    insert into public.item_groups (skill, exam_part, title, status, author_id) values ('reading', 'R1', 'x', 'published', '00000000-0000-0000-0000-00000000000b');
+    raise exception 'FAIL: teacher created a published set';
+  exception when insufficient_privilege then
+    raise notice 'PASS: Teacher CANNOT create an already-published set';
+  end;
+  begin
+    insert into public.item_groups (skill, exam_part, title, status, author_id) values ('reading', 'R1', 'x', 'draft', '00000000-0000-0000-0000-00000000000c');
+    raise exception 'FAIL: teacher created a set in another teacher''s name';
+  exception when insufficient_privilege then
+    raise notice 'PASS: Teacher CANNOT create a set in another author''s name';
+  end;
+end $$;
+commit;
+
+-- T2 and students cannot see or change T1's unpublished set
+begin;
+select set_config('request.jwt.claim.sub', :T2, true);
+set local role authenticated;
+select tests.ok((select count(*) from public.item_groups where id = '00000000-0000-0000-0000-0000000000e1') = 0, 'Other teacher cannot see an unpublished set');
+update public.item_groups set title = 'hacked' where id = '00000000-0000-0000-0000-0000000000e1';
+delete from public.item_keys where item_id = '00000000-0000-0000-0000-0000000000e2';
+commit;
+begin;
+select set_config('request.jwt.claim.sub', :S1, true);
+set local role authenticated;
+select tests.ok((select count(*) from public.item_groups where id = '00000000-0000-0000-0000-0000000000e1') = 0, 'Student cannot see a set under review');
+commit;
+select tests.ok((select title from public.item_groups where id = '00000000-0000-0000-0000-0000000000e1') = 'T1 draft', 'Other teacher could not change the set');
+select tests.ok((select count(*) from public.item_keys where item_id = '00000000-0000-0000-0000-0000000000e2') = 1, 'Other teacher could not delete its keys');
+
+-- Admin publishes; then the author can no longer change it
+begin;
+select set_config('request.jwt.claim.sub', :A, true);
+set local role authenticated;
+update public.item_groups set status = 'published', review_note = null where id = '00000000-0000-0000-0000-0000000000e1';
+select tests.ok((select status from public.item_groups where id = '00000000-0000-0000-0000-0000000000e1') = 'published', 'Admin can publish a set under review');
+commit;
+begin;
+select set_config('request.jwt.claim.sub', :T1, true);
+set local role authenticated;
+do $$ begin
+  begin
+    update public.item_groups set title = 'changed after publishing' where id = '00000000-0000-0000-0000-0000000000e1';
+    raise exception 'FAIL: author changed a published set';
+  exception when insufficient_privilege then
+    raise notice 'PASS: Author is refused when changing a published set';
+  end;
+end $$;
+delete from public.items where id = '00000000-0000-0000-0000-0000000000e2';
+commit;
+select tests.ok((select title from public.item_groups where id = '00000000-0000-0000-0000-0000000000e1') = 'T1 draft', 'Author cannot change a published set');
+select tests.ok((select count(*) from public.items where id = '00000000-0000-0000-0000-0000000000e2') = 1, 'Author cannot delete questions of a published set');
 \echo ALL SECURITY TESTS PASSED

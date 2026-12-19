@@ -2,6 +2,7 @@
 
 import { useMemo, useState, useTransition } from "react";
 import { submitPractice } from "@/modules/practice/actions";
+import { scoreAll, type ItemKey } from "@/modules/practice/marking";
 import { REVEAL_AFTER_ATTEMPTS, TFNI_OPTIONS, type ItemFeedback, type Multi, type PracticeGroup, type PracticeItem, type PracticeResult } from "@/modules/practice/types";
 import { AudioPlayer } from "./audio-player";
 
@@ -54,6 +55,7 @@ export function PracticeRunner({
   group,
   explanationLang,
   previousAttempts = 0,
+  preview,
   t,
 }: {
   group: PracticeGroup;
@@ -62,6 +64,8 @@ export function PracticeRunner({
   explanationLang: "uz" | "ru" | "en";
   /** Completed attempts at this set before the page was opened. */
   previousAttempts?: number;
+  /** Studio preview (authors only): marked in the browser with the set's own keys, everything shown, nothing saved. */
+  preview?: { keys: Record<string, ItemKey>; explanations: Record<string, Multi | null>; transcript: string | null };
   t: RunnerText;
 }) {
   const [answers, setAnswers] = useState<Record<string, string>>({});
@@ -82,6 +86,23 @@ export function PracticeRunner({
 
   function submit() {
     setError(null);
+    if (preview) {
+      const { results, score, max } = scoreAll(group.items, answers, preview.keys);
+      const feedback: Record<string, ItemFeedback> = {};
+      for (const item of group.items) {
+        const key = preview.keys[item.id];
+        feedback[item.id] = {
+          correct: results[item.id].correct,
+          reason: results[item.id].reason,
+          given: answers[item.id] ?? "",
+          correctAnswer: item.task_type === "gap_fill_open" ? (key?.accepted_answers ?? []).join(" / ") : (key?.correct_option ?? ""),
+          explanation: preview.explanations[item.id] ?? null,
+        };
+      }
+      setResult({ score, max, feedback, transcript: preview.transcript, attempt: REVEAL_AFTER_ATTEMPTS, revealed: true });
+      window.scrollTo({ top: 0, behavior: "smooth" });
+      return;
+    }
     startTransition(async () => {
       const r = await submitPractice({ groupId: group.id, answers, startedAt });
       if ("error" in r) setError(t.error);
@@ -125,7 +146,7 @@ export function PracticeRunner({
             </span>
             <span className="text-muted"> / {result.max}</span>
           </p>
-          <p className="mt-1 text-sm text-muted">{fill(t.attempt, { n: result.attempt, max: REVEAL_AFTER_ATTEMPTS })}</p>
+          {!preview && <p className="mt-1 text-sm text-muted">{fill(t.attempt, { n: result.attempt, max: REVEAL_AFTER_ATTEMPTS })}</p>}
           <p className={`mt-3 rounded-xl px-4 py-2.5 text-sm ${result.revealed ? "bg-mint-50 text-ink" : "bg-brand-50 text-brand-700"}`}>
             {result.revealed ? t.revealedNote : fill(t.hiddenNote, { max: REVEAL_AFTER_ATTEMPTS })}
           </p>
@@ -270,7 +291,7 @@ export function PracticeRunner({
               <div className="flex items-center justify-between gap-3">
                 <span className="text-sm text-muted">
                   {t.answered}: {answeredCount} / {group.items.length}
-                  {nextAttempt <= REVEAL_AFTER_ATTEMPTS && (
+                  {!preview && nextAttempt <= REVEAL_AFTER_ATTEMPTS && (
                     <span className="ml-3">{fill(t.attempt, { n: nextAttempt, max: REVEAL_AFTER_ATTEMPTS })}</span>
                   )}
                 </span>

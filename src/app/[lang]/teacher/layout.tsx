@@ -16,6 +16,7 @@ export default async function TeacherLayout({ children, params }: LayoutProps<"/
       nav={[
         { href: `/${lang}/teacher`, label: dict.nav.overview },
         { href: `/${lang}/teacher/groups`, label: dict.nav.groups },
+        { href: `/${lang}/studio`, label: dict.nav.studio },
       ]}
     >
       {children}

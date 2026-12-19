@@ -3,6 +3,7 @@ import path from "node:path";
 import { describe, expect, it } from "vitest";
 import { markItem, normalizeAnswer } from "./marking";
 import { PART_FORMATS, type ContentGroup } from "./content-format";
+import { validateSet } from "@/modules/studio/validate";
 
 const root = path.resolve(__dirname, "../../../content");
 const files = ["reading", "listening"].flatMap((dir) => {
@@ -26,6 +27,8 @@ describe.each(groups.map((g) => [g.slug, g] as const))("%s", (_slug, g) => {
   const fmt = PART_FORMATS[g.exam_part];
 
   it("uses a known official part", () => expect(fmt).toBeDefined());
+
+  it("passes the studio validator (same rules as Publish)", () => expect(validateSet(g)).toEqual([]));
 
   it("has exactly the official question numbers", () => {
     const nums = g.items.map((i) => i.number);

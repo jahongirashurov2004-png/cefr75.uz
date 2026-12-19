@@ -3,6 +3,7 @@
  * Used to validate every content set before it is published.
  */
 import type { TaskType } from "./marking";
+import type { Stimulus } from "./types";
 
 export type PartFormat = {
   first: number;
@@ -44,12 +45,7 @@ export type ContentGroup = {
   level: string;
   title: string;
   instructions: { en: string };
-  stimulus: {
-    passage?: string;
-    paragraphs?: { label: string; text: string }[];
-    texts?: { number: number; body: string }[];
-    options?: { key: string; text: string }[];
-  };
+  stimulus: Stimulus;
   transcript?: string;
   items: ContentItem[];
 };
