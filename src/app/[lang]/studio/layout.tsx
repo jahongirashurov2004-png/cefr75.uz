@@ -17,6 +17,7 @@ export default async function StudioLayout({ children, params }: LayoutProps<"/[
           { href: `/${lang}/admin/users`, label: dict.nav.users },
           { href: `/${lang}/teacher/groups`, label: dict.nav.groups },
           { href: `/${lang}/teacher/assignments`, label: dict.nav.assignments },
+          { href: `/${lang}/teacher/announcements`, label: dict.nav.announcements },
           { href: `/${lang}/studio`, label: dict.nav.studio },
           { href: `/${lang}/admin/outbox`, label: dict.nav.outbox },
         ]
@@ -24,6 +25,7 @@ export default async function StudioLayout({ children, params }: LayoutProps<"/[
           { href: `/${lang}/teacher`, label: dict.nav.overview },
           { href: `/${lang}/teacher/groups`, label: dict.nav.groups },
           { href: `/${lang}/teacher/assignments`, label: dict.nav.assignments },
+          { href: `/${lang}/teacher/announcements`, label: dict.nav.announcements },
           { href: `/${lang}/studio`, label: dict.nav.studio },
         ];
   return (

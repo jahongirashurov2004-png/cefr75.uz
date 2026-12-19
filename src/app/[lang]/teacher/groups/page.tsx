@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { notFound } from "next/navigation";
 import { hasLocale } from "@/i18n/config";
 import { getDictionary } from "@/i18n/get-dictionary";
@@ -49,7 +50,7 @@ export default async function TeacherGroups({ params }: PageProps<"/[lang]/teach
                 {members.map((s) => (
                   <li key={s.id} className="flex items-center justify-between gap-2 py-2 text-sm">
                     <span>
-                      <span className="font-medium">{s.full_name ?? "—"}</span> <span className="text-muted">{s.email}</span>
+                      <Link href={`/${lang}/teacher/students/${s.id}`} className="font-medium hover:text-brand-700 hover:underline">{s.full_name ?? "—"}</Link> <span className="text-muted">{s.email}</span>
                     </span>
                     <form action={removeStudentFromGroup}>
                       <input type="hidden" name="lang" value={lang} />

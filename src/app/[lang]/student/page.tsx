@@ -6,6 +6,11 @@ import { getSessionProfile } from "@/modules/auth/session";
 import { createClient } from "@/lib/supabase/server";
 import { Badge, Card, PageTitle } from "@/components/ui";
 import { listStudentAssignments } from "@/modules/assignments/queries";
+import { listMyAnnouncements } from "@/modules/announcements/queries";
+import { getStudentProgress } from "@/modules/progress/queries";
+import { AnnouncementList } from "@/components/announcements/announcement-list";
+import { MarkAnnouncementsRead } from "@/components/announcements/mark-read";
+import { PartResults, ProgressTiles, WeakTypes } from "@/components/progress/progress-panels";
 
 export default async function StudentHome({ params }: PageProps<"/[lang]/student">) {
   const { lang } = await params;
@@ -15,10 +20,12 @@ export default async function StudentHome({ params }: PageProps<"/[lang]/student
   if (!profile) notFound(); // the layout redirects signed-out visitors; this page may render alongside it
   const supabase = await createClient();
 
-  const [{ data: sp }, { data: memberships }, assignments] = await Promise.all([
+  const [{ data: sp }, { data: memberships }, assignments, announcements, progress] = await Promise.all([
     supabase.from("student_profiles").select("current_level, target_level").eq("user_id", profile.id).maybeSingle(),
     supabase.from("group_members").select("group:groups(id, name, level, teacher:profiles!groups_teacher_id_fkey(full_name))").eq("student_id", profile.id),
     listStudentAssignments(profile),
+    listMyAnnouncements(profile),
+    getStudentProgress(profile.id),
   ]);
   const a = dict.assign;
   const date = new Intl.DateTimeFormat(lang === "uz" ? "uz-Latn" : lang, { dateStyle: "medium", timeZone: "Asia/Tashkent" });
@@ -35,6 +42,14 @@ export default async function StudentHome({ params }: PageProps<"/[lang]/student
   return (
     <div className="space-y-6">
       <PageTitle title={fmt(dict.student.welcome, { name: profile.full_name ?? "" })} subtitle={dict.student.intro} />
+      {announcements.length > 0 && (
+        <Card>
+          <h2 className="font-semibold">{dict.ann.inbox}</h2>
+          <AnnouncementList items={announcements} lang={lang} t={dict.ann} />
+          <MarkAnnouncementsRead when={announcements.some((x) => x.isNew)} />
+        </Card>
+      )}
+      <ProgressTiles p={progress} t={dict.progress} />
       <div className="grid gap-4 sm:grid-cols-2">
         <Card>
           <p className="text-sm text-muted">{dict.student.currentLevel}</p>
@@ -79,6 +94,10 @@ export default async function StudentHome({ params }: PageProps<"/[lang]/student
           </ul>
         )}
       </Card>
+      <div className="grid gap-4 lg:grid-cols-[3fr_2fr]">
+        <PartResults p={progress} t={dict.progress} lang={lang} />
+        <WeakTypes p={progress} t={dict.progress} lang={lang} />
+      </div>
       <Card>
         <h2 className="font-semibold">{dict.student.myGroups}</h2>
         {groups.length === 0 ? (

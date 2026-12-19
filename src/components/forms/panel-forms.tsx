@@ -6,6 +6,7 @@ import type { FormState } from "@/modules/auth/actions";
 import { addStudentToGroup, createGroup } from "@/modules/teacher/actions";
 import { changeRole, inviteTeacher } from "@/modules/admin/actions";
 import { createAssignment } from "@/modules/assignments/actions";
+import { postAnnouncement } from "@/modules/announcements/actions";
 
 type Msgs = Record<string, unknown>;
 /** Text lookup: only string entries are used (dictionaries also contain nested objects). */
@@ -164,6 +165,42 @@ export function CreateAssignmentForm({
           <Alert tone="error">{msg(m, state.error)}</Alert>
         </div>
       )}
+    </form>
+  );
+}
+
+export function AnnouncementForm({ lang, m, groups, canPostToAll }: { lang: string; m: Msgs; groups: { id: string; name: string }[]; canPostToAll: boolean }) {
+  const [state, action, pending] = useActionState<FormState, FormData>(postAnnouncement, undefined);
+  const ref = useResetOnSuccess(state);
+  return (
+    <form ref={ref} action={action} className="grid gap-3">
+      <input type="hidden" name="lang" value={lang} />
+      <Field label={str(m, "to")} htmlFor="target">
+        <Select id="target" name="target" required defaultValue={groups[0]?.id ?? "all"}>
+          {groups.map((g) => (
+            <option key={g.id} value={g.id}>{g.name}</option>
+          ))}
+          {canPostToAll && <option value="all">{str(m, "everyone")}</option>}
+        </Select>
+      </Field>
+      <Field label={str(m, "heading")} htmlFor="title">
+        <Input id="title" name="title" required maxLength={150} />
+      </Field>
+      <Field label={str(m, "body")} htmlFor="body">
+        <textarea
+          id="body"
+          name="body"
+          required
+          maxLength={3000}
+          rows={4}
+          className="w-full rounded-xl border border-line bg-white px-3 py-2 text-[15px] outline-none focus:border-brand-500 focus:ring-2 focus:ring-brand-100"
+        />
+      </Field>
+      <div className="flex items-center gap-3">
+        <Button type="submit" disabled={pending}>{str(m, "post")}</Button>
+        {state?.ok && <span className="text-sm text-mint-600">{str(m, "posted")}</span>}
+      </div>
+      {state?.error && <Alert tone="error">{msg(m, state.error)}</Alert>}
     </form>
   );
 }

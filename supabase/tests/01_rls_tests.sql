@@ -295,4 +295,52 @@ select set_config('request.jwt.claim.sub', :S2, true);
 set local role authenticated;
 select tests.ok((select count(*) from public.assignments) = 0, 'Student outside the group does not see it');
 commit;
+-- ======================= Stage 3: announcements =======================
+begin;
+select set_config('request.jwt.claim.sub', :T1, true);
+set local role authenticated;
+insert into public.announcements (id, author_id, group_id, title, body) values ('00000000-0000-0000-0000-0000000000b1', :T1, '00000000-0000-0000-0000-0000000000f1', 'Test on Friday', 'Revise Part 3.');
+do $$ begin
+  begin
+    insert into public.announcements (author_id, title, body) values ('00000000-0000-0000-0000-00000000000b', 'To everyone', 'x');
+    raise exception 'FAIL: teacher posted to everyone';
+  exception when insufficient_privilege then
+    raise notice 'PASS: Teacher CANNOT post to everyone (admins only)';
+  end;
+end $$;
+commit;
+begin;
+select set_config('request.jwt.claim.sub', :T2, true);
+set local role authenticated;
+do $$ begin
+  begin
+    insert into public.announcements (author_id, group_id, title, body) values ('00000000-0000-0000-0000-00000000000c', '00000000-0000-0000-0000-0000000000f1', 'not my group', 'x');
+    raise exception 'FAIL: teacher posted to another teacher''s group';
+  exception when insufficient_privilege then
+    raise notice 'PASS: Teacher CANNOT post to another teacher''s group';
+  end;
+end $$;
+commit;
+begin;
+select set_config('request.jwt.claim.sub', :A, true);
+set local role authenticated;
+insert into public.announcements (author_id, title, body) values (:A, 'Platform news', 'New sets added.');
+commit;
+insert into public.notifications (id, user_id, kind, payload) values
+  ('00000000-0000-0000-0000-0000000000b2', :S1, 'announcement', '{"announcement_id":"00000000-0000-0000-0000-0000000000b1"}'),
+  ('00000000-0000-0000-0000-0000000000b3', :S2, 'announcement', '{"announcement_id":"00000000-0000-0000-0000-0000000000b1"}');
+begin;
+select set_config('request.jwt.claim.sub', :S1, true);
+set local role authenticated;
+select tests.ok((select count(*) from public.announcements) = 2, 'Student sees own group''s and platform-wide announcements');
+update public.notifications set read_at = now();
+select tests.ok((select count(*) from public.notifications) = 1, 'Student sees only own notifications');
+commit;
+begin;
+select set_config('request.jwt.claim.sub', :S2, true);
+set local role authenticated;
+select tests.ok((select count(*) from public.announcements) = 1, 'Student outside the group sees only platform-wide announcements');
+commit;
+select tests.ok((select read_at is null from public.notifications where id = '00000000-0000-0000-0000-0000000000b3'), 'Student could not mark another student''s notification as read');
+select tests.ok((select read_at is not null from public.notifications where id = '00000000-0000-0000-0000-0000000000b2'), 'Student can mark own notification as read');
 \echo ALL SECURITY TESTS PASSED
