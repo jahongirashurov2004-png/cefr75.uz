@@ -136,7 +136,7 @@ const terms: Record<Locale, LegalDoc> = {
         "Platformadagi ballar va darajalar rasmiy imtihon natijasining taxminiy bahosi hisoblanadi va rasmiy natijani kafolatlamaydi.",
       ]},
       { h: "2. Beta bosqichi", p: [
-        "Platforma hozir sinov (beta) bosqichida: ro‘yxatdan o‘tish taklif kodi orqali amalga oshiriladi, ayrim bo‘limlar o‘zgarishi yoki vaqtincha ishlamasligi mumkin. Xatolarni «Fikr bildirish» tugmasi orqali xabar qilishingizni so‘raymiz.",
+        "Platforma hozir sinov (beta) bosqichida: ro‘yxatdan o‘tish vaqtincha taklif kodi bilan cheklanishi, ayrim bo‘limlar o‘zgarishi yoki vaqtincha ishlamasligi mumkin. Xatolarni «Fikr bildirish» tugmasi orqali xabar qilishingizni so‘raymiz.",
       ]},
       { h: "3. Hisob", p: [
         "To‘g‘ri ma’lumot kiriting va parolingizni boshqalarga bermang. Bitta hisobdan faqat bir kishi foydalanadi. 16 yoshgacha bo‘lgan o‘quvchilar ota-ona yoki vasiy roziligi bilan ro‘yxatdan o‘tadi.",
@@ -168,7 +168,7 @@ const terms: Record<Locale, LegalDoc> = {
         "Баллы и уровни на платформе — это примерная оценка результата официального экзамена, а не гарантия.",
       ]},
       { h: "2. Бета-версия", p: [
-        "Платформа сейчас в тестовом (бета) режиме: регистрация по коду приглашения, отдельные разделы могут меняться или временно не работать. Пожалуйста, сообщайте об ошибках через кнопку «Отзыв».",
+        "Платформа сейчас в тестовом (бета) режиме: регистрация может временно быть только по коду приглашения, отдельные разделы могут меняться или временно не работать. Пожалуйста, сообщайте об ошибках через кнопку «Отзыв».",
       ]},
       { h: "3. Аккаунт", p: [
         "Указывайте верные данные и никому не передавайте пароль. Одним аккаунтом пользуется один человек. Ученики младше 16 лет регистрируются с согласия родителя или опекуна.",
@@ -200,7 +200,7 @@ const terms: Record<Locale, LegalDoc> = {
         "Scores and levels on the platform are an estimate of an official exam result, not a guarantee.",
       ]},
       { h: "2. Beta", p: [
-        "The platform is in a test (beta) phase: sign-up is by invite code, and some sections may change or be temporarily unavailable. Please report problems with the Feedback button.",
+        "The platform is in a test (beta) phase: sign-up may at times be limited to invite codes, and some sections may change or be temporarily unavailable. Please report problems with the Feedback button.",
       ]},
       { h: "3. Your account", p: [
         "Give correct details and do not share your password. One account is for one person. Students under 16 sign up with a parent's or guardian's consent.",
