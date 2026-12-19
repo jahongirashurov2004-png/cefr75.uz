@@ -30,6 +30,12 @@ export type RunnerText = {
   fixAnswers: string;
   revealedNote: string;
   startOver: string;
+  tabText: string;
+  tabQuestions: string;
+  showExplanation: string;
+  hideExplanation: string;
+  explanationLater: string;
+  modeLocked: string;
 };
 
 const fill = (tpl: string, v: Record<string, string | number>) => tpl.replace(/\{(\w+)\}/g, (_, k) => String(v[k] ?? ""));
@@ -78,6 +84,10 @@ export function PracticeRunner({
   const [attemptsDone, setAttemptsDone] = useState(previousAttempts);
   /** Right/wrong marks from the last check, kept while the student fixes answers (attempts 1–2). */
   const [marks, setMarks] = useState<Record<string, boolean> | null>(null);
+  /** Listening: once the recording was played in exam mode, practice mode is locked for this attempt. */
+  const [listened, setListened] = useState(false);
+  /** Small screens: show the text or the questions. */
+  const [tab, setTab] = useState<"text" | "questions">("text");
   const s = group.stimulus;
   const done = result !== null;
 
@@ -119,6 +129,7 @@ export function PracticeRunner({
     if (!result) return;
     setMarks(Object.fromEntries(Object.entries(result.feedback).map(([id, f]) => [id, f.correct])));
     setResult(null);
+    setListened(false);
     setStartedAt(new Date().toISOString());
   }
 
@@ -127,11 +138,13 @@ export function PracticeRunner({
     setAnswers({});
     setMarks(null);
     setResult(null);
+    setListened(false);
     setStartedAt(new Date().toISOString());
   }
 
   const nextAttempt = attemptsDone + 1;
 
+  const hasText = !!(s.title || s.passage || s.paragraphs || s.texts || group.image_url);
   const onlyLetters = s.options?.every((o) => o.text.trim() === o.key) ?? false;
   const sectionFor = (n: number) => s.sections?.find((sec) => sec.from === n);
 
@@ -184,11 +197,13 @@ export function PracticeRunner({
               </button>
               <button
                 onClick={() => setExamMode(false)}
-                className={`rounded-lg px-3 py-1.5 font-medium ${!examMode ? "bg-brand-600 text-white" : "bg-surface text-muted"}`}
+                disabled={examMode && listened}
+                title={examMode && listened ? t.modeLocked : undefined}
+                className={`rounded-lg px-3 py-1.5 font-medium disabled:cursor-not-allowed disabled:opacity-50 ${!examMode ? "bg-brand-600 text-white" : "bg-surface text-muted"}`}
               >
                 {t.practiceMode}
               </button>
-              <span className="text-xs text-muted">{t.modeHint}</span>
+              <span className="text-xs text-muted">{examMode && listened ? t.modeLocked : t.modeHint}</span>
             </div>
           )}
           {group.audio_url ? (
@@ -197,6 +212,10 @@ export function PracticeRunner({
               src={group.audio_url}
               maxPlays={examMode && !done ? group.play_count : null}
               labels={{ playsLeft: t.playsLeft, play: t.play }}
+              onStart={async () => {
+                setListened(true);
+                return true;
+              }}
             />
           ) : (
             <p className="text-sm text-muted">🔇 Audio coming soon.</p>
@@ -212,9 +231,29 @@ export function PracticeRunner({
         </div>
       )}
 
-      <div className="grid gap-6 lg:grid-cols-2">
+      {hasText && (
+        <div className="sticky top-[var(--hdr)] z-20 -mx-1 flex gap-1 rounded-xl border border-line bg-white/95 p-1 shadow-sm backdrop-blur lg:hidden" role="tablist">
+          {(["text", "questions"] as const).map((k) => (
+            <button
+              key={k}
+              role="tab"
+              aria-selected={tab === k}
+              onClick={() => {
+                setTab(k);
+                window.scrollTo({ top: 0 });
+              }}
+              className={`flex-1 rounded-lg px-3 py-2 text-sm font-semibold ${tab === k ? "bg-brand-600 text-white" : "text-muted"}`}
+            >
+              {k === "text" ? t.tabText : `${t.tabQuestions} (${answeredCount}/${group.items.length})`}
+            </button>
+          ))}
+        </div>
+      )}
+
+      {/* Desktop: text and questions side by side, each scrolling on its own inside one screen-high frame. */}
+      <div className={`grid gap-6 ${hasText ? "lg:h-[calc(100dvh-var(--hdr)-4.5rem)] lg:grid-cols-2" : ""}`}>
         {/* Stimulus */}
-        <div className="space-y-4 lg:sticky lg:top-20 lg:max-h-[calc(100vh-6rem)] lg:overflow-y-auto">
+        <div className={`space-y-4 lg:overflow-y-auto lg:overscroll-contain lg:pr-1 ${hasText && tab !== "text" ? "hidden lg:block" : ""} ${hasText ? "" : "hidden"}`}>
           {(s.title || s.passage || s.paragraphs || s.texts || group.image_url) && (
             <div className="rounded-card border border-line bg-white p-5 shadow-sm">
               {s.title && <h2 className="mb-3 text-lg font-bold">{s.title}</h2>}
@@ -246,10 +285,10 @@ export function PracticeRunner({
           )}
         </div>
 
-        {/* Questions — the list of statements / headings / places stays in view above them */}
-        <div className="space-y-3">
+        {/* Questions — the list of statements / headings / places stays at the top of this column */}
+        <div className={`space-y-3 lg:overflow-y-auto lg:overscroll-contain lg:pr-1 ${hasText && tab !== "questions" ? "hidden lg:block" : ""}`}>
           {s.options && !onlyLetters && (
-            <div className="z-10 rounded-card border border-brand-100 bg-white p-4 shadow-sm lg:sticky lg:top-20 lg:max-h-[45vh] lg:overflow-y-auto">
+            <div className="rounded-card border border-brand-100 bg-white p-4 shadow-sm">
               {s.optionsTitle && <p className="mb-2 text-sm font-semibold">{s.optionsTitle}</p>}
               <ul className="space-y-1 text-sm leading-6">
                 {s.options.map((o) => (
@@ -286,7 +325,7 @@ export function PracticeRunner({
           })}
 
           {!done && (
-            <div className="sticky bottom-4 rounded-card border border-line bg-white/95 p-4 shadow-lg backdrop-blur">
+            <div className="sticky bottom-4 z-10 rounded-card border border-line bg-white/95 p-4 shadow-lg backdrop-blur lg:bottom-0">
               {error && <p className="mb-2 text-sm text-danger-600">{error}</p>}
               <div className="flex items-center justify-between gap-3">
                 <span className="text-sm text-muted">
@@ -335,6 +374,8 @@ export function Question({
   t: RunnerText;
 }) {
   const ok = feedback ? feedback.correct : mark;
+  const [showWhy, setShowWhy] = useState(false);
+  const why = feedback?.explanation ? pick(feedback.explanation, el) : "";
   const border = ok === true ? "border-mint-600 bg-mint-50/40" : ok === false ? "border-danger-600 bg-danger-50/40" : "border-line bg-white";
   const options =
     item.task_type === "tfni" ? TFNI_OPTIONS : item.task_type === "mcq" || item.task_type === "choose_reply" ? (item.options ?? []) : null;
@@ -377,12 +418,12 @@ export function Question({
               disabled={done}
               onChange={(e) => onChange(e.target.value)}
               aria-label={`Question ${item.number}`}
-              className="rounded-xl border border-line bg-white px-3 py-2 text-sm"
+              className="w-full max-w-full rounded-xl border border-line bg-white px-3 py-2 text-sm sm:w-auto"
             >
               <option value="">—</option>
               {sharedOptions.map((o) => (
                 <option key={o.key} value={o.key}>
-                  {o.key}
+                  {o.text.trim() && o.text.trim() !== o.key ? `${o.key}) ${o.text.length > 70 ? `${o.text.slice(0, 68)}…` : o.text}` : o.key}
                 </option>
               ))}
             </select>
@@ -402,6 +443,9 @@ export function Question({
             />
           )}
 
+          {feedback && feedback.correctAnswer === null && !feedback.correct && (
+            <p className="text-xs text-muted">💡 {tt.explanationLater}</p>
+          )}
           {feedback && feedback.correctAnswer === null && feedback.reason === "word_limit" && (
             <p className="text-xs text-danger-600">{tt.wordLimit}</p>
           )}
@@ -419,10 +463,18 @@ export function Question({
                 <span className="text-muted">{tt.correctAnswer}:</span>{" "}
                 <span className="font-semibold text-mint-600">{feedback.correctAnswer}</span>
               </p>
-              {feedback.explanation && pick(feedback.explanation, el) && (
-                <p className="text-muted">
-                  <span className="font-medium text-ink">{tt.explanation}:</span> {pick(feedback.explanation, el)}
-                </p>
+              {why && (
+                <div>
+                  <button
+                    type="button"
+                    onClick={() => setShowWhy((v) => !v)}
+                    aria-expanded={showWhy}
+                    className={`mt-1 rounded-lg px-2.5 py-1 text-xs font-semibold ${feedback.correct ? "text-brand-700 hover:bg-brand-50" : "bg-danger-50 text-danger-600 hover:opacity-90"}`}
+                  >
+                    💡 {showWhy ? tt.hideExplanation : tt.showExplanation}
+                  </button>
+                  {showWhy && <p className="mt-1.5 rounded-lg bg-white/70 px-3 py-2 text-muted">{why}</p>}
+                </div>
               )}
             </div>
           )}

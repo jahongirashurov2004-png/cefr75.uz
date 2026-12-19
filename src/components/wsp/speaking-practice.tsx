@@ -132,7 +132,7 @@ export function SpeakingPractice({ lang, id, set, parts, saved, t }: { lang: str
   return (
     <div className="space-y-5">
       <audio ref={audio} className="hidden" />
-      <div className="sticky top-16 z-30 flex flex-wrap items-center gap-3 rounded-card border border-line bg-white/95 p-3 shadow-sm backdrop-blur">
+      <div className="sticky top-[var(--hdr)] z-30 flex flex-wrap items-center gap-3 rounded-card border border-line bg-white/95 p-3 shadow-sm backdrop-blur">
         <span className="text-sm text-muted">{fill(t.savedOf, { n: savedCount, of: slots.length })}</span>
         {err && <span className="text-sm text-danger-600">{err}</span>}
         <button

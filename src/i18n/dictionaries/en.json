@@ -23,7 +23,10 @@
     "estimateNote": "All scores on CEFR75 are practice estimates, not official UZBMB results.",
     "genericError": "Something went wrong. Please try again.",
     "required": "This field is required.",
-    "loggedInAs": "Logged in as {name}"
+    "loggedInAs": "Logged in as {name}",
+    "logoutConfirmTitle": "Log out?",
+    "logoutConfirmText": "You will need your email and password to sign in again.",
+    "menu": "Main menu"
   },
   "roles": {
     "student": "Student",
@@ -50,7 +53,9 @@
     "feature2Text": "Grammar and vocabulary explained in Uzbek or Russian, with exercises at every CEFR level.",
     "feature3Title": "Teachers and schools",
     "feature3Text": "Teachers create groups, set homework and see exactly where each student needs help.",
-    "disclaimer": "CEFR75 is an independent practice platform. It is not affiliated with UZBMB, and practice scores are not official results."
+    "disclaimer": "CEFR75 is an independent practice platform. It is not affiliated with UZBMB, and practice scores are not official results.",
+    "ctaDashboard": "Go to my dashboard",
+    "welcomeBack": "Welcome back, {name}!"
   },
   "auth": {
     "loginTitle": "Log in to CEFR75",
@@ -240,7 +245,13 @@
     "hiddenNote": "Wrong answers are marked in red. Fix them and check again. The correct answers and explanations appear after attempt {max}.",
     "fixAnswers": "Fix my answers",
     "revealedNote": "The correct answers and explanations are now shown.",
-    "startOver": "Start again"
+    "startOver": "Start again",
+    "tabText": "Text",
+    "tabQuestions": "Questions",
+    "showExplanation": "Show explanation",
+    "hideExplanation": "Hide explanation",
+    "explanationLater": "The explanation for this question opens after attempt 3. Look at the text again and try once more.",
+    "modeLocked": "You have started listening in exam mode, so practice mode opens after you check your answers."
   },
   "studio": {
     "title": "Content studio",
@@ -584,9 +595,9 @@
     "min45": "45 min",
     "min60": "60 min",
     "min15": "about 15 min",
-    "markedNote": "Writing and Speaking are marked by a teacher. Your level appears when marking is finished. You can do Speaking later.",
+    "markedNote": "Writing and Speaking are marked by a person (your teacher, or the CEFR75 team). Your level appears when marking is finished. You can do Speaking later.",
     "beingMarked": "Being marked",
-    "beingMarkedHelp": "A teacher is marking this section. You will get a notification.",
+    "beingMarkedHelp": "This section is being marked. You will get a notification.",
     "marksOf": "{raw} of {max} marks",
     "levelPending": "Your level will appear when {sections} is marked.",
     "yourWriting": "Your writing",
@@ -804,8 +815,8 @@
   "wsp": {
     "writingTitle": "Writing practice",
     "speakingTitle": "Speaking practice",
-    "writingIntro": "Practise the official Writing tasks (1.1, 1.2, Part 2). Write at your own pace or with a timer, then send your work to your teacher for marks and comments.",
-    "speakingIntro": "Practise the official Speaking parts. Listen to each question, prepare, record — you can listen back and record again before you send. Your teacher marks it and leaves comments.",
+    "writingIntro": "Practise the official Writing tasks (1.1, 1.2, Part 2). Write at your own pace or with a timer, then send your work for marks and comments.",
+    "speakingIntro": "Practise the official Speaking parts. Listen to each question, prepare, record — you can listen back and record again before you send it for marks and comments.",
     "writingCard": "Official Writing tasks, word count, teacher's marks and comments.",
     "speakingCard": "Record your answers part by part, re-record, get your teacher's feedback.",
     "errParts": "Choose at least one task or part.",
@@ -854,7 +865,11 @@
     "deleteDraft": "Delete this draft",
     "deleteConfirm": "Delete this draft? This can't be undone.",
     "estimateTitle": "Estimated score for the whole set",
-    "markedNotice": "Your {skill} practice has been marked."
+    "markedNotice": "Your {skill} practice has been marked.",
+    "markedByTeacher": "Your work is marked by your teacher: {names}.",
+    "markedByTeam": "You are not in a teacher's group, so the CEFR75 team marks your work. If you join a teacher's group, your teacher will mark it.",
+    "sentTeacher": "Sent to your teacher ({names}). You'll see a notice on your home page when it's marked.",
+    "sentTeam": "Sent to the CEFR75 team for marking. You'll see a notice on your home page when it's marked."
   },
   "library": {
     "kind_writing": "Writing sets",

@@ -84,7 +84,7 @@ export function EditorShell<K extends LibraryKind>({
 
   return (
     <div className="space-y-4">
-      <div className="sticky top-16 z-30 flex flex-wrap items-center gap-2 rounded-card border border-line bg-white/95 p-3 shadow-sm backdrop-blur">
+      <div className="sticky top-[var(--hdr)] z-30 flex flex-wrap items-center gap-2 rounded-card border border-line bg-white/95 p-3 shadow-sm backdrop-blur">
         <span className={`rounded-lg px-2 py-0.5 text-xs font-bold uppercase ${tone[status]}`}>{t[`status_${status}`] ?? status}</span>
         {canEdit && (
           <button disabled={busy || !dirty} onClick={save} className="rounded-xl bg-brand-600 px-4 py-1.5 text-sm font-semibold text-white hover:bg-brand-700 disabled:opacity-40">

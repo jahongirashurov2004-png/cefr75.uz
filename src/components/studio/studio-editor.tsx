@@ -118,7 +118,7 @@ export function StudioEditor({
   return (
     <div className="space-y-5">
       {/* Action bar */}
-      <div className="sticky top-16 z-20 flex flex-wrap items-center gap-2 rounded-card border border-line bg-white/95 p-3 shadow-sm backdrop-blur">
+      <div className="sticky top-[var(--hdr)] z-20 flex flex-wrap items-center gap-2 rounded-card border border-line bg-white/95 p-3 shadow-sm backdrop-blur">
         <span className="mr-auto text-sm">
           <span className="font-semibold text-violet-500">{partName}</span> · <span className="font-medium">{t.status[initialStatus]}</span>
           {dirty && <span className="ml-2 text-xs text-muted">● {e.unsaved}</span>}

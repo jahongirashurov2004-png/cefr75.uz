@@ -2,11 +2,13 @@ import { notFound } from "next/navigation";
 import { hasLocale } from "@/i18n/config";
 import { getDictionary } from "@/i18n/get-dictionary";
 import { ButtonLink, Card } from "@/components/ui";
+import { getSessionProfile, homeFor } from "@/modules/auth/session";
 
 export default async function Home({ params }: PageProps<"/[lang]">) {
   const { lang } = await params;
   if (!hasLocale(lang)) notFound();
-  const { home } = await getDictionary(lang);
+  const [{ home }, profile] = await Promise.all([getDictionary(lang), getSessionProfile()]);
+  const me = profile?.status === "active" ? profile : null;
   const features = [
     { title: home.feature1Title, text: home.feature1Text, tone: "from-brand-50 to-white" },
     { title: home.feature2Title, text: home.feature2Text, tone: "from-violet-50 to-white" },
@@ -19,12 +21,23 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
         <h1 className="mx-auto max-w-3xl text-3xl font-bold tracking-tight text-ink sm:text-5xl">{home.heroTitle}</h1>
         <p className="mx-auto mt-5 max-w-2xl text-base text-muted sm:text-lg">{home.heroText}</p>
         <div className="mt-8 flex flex-col items-center justify-center gap-3 sm:flex-row">
-          <ButtonLink href={`/${lang}/signup`} className="px-6 py-3 text-base">
-            {home.ctaStart}
-          </ButtonLink>
-          <ButtonLink href={`/${lang}/login`} variant="secondary" className="px-6 py-3 text-base">
-            {home.ctaLogin}
-          </ButtonLink>
+          {me ? (
+            <div className="space-y-3">
+              <p className="text-sm font-medium text-ink">{home.welcomeBack.replace("{name}", me.full_name?.split(" ")[0] ?? "")}</p>
+              <ButtonLink href={`/${lang}/${homeFor(me.role)}`} className="px-6 py-3 text-base">
+                {home.ctaDashboard}
+              </ButtonLink>
+            </div>
+          ) : (
+            <>
+              <ButtonLink href={`/${lang}/signup`} className="px-6 py-3 text-base">
+                {home.ctaStart}
+              </ButtonLink>
+              <ButtonLink href={`/${lang}/login`} variant="secondary" className="px-6 py-3 text-base">
+                {home.ctaLogin}
+              </ButtonLink>
+            </>
+          )}
         </div>
       </section>
       <section className="grid gap-4 sm:grid-cols-3">

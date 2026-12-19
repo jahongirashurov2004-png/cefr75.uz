@@ -10,6 +10,8 @@ import { markedWork, type Composition } from "@/modules/exam/server";
 import { MarkedWorkView } from "@/components/mock/marked-work";
 import { PART_NAMES, TFNI_OPTIONS, type Multi } from "@/modules/practice/types";
 import { Badge, Card, PageTitle } from "@/components/ui";
+import { MarkerNote } from "@/components/marking/marker-note";
+import { whoMarks } from "@/modules/marking/who";
 import { Passage } from "@/components/practice/practice-runner";
 
 type Breakdown = {
@@ -51,6 +53,11 @@ export default async function MockResultPage({ params }: PageProps<"/[lang]/mock
   const objective = b.sections.filter(isObjective);
   const markedSkills = b.sections.filter((s) => !isObjective(s));
   const pending = b.pending ?? [];
+  let markers: string[] | null = null;
+  if (pending.length) {
+    const { data: att } = await supabase.from("exam_attempts").select("student_id").eq("id", id).maybeSingle();
+    if (att) markers = (await whoMarks(att.student_id)).teachers;
+  }
   const groupIds = objective.flatMap((s) => PARTS[s].map((p) => form?.composition[p]).filter(Boolean) as string[]);
   const [{ data: groups }, { data: responses }, work] = await Promise.all([
     groupIds.length
@@ -75,6 +82,7 @@ export default async function MockResultPage({ params }: PageProps<"/[lang]/mock
     <div className="space-y-6">
       <Link href={`/${lang}/mock`} className="text-sm font-medium text-brand-700 hover:underline">← {t.back}</Link>
       <PageTitle title={`${t.resultTitle}: ${form?.title ?? ""}`} subtitle={`${date.format(new Date(result.created_at))}${b.mode === "practice" ? ` · ${t.untimedNote}` : ""}`} />
+      {markers && <MarkerNote teachers={markers} t={{ markedByTeacher: dict.wsp.markedByTeacher, markedByTeam: dict.wsp.markedByTeam }} />}
 
       <div className={`grid gap-4 md:grid-cols-2 ${b.sections.length >= 3 ? "xl:grid-cols-5" : "xl:grid-cols-3"}`}>
         {b.sections.map((s) => {

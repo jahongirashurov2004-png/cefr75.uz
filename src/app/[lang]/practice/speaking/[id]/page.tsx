@@ -6,6 +6,8 @@ import { getDictionary } from "@/i18n/get-dictionary";
 import { getSessionProfile } from "@/modules/auth/session";
 import { createClient } from "@/lib/supabase/server";
 import { getPractice } from "@/modules/wsp/queries";
+import { whoMarks } from "@/modules/marking/who";
+import { MarkerNote } from "@/components/marking/marker-note";
 import { deletePractice } from "@/modules/wsp/actions";
 import { Alert, PageTitle } from "@/components/ui";
 import { ConfirmButton } from "@/components/ui/confirm-button";
@@ -29,11 +31,13 @@ export default async function Page({ params, searchParams }: PageProps<"/[lang]/
   if (!p || p.skill !== "speaking") notFound();
   const t = { ...(dict.mock as unknown as Record<string, string>), ...(dict.wsp as unknown as Record<string, string>) };
   const title = (p.writing ?? p.speaking)?.title ?? "";
+  const { teachers } = p.status === "marked" ? { teachers: [] } : await whoMarks(profile.id);
   return (
     <div className="space-y-4">
       <Link href={`/${lang}/practice/speaking`} className="text-sm font-medium text-brand-700 hover:underline">← {t.speakingTitle}</Link>
       <PageTitle title={title} subtitle={p.parts.map((x) => t.partShort.replace("{n}", x)).join(" · ")} />
-      {sp.sent && <Alert tone="success">{t.sentNotice}</Alert>}
+      {sp.sent && <Alert tone="success">{teachers.length ? t.sentTeacher.replace("{names}", teachers.join(", ")) : t.sentTeam}</Alert>}
+      {p.status === "draft" && <MarkerNote teachers={teachers} t={{ markedByTeacher: t.markedByTeacher, markedByTeam: t.markedByTeam }} />}
       {sp.error === "empty" && <Alert tone="error">{t.errEmpty}</Alert>}
       {p.status === "submitted" && !sp.sent && <Alert>{t.waitingNotice}</Alert>}
       {p.status === "draft" ? (

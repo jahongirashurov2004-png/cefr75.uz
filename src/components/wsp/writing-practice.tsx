@@ -54,7 +54,7 @@ export function WritingPractice({ lang, id, set, parts, initialTexts, t }: { lan
 
   return (
     <div className="space-y-5">
-      <div className="sticky top-16 z-30 flex flex-wrap items-center gap-3 rounded-card border border-line bg-white/95 p-3 shadow-sm backdrop-blur">
+      <div className="sticky top-[var(--hdr)] z-30 flex flex-wrap items-center gap-3 rounded-card border border-line bg-white/95 p-3 shadow-sm backdrop-blur">
         {timerEnd ? (
           <span className={`rounded-lg px-3 py-1 font-mono text-lg font-bold tabular-nums ${left === 0 ? "bg-danger-50 text-danger-600" : "bg-brand-50 text-brand-700"}`}>
             {left === null ? "…" : left === 0 ? t.timeUp : `${Math.floor(left / 60000)}:${String(Math.floor((left % 60000) / 1000)).padStart(2, "0")}`}
@@ -96,7 +96,7 @@ export function WritingPractice({ lang, id, set, parts, initialTexts, t }: { lan
       )}
 
       <div className="grid gap-6 lg:grid-cols-2">
-        <div className="space-y-4 lg:sticky lg:top-36 lg:max-h-[calc(100vh-10rem)] lg:overflow-y-auto">
+        <div className="space-y-4 lg:sticky lg:top-[calc(var(--hdr)+5rem)] lg:max-h-[calc(100dvh-var(--hdr)-6rem)] lg:overflow-y-auto">
           {task.part !== "2" ? (
             <div className="rounded-card border border-line bg-white p-5 shadow-sm">
               <p className="text-xs font-semibold uppercase tracking-wide text-violet-500">{t.wPart1}</p>

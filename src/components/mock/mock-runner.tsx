@@ -108,7 +108,7 @@ export function MockRunner({
   return (
     <div className="space-y-5">
       {/* Exam bar: section, timer, save state, finish */}
-      <div className="sticky top-16 z-30 flex flex-wrap items-center gap-3 rounded-card border border-line bg-white/95 p-3 shadow-sm backdrop-blur">
+      <div className="sticky top-[var(--hdr)] z-30 flex flex-wrap items-center gap-3 rounded-card border border-line bg-white/95 p-3 shadow-sm backdrop-blur">
         <span className="font-semibold">{sectionLabel}</span>
         <span className={`rounded-lg px-3 py-1 font-mono text-lg font-bold tabular-nums ${low ? "bg-danger-50 text-danger-600" : "bg-brand-50 text-brand-700"}`} aria-live="off">
           {timed ? (mm ?? "…") : t.untimed}
@@ -174,7 +174,7 @@ export function MockRunner({
           )}
 
           <div className="grid gap-6 lg:grid-cols-2">
-            <div className="space-y-4 lg:sticky lg:top-36 lg:max-h-[calc(100vh-10rem)] lg:overflow-y-auto">
+            <div className="space-y-4 lg:sticky lg:top-[calc(var(--hdr)+5rem)] lg:max-h-[calc(100dvh-var(--hdr)-6rem)] lg:overflow-y-auto">
               {(s.title || s.passage || s.paragraphs || s.texts || g.image_url) && (
                 <div className="rounded-card border border-line bg-white p-5 shadow-sm">
                   {s.title && <h2 className="mb-3 text-lg font-bold">{s.title}</h2>}
@@ -208,7 +208,7 @@ export function MockRunner({
 
             <div className="space-y-3">
               {s.options && !onlyLetters && (
-                <div className="z-10 rounded-card border border-brand-100 bg-white p-4 shadow-sm lg:sticky lg:top-36 lg:max-h-[45vh] lg:overflow-y-auto">
+                <div className="z-10 rounded-card border border-brand-100 bg-white p-4 shadow-sm lg:sticky lg:top-[calc(var(--hdr)+5rem)] lg:max-h-[45vh] lg:overflow-y-auto">
                   {s.optionsTitle && <p className="mb-2 text-sm font-semibold">{s.optionsTitle}</p>}
                   <ul className="space-y-1 text-sm leading-6">
                     {s.options.map((o) => (

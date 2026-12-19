@@ -275,7 +275,7 @@ export function SpeakingRunner({
 
   return (
     <div className="space-y-5">
-      <div className="sticky top-16 z-30 flex flex-wrap items-center gap-3 rounded-card border border-line bg-white/95 p-3 shadow-sm backdrop-blur">
+      <div className="sticky top-[var(--hdr)] z-30 flex flex-wrap items-center gap-3 rounded-card border border-line bg-white/95 p-3 shadow-sm backdrop-blur">
         <span className="font-semibold">{fill(t.sPart, { n: task.part })}</span>
         <span className="text-sm text-muted">
           {task.together ? fill(t.sQuestionsTogether, { from: qNumber, to: qNumber + task.questions.length - 1 }) : fill(t.sQuestion, { n: qNumber })}

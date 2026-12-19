@@ -3,14 +3,16 @@ import { fmt } from "@/i18n/get-dictionary";
 import type { MyPracticeRow, PracticeSetCard, PracticeSkill } from "@/modules/wsp/queries";
 import { startPractice } from "@/modules/wsp/actions";
 import { Alert, Badge, Card, PageTitle } from "@/components/ui";
+import { MarkerNote } from "@/components/marking/marker-note";
 
 /** The Writing or Speaking practice centre: open sets to practise, and the student's own work. */
-export function PracticeHome({ lang, skill, sets, mine, t, error, date }: { lang: string; skill: PracticeSkill; sets: PracticeSetCard[]; mine: MyPracticeRow[]; t: Record<string, string>; error?: string; date: Intl.DateTimeFormat }) {
+export function PracticeHome({ lang, skill, sets, mine, t, error, date, teachers }: { teachers: string[]; lang: string; skill: PracticeSkill; sets: PracticeSetCard[]; mine: MyPracticeRow[]; t: Record<string, string>; error?: string; date: Intl.DateTimeFormat }) {
   const statusBadge = (r: MyPracticeRow) =>
     r.status === "draft" ? <Badge tone="grey">{t.statusDraft}</Badge> : r.status === "submitted" ? <Badge tone="violet">{t.statusSent}</Badge> : <Badge tone="mint">{t.statusMarked}</Badge>;
   return (
     <div className="space-y-6">
       <PageTitle title={skill === "writing" ? t.writingTitle : t.speakingTitle} subtitle={skill === "writing" ? t.writingIntro : t.speakingIntro} />
+      <MarkerNote teachers={teachers} t={{ markedByTeacher: t.markedByTeacher, markedByTeam: t.markedByTeam }} />
       {error === "parts" && <Alert tone="error">{t.errParts}</Alert>}
 
       {mine.length > 0 && (

@@ -23,7 +23,10 @@
     "estimateNote": "CEFR75 dagi barcha ballar taxminiy amaliy natijalardir, UZBMBning rasmiy natijasi emas.",
     "genericError": "Xatolik yuz berdi. Iltimos, qaytadan urinib ko‘ring.",
     "required": "Bu maydonni to‘ldirish shart.",
-    "loggedInAs": "{name} sifatida kirgansiz"
+    "loggedInAs": "{name} sifatida kirgansiz",
+    "logoutConfirmTitle": "Chiqmoqchimisiz?",
+    "logoutConfirmText": "Qayta kirish uchun elektron pochta va parolingiz kerak bo‘ladi.",
+    "menu": "Asosiy menyu"
   },
   "roles": {
     "student": "O‘quvchi",
@@ -50,7 +53,9 @@
     "feature2Text": "Grammatika va lug‘at o‘zbek yoki rus tilida tushuntiriladi, har bir CEFR darajasi uchun mashqlar bilan.",
     "feature3Title": "O‘qituvchilar va maktablar",
     "feature3Text": "O‘qituvchilar guruh yaratadi, uy vazifasi beradi va har bir o‘quvchiga qayerda yordam kerakligini aniq ko‘radi.",
-    "disclaimer": "CEFR75 — mustaqil amaliy platforma. U UZBMB bilan bog‘liq emas, amaliy ballar rasmiy natija hisoblanmaydi."
+    "disclaimer": "CEFR75 — mustaqil amaliy platforma. U UZBMB bilan bog‘liq emas, amaliy ballar rasmiy natija hisoblanmaydi.",
+    "ctaDashboard": "Shaxsiy kabinetga o‘tish",
+    "welcomeBack": "Xush kelibsiz, {name}!"
   },
   "auth": {
     "loginTitle": "CEFR75 ga kirish",
@@ -240,7 +245,13 @@
     "hiddenNote": "Noto‘g‘ri javoblar qizil bilan belgilangan. Ularni tuzating va yana tekshiring. To‘g‘ri javoblar va tushuntirishlar {max}-urinishdan keyin ko‘rsatiladi.",
     "fixAnswers": "Javoblarni tuzatish",
     "revealedNote": "To‘g‘ri javoblar va tushuntirishlar ochildi.",
-    "startOver": "Boshidan boshlash"
+    "startOver": "Boshidan boshlash",
+    "tabText": "Matn",
+    "tabQuestions": "Savollar",
+    "showExplanation": "Izohni ko‘rsatish",
+    "hideExplanation": "Izohni yashirish",
+    "explanationLater": "Bu savol izohi 3-urinishdan keyin ochiladi. Matnni yana ko‘rib chiqing va qayta urinib ko‘ring.",
+    "modeLocked": "Siz imtihon rejimida tinglashni boshladingiz, shuning uchun mashq rejimi javoblarni tekshirgandan keyin ochiladi."
   },
   "studio": {
     "title": "Kontent studiyasi",
@@ -584,9 +595,9 @@
     "min45": "45 daqiqa",
     "min60": "60 daqiqa",
     "min15": "taxminan 15 daqiqa",
-    "markedNote": "Writing va Speaking’ni o‘qituvchi baholaydi. Darajangiz baholash tugagach ko‘rinadi. Speaking’ni keyinroq topshirishingiz mumkin.",
+    "markedNote": "Writing va Speaking’ni inson baholaydi (o‘qituvchingiz yoki CEFR75 jamoasi). Darajangiz baholash tugagach ko‘rinadi. Speaking’ni keyinroq topshirishingiz mumkin.",
     "beingMarked": "Baholanmoqda",
-    "beingMarkedHelp": "Bu bo‘limni o‘qituvchi baholayapti. Tugagach xabar olasiz.",
+    "beingMarkedHelp": "Bu bo‘lim baholanmoqda. Sizga xabar keladi.",
     "marksOf": "{max} balldan {raw}",
     "levelPending": "Darajangiz {sections} baholangach ko‘rinadi.",
     "yourWriting": "Sizning yozma ishingiz",
@@ -804,8 +815,8 @@
   "wsp": {
     "writingTitle": "Writing mashqi",
     "speakingTitle": "Speaking mashqi",
-    "writingIntro": "Rasmiy Writing topshiriqlarini (1.1, 1.2, 2-qism) mashq qiling. O‘z sur’atingizda yoki taymer bilan yozing, so‘ng ishingizni baholash va izoh uchun o‘qituvchingizga yuboring.",
-    "speakingIntro": "Rasmiy Speaking qismlarini mashq qiling. Har bir savolni tinglang, tayyorlaning, yozib oling — yuborishdan oldin qayta tinglab, qayta yozishingiz mumkin. O‘qituvchingiz baholaydi va izoh qoldiradi.",
+    "writingIntro": "Rasmiy Writing topshiriqlarini (1.1, 1.2, 2-qism) mashq qiling. O‘z sur’atingizda yoki taymer bilan yozing, so‘ng baho va izoh olish uchun yuboring.",
+    "speakingIntro": "Rasmiy Speaking qismlarini mashq qiling. Har bir savolni tinglang, tayyorlaning, yozib oling — yuborishdan oldin qayta tinglab, qayta yozishingiz mumkin.",
     "writingCard": "Rasmiy Writing topshiriqlari, so‘zlar soni, o‘qituvchi bahosi va izohlari.",
     "speakingCard": "Javoblaringizni qisma-qism yozib oling, qayta yozing, o‘qituvchidan fikr oling.",
     "errParts": "Kamida bitta topshiriq yoki qismni tanlang.",
@@ -854,7 +865,11 @@
     "deleteDraft": "Qoralamani o‘chirish",
     "deleteConfirm": "Qoralamani o‘chirasizmi? Buni qaytarib bo‘lmaydi.",
     "estimateTitle": "Butun to‘plam uchun taxminiy ball",
-    "markedNotice": "{skill} mashqingiz baholandi."
+    "markedNotice": "{skill} mashqingiz baholandi.",
+    "markedByTeacher": "Ishingizni o‘qituvchingiz baholaydi: {names}.",
+    "markedByTeam": "Siz hech bir o‘qituvchi guruhida emassiz, shuning uchun ishingizni CEFR75 jamoasi baholaydi. O‘qituvchi guruhiga qo‘shilsangiz, uni o‘qituvchingiz baholaydi.",
+    "sentTeacher": "O‘qituvchingizga yuborildi ({names}). Baholangach, bosh sahifangizda xabar ko‘rasiz.",
+    "sentTeam": "Baholash uchun CEFR75 jamoasiga yuborildi. Baholangach, bosh sahifangizda xabar ko‘rasiz."
   },
   "library": {
     "kind_writing": "Writing to‘plamlari",
