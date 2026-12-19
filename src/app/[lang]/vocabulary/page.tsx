@@ -13,7 +13,7 @@ export default async function VocabularyHome({ params }: PageProps<"/[lang]/voca
   if (!profile) notFound();
   const t = dict.vocab;
   const { topics, stats } = await listVocabTopics(profile.id);
-  const topicName = (k: string) => (t.topics as Record<string, string>)[k] ?? k;
+  const topicName = (k: string, title: Record<string, string | undefined>) => title[lang] || title.en || (t.topics as Record<string, string>)[k] || k;
 
   return (
     <div className="space-y-6">
@@ -44,7 +44,7 @@ export default async function VocabularyHome({ params }: PageProps<"/[lang]/voca
         <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
           {topics.map((x) => (
             <Link key={x.topic} href={`/${lang}/vocabulary/${x.topic}`} className="group rounded-card border border-line bg-white p-4 shadow-sm hover:border-brand-500">
-              <p className="font-semibold group-hover:text-brand-700">{topicName(x.topic)}</p>
+              <p className="font-semibold group-hover:text-brand-700">{topicName(x.topic, x.title)}</p>
               <p className="mt-0.5 text-xs text-muted">
                 {fmt(t.wordsCount, { n: x.words })} · {x.levels.join("–")}
               </p>

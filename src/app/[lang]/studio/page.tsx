@@ -69,6 +69,14 @@ export default async function StudioPage({ params, searchParams }: PageProps<"/[
           {dict.mock.builderTitle} →
         </Link>
       )}
+      <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
+        {(["writing", "speaking", "grammar", "vocab"] as const).map((k) => (
+          <Link key={k} href={`/${lang}/studio/library/${k}`} className="rounded-card border border-line bg-white p-4 shadow-sm hover:border-brand-500">
+            <p className="font-semibold">{(dict.library as Record<string, string>)[`kind_${k}`]}</p>
+            <p className="mt-1 text-xs text-muted">{(dict.library as Record<string, string>)[`kindIntro_${k}`]}</p>
+          </Link>
+        ))}
+      </div>
       {admin && <ImportContentButton lang={lang} t={t as unknown as Record<string, string>} />}
       {sp.error === "create" && <Alert tone="error">{t.createError}</Alert>}
 

@@ -1,5 +1,10 @@
 {
  "topic": "environment",
+ "title": {
+  "en": "Environment",
+  "uz": "Atrof-muhit",
+  "ru": "Окружающая среда"
+ },
  "words": [
   {
    "word": "pollution",

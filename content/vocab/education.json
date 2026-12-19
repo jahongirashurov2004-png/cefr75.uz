@@ -1,5 +1,10 @@
 {
  "topic": "education",
+ "title": {
+  "en": "Education",
+  "uz": "Ta’lim",
+  "ru": "Образование"
+ },
  "words": [
   {
    "word": "curriculum",

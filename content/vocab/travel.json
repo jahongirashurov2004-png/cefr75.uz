@@ -1,22 +1,286 @@
-{"topic": "travel", "words": [
- {"word": "destination", "pos": "noun", "ipa": "/ˌdestɪˈneɪʃn/", "level": "B1", "uz": "boriladigan joy, manzil", "ru": "место назначения", "def": "the place you are travelling to", "ex": "Samarkand is a popular tourist destination.", "col": ["tourist destination", "holiday destination"]},
- {"word": "journey", "pos": "noun", "ipa": "/ˈdʒɜːni/", "level": "B1", "uz": "safar, yo‘l", "ru": "поездка, путь", "def": "travelling from one place to another", "ex": "The train journey to Bukhara takes four hours.", "col": ["long journey", "train journey"]},
- {"word": "accommodation", "pos": "noun", "ipa": "/əˌkɒməˈdeɪʃn/", "level": "B2", "uz": "turar joy", "ru": "жильё, размещение", "def": "a place to stay, e.g. a hotel or flat", "ex": "We booked our accommodation online.", "col": ["cheap accommodation", "book accommodation"]},
- {"word": "luggage", "pos": "noun", "ipa": "/ˈlʌɡɪdʒ/", "level": "B1", "uz": "yuk, bagaj", "ru": "багаж", "def": "the bags and cases you take when travelling", "ex": "You can take one piece of luggage on the plane.", "col": ["hand luggage", "lost luggage"]},
- {"word": "delay", "pos": "noun", "ipa": "/dɪˈleɪ/", "level": "B1", "uz": "kechikish", "ru": "задержка", "def": "a situation when something happens later than planned", "ex": "There was a two-hour delay because of the fog.", "col": ["long delay", "without delay"]},
- {"word": "public transport", "pos": "noun", "ipa": "/ˌpʌblɪk ˈtrænspɔːt/", "level": "B1", "uz": "jamoat transporti", "ru": "общественный транспорт", "def": "buses, trains and the metro that everyone can use", "ex": "Public transport in Tashkent is cheap.", "col": ["use public transport"]},
- {"word": "traffic jam", "pos": "noun", "ipa": "/ˈtræfɪk dʒæm/", "level": "B1", "uz": "tirbandlik", "ru": "пробка", "def": "a long line of cars that cannot move", "ex": "We were stuck in a traffic jam for an hour.", "col": ["stuck in a traffic jam"]},
- {"word": "sightseeing", "pos": "noun", "ipa": "/ˈsaɪtsiːɪŋ/", "level": "B1", "uz": "diqqatga sazovor joylarni ko‘rish", "ru": "осмотр достопримечательностей", "def": "visiting interesting places as a tourist", "ex": "We spent the day sightseeing in the old city.", "col": ["go sightseeing"]},
- {"word": "itinerary", "pos": "noun", "ipa": "/aɪˈtɪnərəri/", "level": "C1", "uz": "sayohat rejasi, marshrut", "ru": "маршрут, план поездки", "def": "a detailed plan of a journey", "ex": "Our itinerary includes three cities in five days.", "col": ["detailed itinerary", "plan an itinerary"]},
- {"word": "commuter", "pos": "noun", "ipa": "/kəˈmjuːtə/", "level": "C1", "uz": "har kuni ishga qatnovchi", "ru": "ежедневно ездящий на работу", "def": "a person who travels to work every day", "ex": "The metro is full of commuters in the morning.", "col": ["daily commuters"]},
- {"word": "fare", "pos": "noun", "ipa": "/feə/", "level": "B2", "uz": "yo‘l haqi", "ru": "плата за проезд", "def": "the money you pay to travel on a bus, train or plane", "ex": "The bus fare has gone up again.", "col": ["bus fare", "pay the fare"]},
- {"word": "abroad", "pos": "adverb", "ipa": "/əˈbrɔːd/", "level": "B1", "uz": "chet elda, chet elga", "ru": "за границей, за границу", "def": "in or to another country", "ex": "More young people want to study abroad.", "col": ["study abroad", "travel abroad"]},
- {"word": "book", "pos": "verb", "ipa": "/bʊk/", "level": "B1", "uz": "oldindan buyurtma qilmoq (bron)", "ru": "бронировать", "def": "to arrange to have a seat, room or ticket in advance", "ex": "It's cheaper to book flights early.", "col": ["book a ticket", "book in advance"]},
- {"word": "congestion", "pos": "noun", "ipa": "/kənˈdʒestʃən/", "level": "C1", "uz": "tirbandlik (yo‘llarda)", "ru": "загруженность (дорог)", "def": "too much traffic in one place", "ex": "New metro lines will reduce congestion in the city centre.", "col": ["traffic congestion", "reduce congestion"]},
- {"word": "souvenir", "pos": "noun", "ipa": "/ˌsuːvəˈnɪə/", "level": "B1", "uz": "esdalik sovg‘a", "ru": "сувенир", "def": "something you buy to remember a place", "ex": "I bought a small ceramic plate as a souvenir.", "col": ["buy a souvenir", "souvenir shop"]},
- {"word": "landmark", "pos": "noun", "ipa": "/ˈlændmɑːk/", "level": "B2", "uz": "diqqatga sazovor joy, ramziy bino", "ru": "достопримечательность", "def": "a famous building or place that is easy to recognise", "ex": "The TV tower is a famous landmark in Tashkent.", "col": ["famous landmark", "historic landmark"]},
- {"word": "pedestrian", "pos": "noun", "ipa": "/pəˈdestriən/", "level": "B2", "uz": "piyoda", "ru": "пешеход", "def": "a person who is walking in the street", "ex": "This street is only for pedestrians.", "col": ["pedestrian crossing", "pedestrian zone"]},
- {"word": "set off", "pos": "phrasal verb", "ipa": "/ˌset ˈɒf/", "level": "B2", "uz": "yo‘lga chiqmoq", "ru": "отправляться в путь", "def": "to start a journey", "ex": "We set off early to avoid the traffic.", "col": ["set off early", "set off for"]},
- {"word": "remote", "pos": "adjective", "ipa": "/rɪˈməʊt/", "level": "B2", "uz": "chekka, uzoq", "ru": "отдалённый", "def": "far away from towns and cities", "ex": "They live in a remote village in the mountains.", "col": ["remote area", "remote village"]},
- {"word": "breathtaking", "pos": "adjective", "ipa": "/ˈbreθteɪkɪŋ/", "level": "C1", "uz": "hayratlanarli, ajoyib", "ru": "захватывающий дух", "def": "extremely beautiful or impressive", "ex": "The view from the mountain was breathtaking.", "col": ["breathtaking view", "breathtaking scenery"]}
-]}
+{
+ "topic": "travel",
+ "title": {
+  "en": "Travel and transport",
+  "uz": "Sayohat va transport",
+  "ru": "Путешествия и транспорт"
+ },
+ "words": [
+  {
+   "word": "destination",
+   "pos": "noun",
+   "ipa": "/ˌdestɪˈneɪʃn/",
+   "level": "B1",
+   "uz": "boriladigan joy, manzil",
+   "ru": "место назначения",
+   "def": "the place you are travelling to",
+   "ex": "Samarkand is a popular tourist destination.",
+   "col": [
+    "tourist destination",
+    "holiday destination"
+   ]
+  },
+  {
+   "word": "journey",
+   "pos": "noun",
+   "ipa": "/ˈdʒɜːni/",
+   "level": "B1",
+   "uz": "safar, yo‘l",
+   "ru": "поездка, путь",
+   "def": "travelling from one place to another",
+   "ex": "The train journey to Bukhara takes four hours.",
+   "col": [
+    "long journey",
+    "train journey"
+   ]
+  },
+  {
+   "word": "accommodation",
+   "pos": "noun",
+   "ipa": "/əˌkɒməˈdeɪʃn/",
+   "level": "B2",
+   "uz": "turar joy",
+   "ru": "жильё, размещение",
+   "def": "a place to stay, e.g. a hotel or flat",
+   "ex": "We booked our accommodation online.",
+   "col": [
+    "cheap accommodation",
+    "book accommodation"
+   ]
+  },
+  {
+   "word": "luggage",
+   "pos": "noun",
+   "ipa": "/ˈlʌɡɪdʒ/",
+   "level": "B1",
+   "uz": "yuk, bagaj",
+   "ru": "багаж",
+   "def": "the bags and cases you take when travelling",
+   "ex": "You can take one piece of luggage on the plane.",
+   "col": [
+    "hand luggage",
+    "lost luggage"
+   ]
+  },
+  {
+   "word": "delay",
+   "pos": "noun",
+   "ipa": "/dɪˈleɪ/",
+   "level": "B1",
+   "uz": "kechikish",
+   "ru": "задержка",
+   "def": "a situation when something happens later than planned",
+   "ex": "There was a two-hour delay because of the fog.",
+   "col": [
+    "long delay",
+    "without delay"
+   ]
+  },
+  {
+   "word": "public transport",
+   "pos": "noun",
+   "ipa": "/ˌpʌblɪk ˈtrænspɔːt/",
+   "level": "B1",
+   "uz": "jamoat transporti",
+   "ru": "общественный транспорт",
+   "def": "buses, trains and the metro that everyone can use",
+   "ex": "Public transport in Tashkent is cheap.",
+   "col": [
+    "use public transport"
+   ]
+  },
+  {
+   "word": "traffic jam",
+   "pos": "noun",
+   "ipa": "/ˈtræfɪk dʒæm/",
+   "level": "B1",
+   "uz": "tirbandlik",
+   "ru": "пробка",
+   "def": "a long line of cars that cannot move",
+   "ex": "We were stuck in a traffic jam for an hour.",
+   "col": [
+    "stuck in a traffic jam"
+   ]
+  },
+  {
+   "word": "sightseeing",
+   "pos": "noun",
+   "ipa": "/ˈsaɪtsiːɪŋ/",
+   "level": "B1",
+   "uz": "diqqatga sazovor joylarni ko‘rish",
+   "ru": "осмотр достопримечательностей",
+   "def": "visiting interesting places as a tourist",
+   "ex": "We spent the day sightseeing in the old city.",
+   "col": [
+    "go sightseeing"
+   ]
+  },
+  {
+   "word": "itinerary",
+   "pos": "noun",
+   "ipa": "/aɪˈtɪnərəri/",
+   "level": "C1",
+   "uz": "sayohat rejasi, marshrut",
+   "ru": "маршрут, план поездки",
+   "def": "a detailed plan of a journey",
+   "ex": "Our itinerary includes three cities in five days.",
+   "col": [
+    "detailed itinerary",
+    "plan an itinerary"
+   ]
+  },
+  {
+   "word": "commuter",
+   "pos": "noun",
+   "ipa": "/kəˈmjuːtə/",
+   "level": "C1",
+   "uz": "har kuni ishga qatnovchi",
+   "ru": "ежедневно ездящий на работу",
+   "def": "a person who travels to work every day",
+   "ex": "The metro is full of commuters in the morning.",
+   "col": [
+    "daily commuters"
+   ]
+  },
+  {
+   "word": "fare",
+   "pos": "noun",
+   "ipa": "/feə/",
+   "level": "B2",
+   "uz": "yo‘l haqi",
+   "ru": "плата за проезд",
+   "def": "the money you pay to travel on a bus, train or plane",
+   "ex": "The bus fare has gone up again.",
+   "col": [
+    "bus fare",
+    "pay the fare"
+   ]
+  },
+  {
+   "word": "abroad",
+   "pos": "adverb",
+   "ipa": "/əˈbrɔːd/",
+   "level": "B1",
+   "uz": "chet elda, chet elga",
+   "ru": "за границей, за границу",
+   "def": "in or to another country",
+   "ex": "More young people want to study abroad.",
+   "col": [
+    "study abroad",
+    "travel abroad"
+   ]
+  },
+  {
+   "word": "book",
+   "pos": "verb",
+   "ipa": "/bʊk/",
+   "level": "B1",
+   "uz": "oldindan buyurtma qilmoq (bron)",
+   "ru": "бронировать",
+   "def": "to arrange to have a seat, room or ticket in advance",
+   "ex": "It's cheaper to book flights early.",
+   "col": [
+    "book a ticket",
+    "book in advance"
+   ]
+  },
+  {
+   "word": "congestion",
+   "pos": "noun",
+   "ipa": "/kənˈdʒestʃən/",
+   "level": "C1",
+   "uz": "tirbandlik (yo‘llarda)",
+   "ru": "загруженность (дорог)",
+   "def": "too much traffic in one place",
+   "ex": "New metro lines will reduce congestion in the city centre.",
+   "col": [
+    "traffic congestion",
+    "reduce congestion"
+   ]
+  },
+  {
+   "word": "souvenir",
+   "pos": "noun",
+   "ipa": "/ˌsuːvəˈnɪə/",
+   "level": "B1",
+   "uz": "esdalik sovg‘a",
+   "ru": "сувенир",
+   "def": "something you buy to remember a place",
+   "ex": "I bought a small ceramic plate as a souvenir.",
+   "col": [
+    "buy a souvenir",
+    "souvenir shop"
+   ]
+  },
+  {
+   "word": "landmark",
+   "pos": "noun",
+   "ipa": "/ˈlændmɑːk/",
+   "level": "B2",
+   "uz": "diqqatga sazovor joy, ramziy bino",
+   "ru": "достопримечательность",
+   "def": "a famous building or place that is easy to recognise",
+   "ex": "The TV tower is a famous landmark in Tashkent.",
+   "col": [
+    "famous landmark",
+    "historic landmark"
+   ]
+  },
+  {
+   "word": "pedestrian",
+   "pos": "noun",
+   "ipa": "/pəˈdestriən/",
+   "level": "B2",
+   "uz": "piyoda",
+   "ru": "пешеход",
+   "def": "a person who is walking in the street",
+   "ex": "This street is only for pedestrians.",
+   "col": [
+    "pedestrian crossing",
+    "pedestrian zone"
+   ]
+  },
+  {
+   "word": "set off",
+   "pos": "phrasal verb",
+   "ipa": "/ˌset ˈɒf/",
+   "level": "B2",
+   "uz": "yo‘lga chiqmoq",
+   "ru": "отправляться в путь",
+   "def": "to start a journey",
+   "ex": "We set off early to avoid the traffic.",
+   "col": [
+    "set off early",
+    "set off for"
+   ]
+  },
+  {
+   "word": "remote",
+   "pos": "adjective",
+   "ipa": "/rɪˈməʊt/",
+   "level": "B2",
+   "uz": "chekka, uzoq",
+   "ru": "отдалённый",
+   "def": "far away from towns and cities",
+   "ex": "They live in a remote village in the mountains.",
+   "col": [
+    "remote area",
+    "remote village"
+   ]
+  },
+  {
+   "word": "breathtaking",
+   "pos": "adjective",
+   "ipa": "/ˈbreθteɪkɪŋ/",
+   "level": "C1",
+   "uz": "hayratlanarli, ajoyib",
+   "ru": "захватывающий дух",
+   "def": "extremely beautiful or impressive",
+   "ex": "The view from the mountain was breathtaking.",
+   "col": [
+    "breathtaking view",
+    "breathtaking scenery"
+   ]
+  }
+ ]
+}

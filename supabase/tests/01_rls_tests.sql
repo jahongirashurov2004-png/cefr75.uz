@@ -550,4 +550,25 @@ select set_config('request.jwt.claim.sub', :T2, true);
 set local role authenticated;
 select tests.ok((select count(*) from public.practice_submissions) = 0, 'Other teacher sees no practice of students outside their groups');
 commit;
+-- ======================= Content library: word lists =======================
+insert into public.vocab_topics (slug, title, status, author_id) values ('draft-list', '{"en":"Draft"}', 'draft', :T1);
+begin;
+select set_config('request.jwt.claim.sub', :S1, true);
+set local role authenticated;
+select tests.ok((select count(*) from public.vocab_topics where slug = 'draft-list') = 0, 'Student does not see a draft word list');
+select tests.ok((select count(*) from public.vocab_topics where slug = 'education') = 1, 'Student sees published word lists');
+do $$ begin
+  begin
+    insert into public.vocab_topics (slug, title, status) values ('hack', '{}', 'published');
+    raise exception 'FAIL: student created a word list';
+  exception when insufficient_privilege then
+    raise notice 'PASS: Student CANNOT create word lists';
+  end;
+end $$;
+commit;
+begin;
+select set_config('request.jwt.claim.sub', :T1, true);
+set local role authenticated;
+select tests.ok((select count(*) from public.vocab_topics where slug = 'draft-list') = 1, 'Author sees own draft word list');
+commit;
 \echo ALL SECURITY TESTS PASSED

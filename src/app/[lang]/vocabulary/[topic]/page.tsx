@@ -3,7 +3,7 @@ import { notFound } from "next/navigation";
 import { hasLocale } from "@/i18n/config";
 import { getDictionary } from "@/i18n/get-dictionary";
 import { getSessionProfile } from "@/modules/auth/session";
-import { getTopicWords } from "@/modules/vocab/queries";
+import { getTopicWords, vocabTopicTitle } from "@/modules/vocab/queries";
 import { PageTitle } from "@/components/ui";
 import { WordList } from "@/components/vocab/word-list";
 import { VocabActivities } from "@/components/vocab/activities";
@@ -13,11 +13,11 @@ export default async function VocabTopicPage({ params }: PageProps<"/[lang]/voca
   if (!hasLocale(lang) || !/^[a-z0-9_-]{1,40}$/.test(topic) || topic === "review" || topic === "notebook") notFound();
   const [dict, profile] = await Promise.all([getDictionary(lang), getSessionProfile()]);
   if (!profile) notFound();
-  const words = await getTopicWords(profile.id, topic);
-  if (!words.length) notFound();
+  const [words, title] = await Promise.all([getTopicWords(profile.id, topic), vocabTopicTitle(topic, lang)]);
+  if (!words.length || !title) notFound();
   const t = dict.vocab as unknown as Record<string, string>;
   const tl = lang === "ru" ? "ru" : lang === "uz" ? "uz" : profile.explanation_locale;
-  const name = (dict.vocab.topics as Record<string, string>)[topic] ?? topic;
+  const name = title;
   return (
     <div className="space-y-6">
       <Link href={`/${lang}/vocabulary`} className="text-sm font-medium text-brand-700 hover:underline">← {dict.vocab.title}</Link>

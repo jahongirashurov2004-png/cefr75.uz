@@ -1,22 +1,286 @@
-{"topic": "technology", "words": [
- {"word": "device", "pos": "noun", "ipa": "/dɪˈvaɪs/", "level": "B1", "uz": "qurilma", "ru": "устройство", "def": "a machine or tool, e.g. a phone or tablet", "ex": "Please switch off all electronic devices.", "col": ["mobile device", "electronic device"]},
- {"word": "download", "pos": "verb", "ipa": "/ˌdaʊnˈləʊd/", "level": "B1", "uz": "yuklab olmoq", "ru": "скачивать", "def": "to copy files from the internet to your computer or phone", "ex": "You can download the app for free.", "col": ["download an app", "download files"]},
- {"word": "artificial intelligence", "pos": "noun", "ipa": "/ˌɑːtɪfɪʃl ɪnˈtelɪdʒəns/", "level": "B2", "uz": "sun’iy intellekt", "ru": "искусственный интеллект", "def": "computer systems that can do tasks that usually need human thinking", "ex": "Artificial intelligence is changing many jobs.", "col": ["AI tools"]},
- {"word": "screen time", "pos": "noun", "ipa": "/ˈskriːn taɪm/", "level": "B2", "uz": "ekran oldida o‘tkazilgan vaqt", "ru": "экранное время", "def": "the time someone spends looking at a phone, computer or TV", "ex": "Parents should limit their children's screen time.", "col": ["limit screen time", "reduce screen time"]},
- {"word": "addicted", "pos": "adjective", "ipa": "/əˈdɪktɪd/", "level": "B2", "uz": "qaram, mukkasidan ketgan", "ru": "зависимый", "def": "unable to stop doing or using something", "ex": "Some teenagers are addicted to social media.", "col": ["addicted to", "become addicted"]},
- {"word": "password", "pos": "noun", "ipa": "/ˈpɑːswɜːd/", "level": "B1", "uz": "parol", "ru": "пароль", "def": "a secret word you need to enter a website or system", "ex": "Never share your password with anyone.", "col": ["strong password", "forget your password"]},
- {"word": "update", "pos": "verb", "ipa": "/ʌpˈdeɪt/", "level": "B1", "uz": "yangilamoq", "ru": "обновлять", "def": "to make something newer with the latest information or software", "ex": "You should update your phone regularly.", "col": ["update software", "update regularly"]},
- {"word": "invention", "pos": "noun", "ipa": "/ɪnˈvenʃn/", "level": "B1", "uz": "ixtiro", "ru": "изобретение", "def": "something completely new that someone has made", "ex": "The internet is the greatest invention of our time.", "col": ["new invention", "great invention"]},
- {"word": "rely on", "pos": "phrasal verb", "ipa": "/rɪˈlaɪ ɒn/", "level": "B2", "uz": "tayanmoq, ishonmoq", "ru": "полагаться на", "def": "to need something and depend on it", "ex": "We rely on our phones for almost everything.", "col": ["rely heavily on"]},
- {"word": "privacy", "pos": "noun", "ipa": "/ˈprɪvəsi/", "level": "B2", "uz": "shaxsiy daxlsizlik", "ru": "конфиденциальность, личная жизнь", "def": "the right to keep your personal life and information secret", "ex": "Social networks should protect users' privacy.", "col": ["protect privacy", "invasion of privacy"]},
- {"word": "cutting-edge", "pos": "adjective", "ipa": "/ˌkʌtɪŋ ˈedʒ/", "level": "C1", "uz": "eng ilg‘or, zamonaviy", "ru": "передовой, новейший", "def": "the newest and most advanced", "ex": "The hospital uses cutting-edge technology.", "col": ["cutting-edge technology", "cutting-edge research"]},
- {"word": "user-friendly", "pos": "adjective", "ipa": "/ˌjuːzə ˈfrendli/", "level": "B2", "uz": "foydalanish qulay", "ru": "удобный для пользователя", "def": "easy to use and understand", "ex": "The new website is much more user-friendly.", "col": ["user-friendly design"]},
- {"word": "obsolete", "pos": "adjective", "ipa": "/ˈɒbsəliːt/", "level": "C1", "uz": "eskirgan", "ru": "устаревший", "def": "no longer used because something better exists", "ex": "CDs have become almost obsolete.", "col": ["become obsolete"]},
- {"word": "hack", "pos": "verb", "ipa": "/hæk/", "level": "B2", "uz": "buzib kirmoq (kompyuterga)", "ru": "взламывать", "def": "to get into a computer system without permission", "ex": "Someone hacked my email account.", "col": ["hack into", "get hacked"]},
- {"word": "browse", "pos": "verb", "ipa": "/braʊz/", "level": "B2", "uz": "ko‘zdan kechirmoq (internetda)", "ru": "просматривать (в интернете)", "def": "to look at information on the internet", "ex": "I like to browse online shops before buying anything.", "col": ["browse the internet", "browse websites"]},
- {"word": "breakthrough", "pos": "noun", "ipa": "/ˈbreɪkθruː/", "level": "C1", "uz": "keskin yutuq, kashfiyot", "ru": "прорыв", "def": "an important new discovery or development", "ex": "Scientists have made a breakthrough in cancer research.", "col": ["major breakthrough", "make a breakthrough"]},
- {"word": "access", "pos": "noun", "ipa": "/ˈækses/", "level": "B2", "uz": "kirish imkoniyati, foydalanish", "ru": "доступ", "def": "the right or chance to use something", "ex": "Not all villages have access to fast internet.", "col": ["have access to", "internet access"]},
- {"word": "data", "pos": "noun", "ipa": "/ˈdeɪtə/", "level": "B1", "uz": "ma’lumotlar", "ru": "данные", "def": "facts and information, especially stored on a computer", "ex": "The app collects data about your location.", "col": ["personal data", "collect data"]},
- {"word": "convenient", "pos": "adjective", "ipa": "/kənˈviːniənt/", "level": "B1", "uz": "qulay", "ru": "удобный", "def": "easy and useful for your needs", "ex": "Online banking is fast and convenient.", "col": ["convenient time", "more convenient"]},
- {"word": "isolated", "pos": "adjective", "ipa": "/ˈaɪsəleɪtɪd/", "level": "B2", "uz": "yolg‘iz, ajralib qolgan", "ru": "изолированный, одинокий", "def": "feeling alone and without contact with other people", "ex": "Spending too long online can make people feel isolated.", "col": ["feel isolated", "socially isolated"]}
-]}
+{
+ "topic": "technology",
+ "title": {
+  "en": "Technology",
+  "uz": "Texnologiya",
+  "ru": "Технологии"
+ },
+ "words": [
+  {
+   "word": "device",
+   "pos": "noun",
+   "ipa": "/dɪˈvaɪs/",
+   "level": "B1",
+   "uz": "qurilma",
+   "ru": "устройство",
+   "def": "a machine or tool, e.g. a phone or tablet",
+   "ex": "Please switch off all electronic devices.",
+   "col": [
+    "mobile device",
+    "electronic device"
+   ]
+  },
+  {
+   "word": "download",
+   "pos": "verb",
+   "ipa": "/ˌdaʊnˈləʊd/",
+   "level": "B1",
+   "uz": "yuklab olmoq",
+   "ru": "скачивать",
+   "def": "to copy files from the internet to your computer or phone",
+   "ex": "You can download the app for free.",
+   "col": [
+    "download an app",
+    "download files"
+   ]
+  },
+  {
+   "word": "artificial intelligence",
+   "pos": "noun",
+   "ipa": "/ˌɑːtɪfɪʃl ɪnˈtelɪdʒəns/",
+   "level": "B2",
+   "uz": "sun’iy intellekt",
+   "ru": "искусственный интеллект",
+   "def": "computer systems that can do tasks that usually need human thinking",
+   "ex": "Artificial intelligence is changing many jobs.",
+   "col": [
+    "AI tools"
+   ]
+  },
+  {
+   "word": "screen time",
+   "pos": "noun",
+   "ipa": "/ˈskriːn taɪm/",
+   "level": "B2",
+   "uz": "ekran oldida o‘tkazilgan vaqt",
+   "ru": "экранное время",
+   "def": "the time someone spends looking at a phone, computer or TV",
+   "ex": "Parents should limit their children's screen time.",
+   "col": [
+    "limit screen time",
+    "reduce screen time"
+   ]
+  },
+  {
+   "word": "addicted",
+   "pos": "adjective",
+   "ipa": "/əˈdɪktɪd/",
+   "level": "B2",
+   "uz": "qaram, mukkasidan ketgan",
+   "ru": "зависимый",
+   "def": "unable to stop doing or using something",
+   "ex": "Some teenagers are addicted to social media.",
+   "col": [
+    "addicted to",
+    "become addicted"
+   ]
+  },
+  {
+   "word": "password",
+   "pos": "noun",
+   "ipa": "/ˈpɑːswɜːd/",
+   "level": "B1",
+   "uz": "parol",
+   "ru": "пароль",
+   "def": "a secret word you need to enter a website or system",
+   "ex": "Never share your password with anyone.",
+   "col": [
+    "strong password",
+    "forget your password"
+   ]
+  },
+  {
+   "word": "update",
+   "pos": "verb",
+   "ipa": "/ʌpˈdeɪt/",
+   "level": "B1",
+   "uz": "yangilamoq",
+   "ru": "обновлять",
+   "def": "to make something newer with the latest information or software",
+   "ex": "You should update your phone regularly.",
+   "col": [
+    "update software",
+    "update regularly"
+   ]
+  },
+  {
+   "word": "invention",
+   "pos": "noun",
+   "ipa": "/ɪnˈvenʃn/",
+   "level": "B1",
+   "uz": "ixtiro",
+   "ru": "изобретение",
+   "def": "something completely new that someone has made",
+   "ex": "The internet is the greatest invention of our time.",
+   "col": [
+    "new invention",
+    "great invention"
+   ]
+  },
+  {
+   "word": "rely on",
+   "pos": "phrasal verb",
+   "ipa": "/rɪˈlaɪ ɒn/",
+   "level": "B2",
+   "uz": "tayanmoq, ishonmoq",
+   "ru": "полагаться на",
+   "def": "to need something and depend on it",
+   "ex": "We rely on our phones for almost everything.",
+   "col": [
+    "rely heavily on"
+   ]
+  },
+  {
+   "word": "privacy",
+   "pos": "noun",
+   "ipa": "/ˈprɪvəsi/",
+   "level": "B2",
+   "uz": "shaxsiy daxlsizlik",
+   "ru": "конфиденциальность, личная жизнь",
+   "def": "the right to keep your personal life and information secret",
+   "ex": "Social networks should protect users' privacy.",
+   "col": [
+    "protect privacy",
+    "invasion of privacy"
+   ]
+  },
+  {
+   "word": "cutting-edge",
+   "pos": "adjective",
+   "ipa": "/ˌkʌtɪŋ ˈedʒ/",
+   "level": "C1",
+   "uz": "eng ilg‘or, zamonaviy",
+   "ru": "передовой, новейший",
+   "def": "the newest and most advanced",
+   "ex": "The hospital uses cutting-edge technology.",
+   "col": [
+    "cutting-edge technology",
+    "cutting-edge research"
+   ]
+  },
+  {
+   "word": "user-friendly",
+   "pos": "adjective",
+   "ipa": "/ˌjuːzə ˈfrendli/",
+   "level": "B2",
+   "uz": "foydalanish qulay",
+   "ru": "удобный для пользователя",
+   "def": "easy to use and understand",
+   "ex": "The new website is much more user-friendly.",
+   "col": [
+    "user-friendly design"
+   ]
+  },
+  {
+   "word": "obsolete",
+   "pos": "adjective",
+   "ipa": "/ˈɒbsəliːt/",
+   "level": "C1",
+   "uz": "eskirgan",
+   "ru": "устаревший",
+   "def": "no longer used because something better exists",
+   "ex": "CDs have become almost obsolete.",
+   "col": [
+    "become obsolete"
+   ]
+  },
+  {
+   "word": "hack",
+   "pos": "verb",
+   "ipa": "/hæk/",
+   "level": "B2",
+   "uz": "buzib kirmoq (kompyuterga)",
+   "ru": "взламывать",
+   "def": "to get into a computer system without permission",
+   "ex": "Someone hacked my email account.",
+   "col": [
+    "hack into",
+    "get hacked"
+   ]
+  },
+  {
+   "word": "browse",
+   "pos": "verb",
+   "ipa": "/braʊz/",
+   "level": "B2",
+   "uz": "ko‘zdan kechirmoq (internetda)",
+   "ru": "просматривать (в интернете)",
+   "def": "to look at information on the internet",
+   "ex": "I like to browse online shops before buying anything.",
+   "col": [
+    "browse the internet",
+    "browse websites"
+   ]
+  },
+  {
+   "word": "breakthrough",
+   "pos": "noun",
+   "ipa": "/ˈbreɪkθruː/",
+   "level": "C1",
+   "uz": "keskin yutuq, kashfiyot",
+   "ru": "прорыв",
+   "def": "an important new discovery or development",
+   "ex": "Scientists have made a breakthrough in cancer research.",
+   "col": [
+    "major breakthrough",
+    "make a breakthrough"
+   ]
+  },
+  {
+   "word": "access",
+   "pos": "noun",
+   "ipa": "/ˈækses/",
+   "level": "B2",
+   "uz": "kirish imkoniyati, foydalanish",
+   "ru": "доступ",
+   "def": "the right or chance to use something",
+   "ex": "Not all villages have access to fast internet.",
+   "col": [
+    "have access to",
+    "internet access"
+   ]
+  },
+  {
+   "word": "data",
+   "pos": "noun",
+   "ipa": "/ˈdeɪtə/",
+   "level": "B1",
+   "uz": "ma’lumotlar",
+   "ru": "данные",
+   "def": "facts and information, especially stored on a computer",
+   "ex": "The app collects data about your location.",
+   "col": [
+    "personal data",
+    "collect data"
+   ]
+  },
+  {
+   "word": "convenient",
+   "pos": "adjective",
+   "ipa": "/kənˈviːniənt/",
+   "level": "B1",
+   "uz": "qulay",
+   "ru": "удобный",
+   "def": "easy and useful for your needs",
+   "ex": "Online banking is fast and convenient.",
+   "col": [
+    "convenient time",
+    "more convenient"
+   ]
+  },
+  {
+   "word": "isolated",
+   "pos": "adjective",
+   "ipa": "/ˈaɪsəleɪtɪd/",
+   "level": "B2",
+   "uz": "yolg‘iz, ajralib qolgan",
+   "ru": "изолированный, одинокий",
+   "def": "feeling alone and without contact with other people",
+   "ex": "Spending too long online can make people feel isolated.",
+   "col": [
+    "feel isolated",
+    "socially isolated"
+   ]
+  }
+ ]
+}

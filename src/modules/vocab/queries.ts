@@ -38,11 +38,17 @@ export function statsOf(cards: MyCard[], now: number): VocabStats {
 /** Topics with word counts and how many of them this student is learning. */
 export async function listVocabTopics(studentId: string) {
   const supabase = await createClient();
-  const [{ data: items }, cards] = await Promise.all([supabase.from("vocab_items").select("id, topic, level").eq("status", "published"), myCards(studentId)]);
+  const [{ data: items }, cards, { data: lists }] = await Promise.all([
+    supabase.from("vocab_items").select("id, topic, level").eq("status", "published"),
+    myCards(studentId),
+    supabase.from("vocab_topics").select("slug, title").eq("status", "published"),
+  ]);
+  const titles = new Map((lists ?? []).map((l) => [l.slug, l.title as { en?: string; uz?: string; ru?: string }]));
   const mine = new Map(cards.map((c) => [c.vocab_item_id, c]));
   const topics = new Map<string, { topic: string; words: number; learning: number; learned: number; levels: Set<string> }>();
   for (const i of items ?? []) {
     const k = i.topic ?? "other";
+    if (!titles.has(k)) continue; // words of an unpublished list stay hidden
     const t = topics.get(k) ?? { topic: k, words: 0, learning: 0, learned: 0, levels: new Set<string>() };
     t.words++;
     if (i.level) t.levels.add(i.level);
@@ -54,7 +60,7 @@ export async function listVocabTopics(studentId: string) {
     topics.set(k, t);
   }
   return {
-    topics: [...topics.values()].map((t) => ({ ...t, levels: [...t.levels].sort() })).sort((a, b) => a.topic.localeCompare(b.topic)),
+    topics: [...topics.values()].map((t) => ({ ...t, title: titles.get(t.topic) ?? {}, levels: [...t.levels].sort() })).sort((a, b) => a.topic.localeCompare(b.topic)),
     stats: statsOf(cards, Date.now()),
   };
 }
@@ -97,4 +103,12 @@ export async function notebookWords(studentId: string) {
 
 export async function myVocabStats(studentId: string): Promise<VocabStats> {
   return statsOf(await myCards(studentId), Date.now());
+}
+
+/** The name of a published word list in the reader's language. */
+export async function vocabTopicTitle(topic: string, lang: string): Promise<string | null> {
+  const supabase = await createClient();
+  const { data } = await supabase.from("vocab_topics").select("title").eq("slug", topic).eq("status", "published").maybeSingle();
+  const t = (data?.title ?? {}) as Record<string, string>;
+  return data ? t[lang] || t.en || topic : null;
 }
