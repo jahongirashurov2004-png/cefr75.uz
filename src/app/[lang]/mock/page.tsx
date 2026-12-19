@@ -16,7 +16,8 @@ export default async function MockHome({ params, searchParams }: PageProps<"/[la
   const t = dict.mock;
   const [forms, history] = await Promise.all([listPublishedForms(), listMockAttempts(profile.id)]);
   const date = new Intl.DateTimeFormat(lang === "uz" ? "uz-Latn" : lang, { dateStyle: "medium", timeStyle: "short", timeZone: "Asia/Tashkent" });
-  const skillName = (s: string) => (s === "listening" ? t.listening : t.reading);
+  const skillName = (s: string) => t[s as "listening" | "reading" | "writing" | "speaking"] ?? s;
+  const minutes: Record<string, string> = { listening: t.min45, reading: t.min60, writing: t.min60, speaking: t.min15 };
 
   return (
     <div className="space-y-6">
@@ -27,11 +28,6 @@ export default async function MockHome({ params, searchParams }: PageProps<"/[la
       <div className="grid gap-4 md:grid-cols-2">
         {forms.map((f) => {
           const open = history.find((h) => h.form_id === f.id && h.status === "in_progress");
-          const choices = [
-            ...(f.sections.length === 2 ? [{ v: "listening,reading", label: t.both }] : []),
-            ...(f.sections.includes("listening") ? [{ v: "listening", label: t.listeningOnly }] : []),
-            ...(f.sections.includes("reading") ? [{ v: "reading", label: t.readingOnly }] : []),
-          ];
           return (
             <Card key={f.id}>
               <h2 className="text-lg font-semibold">{f.title}</h2>
@@ -48,11 +44,13 @@ export default async function MockHome({ params, searchParams }: PageProps<"/[la
                 <form action={startMock.bind(null, lang, f.id)} className="mt-4 space-y-4 text-sm">
                   <fieldset>
                     <legend className="mb-1.5 font-medium">{t.sectionsLabel}</legend>
-                    {choices.map((c, i) => (
-                      <label key={c.v} className="flex items-center gap-2 py-0.5">
-                        <input type="radio" name="sections" value={c.v} defaultChecked={i === 0} className="accent-brand-600" /> {c.label}
+                    {f.sections.map((sk) => (
+                      <label key={sk} className="flex items-center gap-2 py-0.5">
+                        <input type="checkbox" name="sections" value={sk} defaultChecked className="accent-brand-600" /> {skillName(sk)}{" "}
+                        <span className="text-muted">({minutes[sk]})</span>
                       </label>
                     ))}
+                    {(f.sections.includes("writing") || f.sections.includes("speaking")) && <p className="mt-1.5 text-xs text-muted">{t.markedNote}</p>}
                   </fieldset>
                   <fieldset>
                     <legend className="mb-1.5 font-medium">{t.modeLabel}</legend>
@@ -93,9 +91,22 @@ export default async function MockHome({ params, searchParams }: PageProps<"/[la
                     <td className="py-2 pr-3 font-medium">{h.title}</td>
                     <td className="py-2 pr-3">{h.sections.map(skillName).join(" + ")}</td>
                     <td className="py-2 pr-3">
-                      {h.result ? [h.result.listening, h.result.reading].filter((x) => x !== null).join(" · ") : "—"}
+                      {h.result
+                        ? h.sections.map((sk) => {
+                            const v = h.result![sk];
+                            return `${skillName(sk).slice(0, 1)} ${v === null ? "…" : v}`;
+                          }).join(" · ")
+                        : "—"}
                     </td>
-                    <td className="py-2 pr-3">{h.result ? <Badge tone="mint">{t.levels[h.result.level as keyof typeof t.levels]}</Badge> : <Badge tone="grey">{t.inProgress}</Badge>}</td>
+                    <td className="py-2 pr-3">
+                      {h.result?.level ? (
+                        <Badge tone="mint">{t.levels[h.result.level as keyof typeof t.levels]}</Badge>
+                      ) : h.result ? (
+                        <Badge tone="violet">{t.beingMarked}</Badge>
+                      ) : (
+                        <Badge tone="grey">{t.inProgress}</Badge>
+                      )}
+                    </td>
                     <td className="py-2 text-right">
                       <Link href={`/${lang}/mock/${h.result ? "result" : "attempt"}/${h.id}`} className="font-medium text-brand-700 hover:underline">
                         {h.result ? t.view : t.resume}

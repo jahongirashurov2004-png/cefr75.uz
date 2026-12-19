@@ -11,11 +11,15 @@ export function MockFormEditor({
   lang,
   t,
   sets,
+  writingSets,
+  speakingSets,
   initial,
 }: {
   lang: string;
   t: Record<string, string>;
   sets: SetOption[];
+  writingSets: { id: string; label: string }[];
+  speakingSets: { id: string; label: string }[];
   initial?: { id: string; title: string; status: string; composition: Record<string, string> };
 }) {
   const [state, action, pending] = useActionState<FormState, FormData>(saveMockForm, undefined);
@@ -52,6 +56,29 @@ export function MockFormEditor({
           </div>
         </fieldset>
       ))}
+      <fieldset className="rounded-xl border border-line p-4">
+        <legend className="px-1 text-sm font-semibold">
+          {t.writing} + {t.speaking}
+        </legend>
+        <div className="grid gap-3 sm:grid-cols-2">
+          <Field label={t.writing} htmlFor="W">
+            <Select id="W" name="W" defaultValue={initial?.composition.W ?? ""}>
+              <option value="">{t.choose}</option>
+              {writingSets.map((s) => (
+                <option key={s.id} value={s.id}>{s.label}</option>
+              ))}
+            </Select>
+          </Field>
+          <Field label={t.speaking} htmlFor="S">
+            <Select id="S" name="S" defaultValue={initial?.composition.S ?? ""}>
+              <option value="">{t.choose}</option>
+              {speakingSets.map((s) => (
+                <option key={s.id} value={s.id}>{s.label}</option>
+              ))}
+            </Select>
+          </Field>
+        </div>
+      </fieldset>
       <label className="flex items-start gap-2 text-sm">
         <input type="checkbox" name="hide" defaultChecked={!initial} className="mt-0.5 accent-brand-600" /> {t.hide}
       </label>

@@ -35,9 +35,16 @@ export default async function TeacherStudentPage({ params }: PageProps<"/[lang]/
                   <span className="text-muted">{date.format(new Date(m.started_at))}</span> · <span className="font-medium">{m.title}</span>
                 </span>
                 <span className="flex items-center gap-2">
-                  {m.result!.listening !== null && <span>{dict.mock.listening} {m.result!.listening}</span>}
-                  {m.result!.reading !== null && <span>{dict.mock.reading} {m.result!.reading}</span>}
-                  <Badge tone="mint">{dict.mock.levels[m.result!.level as keyof typeof dict.mock.levels]}</Badge>
+                  {m.sections.map((sk) => (
+                    <span key={sk}>
+                      {dict.mock[sk]} {m.result![sk] ?? "…"}
+                    </span>
+                  ))}
+                  {m.result!.level ? (
+                    <Badge tone="mint">{dict.mock.levels[m.result!.level as keyof typeof dict.mock.levels]}</Badge>
+                  ) : (
+                    <Link href={`/${lang}/teacher/marking/${m.id}`}><Badge tone="violet">{dict.mock.beingMarked}</Badge></Link>
+                  )}
                   <Link href={`/${lang}/mock/result/${m.id}`} className="font-medium text-brand-700 hover:underline">{dict.mock.view}</Link>
                 </span>
               </li>

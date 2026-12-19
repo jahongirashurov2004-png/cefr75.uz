@@ -1,5 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { conversionV1 } from "./scoring";
+import { countWords, isWaiting, MAX_MARK, overall, scoreMarked, startSection, validMark } from "./mock";
 import { currentSection, expireOverdue, finishSection, isOver, newMockState, scoreMock, type MockItem } from "./mock";
 
 const t0 = new Date("2026-12-19T09:00:00Z");
@@ -88,5 +89,54 @@ describe("scoreMock (raw → 0–75 → level, spec A7/A9)", () => {
   it("accepts the official alternative answers (\"seven / 7\")", () => {
     const gap = L.find((i) => i.task_type === "gap_fill_open")!;
     expect(scoreMock(["listening"], [gap], { [gap.id]: "Seven" }, conversionV1).perItem[gap.id]).toBe(true);
+  });
+});
+
+
+describe("writing and speaking sections", () => {
+  const t0 = new Date("2026-12-19T09:00:00Z");
+  it("runs in the official order and Speaking waits for the student to press Start", () => {
+    const s = newMockState(["speaking", "writing", "listening", "reading"], true, t0);
+    expect(s.order).toEqual(["listening", "reading", "writing", "speaking"]);
+    let st = finishSection(s, "listening", new Date("2026-12-19T09:40:00Z"));
+    st = finishSection(st, "reading", new Date("2026-12-19T10:30:00Z"));
+    expect(st.sections.writing!.deadline).toBe("2026-12-19T11:30:00.000Z"); // 60 minutes
+    st = finishSection(st, "writing", new Date("2026-12-19T11:20:00Z"));
+    expect(currentSection(st)).toBe("speaking");
+    expect(isWaiting(st, "speaking")).toBe(true);
+    expect(expireOverdue(st, new Date("2026-12-25T00:00:00Z"))).toBe(st); // a waiting section never expires
+    const go = startSection(st, "speaking", new Date("2026-12-20T15:00:00Z"));
+    expect(go.sections.speaking!.deadline).toBe("2026-12-20T15:30:00.000Z");
+    expect(startSection(go, "speaking")).toBe(go); // starting twice changes nothing
+  });
+  it("a Speaking-only mock waits at the start too, and is timed even in practice mode", () => {
+    const s = newMockState(["speaking"], false, t0);
+    expect(isWaiting(s, "speaking")).toBe(true);
+    expect(startSection(s, "speaking", t0).sections.speaking!.deadline).not.toBeNull();
+  });
+  it("marks: 0 to the task maximum, in half points", () => {
+    expect(validMark(4.5, 5)).toBe(true);
+    expect(validMark(6, 5)).toBe(false);
+    expect(validMark(4.3, 5)).toBe(false);
+    expect(validMark(-1, 5)).toBe(false);
+    expect(validMark("5", 5)).toBe(false);
+  });
+  it("Writing totals use the official anchors: 4+2+2 = 8 → 47 and 5+3+4 = 12 → 61", () => {
+    const parts = Object.keys(MAX_MARK.writing);
+    expect(scoreMarked({ "1.1": 4, "1.2": 2, "2": 2 }, parts, conversionV1.writing)).toEqual({ raw: 8, scaled: 47 });
+    expect(scoreMarked({ "1.1": 5, "1.2": 3, "2": 4 }, parts, conversionV1.writing)).toEqual({ raw: 12, scaled: 61 });
+    expect(scoreMarked({ "1.1": 5, "1.2": 5, "2": 6 }, parts, conversionV1.writing)).toEqual({ raw: 16, scaled: 75 });
+    expect(scoreMarked({ "1.1": 5, "1.2": 3 }, parts, conversionV1.writing)).toBeNull(); // not finished
+  });
+  it("Speaking: full marks 21 → 75", () => {
+    expect(scoreMarked({ "1.1": 5, "1.2": 5, "2": 5, "3": 6 }, Object.keys(MAX_MARK.speaking), conversionV1.speaking)?.scaled).toBe(75);
+  });
+  it("no overall level while a taken skill waits for its mark", () => {
+    expect(overall({ listening: 51, reading: 61, writing: null }, ["listening", "reading", "writing"])).toEqual({ average: null, level: null, pending: ["writing"] });
+    expect(overall({ listening: 51, reading: 61, writing: 47, speaking: 61 }, ["listening", "reading", "writing", "speaking"])).toEqual({ average: 55, level: "B2", pending: [] });
+  });
+  it("counts words like a teacher would", () => {
+    expect(countWords("Hi Sam! I’m sorry — the club’s closed until 5 May.")).toBe(10); // the dash is not a word
+    expect(countWords("   ")).toBe(0);
   });
 });

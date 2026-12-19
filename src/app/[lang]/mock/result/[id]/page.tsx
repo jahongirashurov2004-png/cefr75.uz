@@ -5,13 +5,22 @@ import { hasLocale } from "@/i18n/config";
 import { fmt, getDictionary } from "@/i18n/get-dictionary";
 import { createClient } from "@/lib/supabase/server";
 import { createAdminClient } from "@/lib/supabase/admin";
-import { PARTS, type MockSkill, type Tally } from "@/modules/exam/mock";
-import type { Composition } from "@/modules/exam/server";
+import { isObjective, MAX_MARK, PARTS, type MockSkill, type Tally } from "@/modules/exam/mock";
+import { markedWork, type Composition } from "@/modules/exam/server";
+import { MarkedWorkView } from "@/components/mock/marked-work";
 import { PART_NAMES, TFNI_OPTIONS, type Multi } from "@/modules/practice/types";
 import { Badge, Card, PageTitle } from "@/components/ui";
 import { Passage } from "@/components/practice/practice-runner";
 
-type Breakdown = { sections: MockSkill[]; raw: Partial<Record<MockSkill, { raw: number; max: number; scaled: number }>>; parts: Record<string, Tally>; types: Record<string, Tally>; mode: string };
+type Breakdown = {
+  sections: MockSkill[];
+  raw: Partial<Record<MockSkill, { raw: number; max: number; scaled: number }>>;
+  parts: Record<string, Tally>;
+  types: Record<string, Tally>;
+  mode: string;
+  pending?: MockSkill[];
+  markedRaw?: { writing: number | null; speaking: number | null };
+};
 
 const bar = (p: number) => (p < 50 ? "bg-danger-600" : p < 75 ? "bg-violet-500" : "bg-mint-600");
 
@@ -25,29 +34,41 @@ export default async function MockResultPage({ params }: PageProps<"/[lang]/mock
   const supabase = await createClient();
   const { data: result } = await supabase
     .from("exam_results")
-    .select("listening_score, reading_score, average_score, estimated_level, breakdown, created_at, label")
+    .select("listening_score, reading_score, writing_score, speaking_score, average_score, estimated_level, breakdown, created_at, label, marked_at")
     .eq("attempt_id", id)
     .maybeSingle();
   if (!result) notFound();
   const b = result.breakdown as Breakdown;
+  // The student has seen the marked result: clear the "marked" notice (RLS: own notifications only).
+  if (result.marked_at) {
+    await supabase.from("notifications").update({ read_at: new Date().toISOString() }).eq("kind", "mock_marked").is("read_at", null).contains("payload", { attempt_id: id });
+  }
 
   // Answer review: read on the server only after access was granted above.
   const admin = createAdminClient();
   const { data: attempt } = await admin.from("exam_attempts").select("section_deadlines, form:exam_forms(title, composition)").eq("id", id).single();
   const form = (Array.isArray(attempt?.form) ? attempt?.form[0] : attempt?.form) as { title: string; composition: Composition } | null;
-  const groupIds = b.sections.flatMap((s) => PARTS[s].map((p) => form?.composition[p]).filter(Boolean) as string[]);
-  const [{ data: groups }, { data: responses }] = await Promise.all([
-    admin
-      .from("item_groups")
-      .select("id, exam_part, transcript, stimulus, items(id, number, task_type, stem, options, explanation, item_keys(correct_option, accepted_answers))")
-      .in("id", groupIds),
+  const objective = b.sections.filter(isObjective);
+  const markedSkills = b.sections.filter((s) => !isObjective(s));
+  const pending = b.pending ?? [];
+  const groupIds = objective.flatMap((s) => PARTS[s].map((p) => form?.composition[p]).filter(Boolean) as string[]);
+  const [{ data: groups }, { data: responses }, work] = await Promise.all([
+    groupIds.length
+      ? admin
+          .from("item_groups")
+          .select("id, exam_part, transcript, stimulus, items(id, number, task_type, stem, options, explanation, item_keys(correct_option, accepted_answers))")
+          .in("id", groupIds)
+      : Promise.resolve({ data: [] as never[] }),
     admin.from("attempt_responses").select("item_id, answer, is_correct").eq("attempt_id", id),
+    markedSkills.length ? markedWork({ id, composition: form?.composition ?? {}, sections: b.sections }) : Promise.resolve(null),
   ]);
+  const markedScore = (s: MockSkill) => (s === "writing" ? result.writing_score : result.speaking_score);
+  const markedMax = (s: "writing" | "speaking") => Object.values(MAX_MARK[s]).reduce((a, x) => a + x, 0);
   const resp = new Map((responses ?? []).map((r) => [r.item_id, r]));
   const el = (lang === "ru" ? "ru" : lang === "en" ? "en" : "uz") as keyof Multi;
   const date = new Intl.DateTimeFormat(lang === "uz" ? "uz-Latn" : lang, { dateStyle: "medium", timeStyle: "short", timeZone: "Asia/Tashkent" });
-  const skillName = (s: MockSkill) => (s === "listening" ? t.listening : t.reading);
-  const level = t.levels[result.estimated_level as keyof typeof t.levels];
+  const skillName = (s: MockSkill) => t[s];
+  const level = result.estimated_level ? t.levels[result.estimated_level as keyof typeof t.levels] : null;
   const pct = (x: Tally) => (x.total ? Math.round((100 * x.correct) / x.total) : 0);
 
   return (
@@ -55,8 +76,31 @@ export default async function MockResultPage({ params }: PageProps<"/[lang]/mock
       <Link href={`/${lang}/mock`} className="text-sm font-medium text-brand-700 hover:underline">← {t.back}</Link>
       <PageTitle title={`${t.resultTitle}: ${form?.title ?? ""}`} subtitle={`${date.format(new Date(result.created_at))}${b.mode === "practice" ? ` · ${t.untimedNote}` : ""}`} />
 
-      <div className="grid gap-4 md:grid-cols-3">
+      <div className={`grid gap-4 md:grid-cols-2 ${b.sections.length >= 3 ? "xl:grid-cols-5" : "xl:grid-cols-3"}`}>
         {b.sections.map((s) => {
+          if (!isObjective(s)) {
+            const score = markedScore(s);
+            const raw = b.markedRaw?.[s] ?? null;
+            return (
+              <Card key={s}>
+                <p className="text-sm text-muted">{skillName(s)}</p>
+                {score === null || score === undefined ? (
+                  <>
+                    <p className="mt-2 text-lg font-semibold text-violet-500">{t.beingMarked}</p>
+                    <p className="mt-1 text-xs text-muted">{t.beingMarkedHelp}</p>
+                  </>
+                ) : (
+                  <>
+                    <p className="mt-1 text-4xl font-bold">
+                      {Number(score)}
+                      <span className="text-lg font-medium text-muted"> / 75</span>
+                    </p>
+                    {raw !== null && <p className="mt-1 text-sm text-muted">{fmt(t.marksOf, { raw, max: markedMax(s) })}</p>}
+                  </>
+                )}
+              </Card>
+            );
+          }
           const r = b.raw[s]!;
           return (
             <Card key={s}>
@@ -77,10 +121,16 @@ export default async function MockResultPage({ params }: PageProps<"/[lang]/mock
         })}
         <Card className="border-brand-100 bg-brand-50">
           <p className="text-sm text-muted">{t.level}</p>
-          <p className="mt-1 text-4xl font-bold text-brand-700">{level}</p>
-          <p className="mt-1 text-sm">
-            {t.average}: <span className="font-semibold">{Number(result.average_score)}</span> / 75
-          </p>
+          {level ? (
+            <>
+              <p className="mt-1 text-4xl font-bold text-brand-700">{level}</p>
+              <p className="mt-1 text-sm">
+                {t.average}: <span className="font-semibold">{Number(result.average_score)}</span> / 75
+              </p>
+            </>
+          ) : (
+            <p className="mt-2 text-sm">{fmt(t.levelPending, { sections: pending.map(skillName).join(", ") })}</p>
+          )}
           {b.sections.length === 1 && <p className="mt-1 text-xs text-muted">{fmt(t.onlyOne, { section: skillName(b.sections[0]) })}</p>}
         </Card>
       </div>
@@ -88,11 +138,14 @@ export default async function MockResultPage({ params }: PageProps<"/[lang]/mock
         {t.estimate}. {t.scaleNote}
       </p>
 
+      {work && <MarkedWorkView work={work} pending={pending} t={t as unknown as Record<string, string>} />}
+
+      {objective.length > 0 && (
       <div className="grid gap-4 lg:grid-cols-2">
         <Card>
           <h2 className="font-semibold">{t.byPart}</h2>
           <ul className="mt-3 space-y-2.5">
-            {b.sections.flatMap((s) => PARTS[s]).filter((p) => b.parts[p]).map((p) => (
+            {objective.flatMap((s) => PARTS[s]).filter((p) => b.parts[p]).map((p) => (
               <li key={p}>
                 <div className="flex justify-between gap-2 text-sm">
                   <span className="truncate"><span className="font-semibold text-violet-500">{p}</span> {PART_NAMES[p]?.split(" — ")[1]}</span>
@@ -122,11 +175,13 @@ export default async function MockResultPage({ params }: PageProps<"/[lang]/mock
           </ul>
         </Card>
       </div>
+      )}
 
+      {objective.length > 0 && (
       <Card>
         <h2 className="font-semibold">{t.review}</h2>
         <div className="mt-3 space-y-2">
-          {b.sections.flatMap((s) => PARTS[s]).map((part) => {
+          {objective.flatMap((s) => PARTS[s]).map((part) => {
             const g = (groups ?? []).find((x) => x.exam_part === part);
             if (!g) return null;
             const shared = ((g.stimulus as { options?: { key: string; text: string }[] } | null)?.options ?? []) as { key: string; text: string }[];
@@ -187,6 +242,7 @@ export default async function MockResultPage({ params }: PageProps<"/[lang]/mock
           })}
         </div>
       </Card>
+      )}
 
       <div className="flex items-center justify-between gap-2">
         <Badge tone="grey">{result.label}</Badge>

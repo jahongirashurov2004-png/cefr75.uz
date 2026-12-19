@@ -32,19 +32,31 @@ export async function saveMockForm(_: FormState, fd: FormData): Promise<FormStat
       composition[part] = v;
     }
   }
-  const ids = Object.values(composition) as string[];
+  // Writing and Speaking: one complete, published set each (all official tasks/parts present).
+  for (const [key, table, child, need] of [
+    ["W", "writing_sets", "writing_tasks", 3],
+    ["S", "speaking_sets", "speaking_tasks", 4],
+  ] as const) {
+    const v = String(fd.get(key) ?? "");
+    if (!v) continue;
+    if (!z.uuid().safeParse(v).success) return { error: "generic" };
+    const { data: set } = await createAdminClient().from(table).select(`id, status, tasks:${child}(id)`).eq("id", v).maybeSingle();
+    if (!set || set.status !== "published" || (set.tasks ?? []).length !== need) return { error: "mockSetInvalid" };
+    composition[key] = v;
+  }
+  const ids = ALL_PARTS.map((p) => composition[p]).filter(Boolean) as string[];
   const supabase = await createClient();
   const { data: sets } = ids.length
     ? await supabase.from("item_groups").select("id, exam_part, status").in("id", ids)
     : { data: [] as { id: string; exam_part: string; status: string }[] };
   // every chosen set must be published and belong to the part it fills
-  for (const [part, gid] of Object.entries(composition)) {
+  for (const [part, gid] of Object.entries(composition).filter(([k]) => ALL_PARTS.includes(k))) {
     const s = (sets ?? []).find((x) => x.id === gid);
     if (!s || s.exam_part !== part || s.status !== "published") return { error: "mockSetInvalid" };
   }
   const sections = sectionsOf(composition);
   if (status === "published" && !sections.length) return { error: "mockIncomplete" };
-  const scope = sections.length === 2 ? "full" : (sections[0] ?? "full");
+  const scope = sections.length === 1 ? sections[0] : "full";
 
   const { data: bp } = await supabase.from("exam_blueprints").select("id").eq("code", "multilevel_en").eq("is_active", true).order("version", { ascending: false }).limit(1).single();
   if (!bp) return { error: "generic" };

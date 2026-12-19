@@ -20,13 +20,23 @@ export default async function StudentHome({ params }: PageProps<"/[lang]/student
   if (!profile) notFound(); // the layout redirects signed-out visitors; this page may render alongside it
   const supabase = await createClient();
 
-  const [{ data: sp }, { data: memberships }, assignments, announcements, progress] = await Promise.all([
+  const [{ data: sp }, { data: memberships }, assignments, announcements, progress, { data: markedNotes }] = await Promise.all([
     supabase.from("student_profiles").select("current_level, target_level").eq("user_id", profile.id).maybeSingle(),
     supabase.from("group_members").select("group:groups(id, name, level, teacher:profiles!groups_teacher_id_fkey(full_name))").eq("student_id", profile.id),
     listStudentAssignments(profile),
     listMyAnnouncements(profile),
     getStudentProgress(profile.id),
+    supabase.from("notifications").select("id, payload").eq("user_id", profile.id).eq("kind", "mock_marked").is("read_at", null).order("created_at", { ascending: false }).limit(5),
   ]);
+  const markedIds = (markedNotes ?? []).map((n) => (n.payload as { attempt_id?: string }).attempt_id).filter(Boolean) as string[];
+  const { data: markedAttempts } = markedIds.length
+    ? await supabase.from("exam_attempts").select("id, form:exam_forms(title), result:exam_results(estimated_level)").in("id", markedIds)
+    : { data: [] };
+  const marked = (markedAttempts ?? []).map((m) => {
+    const f = (Array.isArray(m.form) ? m.form[0] : m.form) as { title: string } | null;
+    const r = (Array.isArray(m.result) ? m.result[0] : m.result) as { estimated_level: string | null } | null;
+    return { id: m.id, title: f?.title ?? "", level: r?.estimated_level ? dict.mock.levels[r.estimated_level as keyof typeof dict.mock.levels] : "—" };
+  });
   const a = dict.assign;
   const date = new Intl.DateTimeFormat(lang === "uz" ? "uz-Latn" : lang, { dateStyle: "medium", timeZone: "Asia/Tashkent" });
 
@@ -43,6 +53,12 @@ export default async function StudentHome({ params }: PageProps<"/[lang]/student
   return (
     <div className="space-y-6">
       <PageTitle title={fmt(dict.student.welcome, { name: profile.full_name ?? "" })} subtitle={dict.student.intro} />
+      {marked.map((m) => (
+        <div key={m.id} className="flex flex-wrap items-center justify-between gap-3 rounded-card border border-mint-100 bg-mint-50 px-4 py-3 text-sm">
+          <span>🎉 {fmt(dict.marking.markedNotice, { title: m.title, level: m.level })}</span>
+          <Link href={`/${lang}/mock/result/${m.id}`} className="font-semibold text-brand-700 hover:underline">{dict.marking.markedView} →</Link>
+        </div>
+      ))}
       {announcements.length > 0 && (
         <Card>
           <h2 className="font-semibold">{dict.ann.inbox}</h2>

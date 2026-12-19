@@ -383,4 +383,82 @@ select set_config('request.jwt.claim.sub', :T1, true);
 set local role authenticated;
 select tests.ok((select count(*) from public.exam_results) = 1, 'Teacher sees mock results of own students only');
 commit;
+-- ======================= Stage 6: Writing and Speaking in mocks =======================
+insert into public.speaking_sets (id, title, status) values ('00000000-0000-0000-0000-0000000000e1', 'Speaking 1', 'published');
+insert into public.speaking_tasks (id, set_id, part, questions, max_mark) values ('00000000-0000-0000-0000-0000000000e2', '00000000-0000-0000-0000-0000000000e1', '1.1', '{"items":[{"text":"Q1"}]}', 5);
+insert into public.writing_submissions (id, student_id, writing_task_id, attempt_id, body, status) values
+  ('00000000-0000-0000-0000-0000000000e3', :S1, '00000000-0000-0000-0000-0000000000d2', '00000000-0000-0000-0000-0000000000d7', 'S1 exam text', 'submitted'),
+  ('00000000-0000-0000-0000-0000000000e4', :S2, '00000000-0000-0000-0000-0000000000d2', '00000000-0000-0000-0000-0000000000d8', 'S2 exam text', 'submitted');
+insert into public.speaking_recordings (student_id, speaking_task_id, attempt_id, question_index, storage_path) values
+  (:S1, '00000000-0000-0000-0000-0000000000e2', '00000000-0000-0000-0000-0000000000d7', 0, 's1/d7/q0.webm'),
+  (:S2, '00000000-0000-0000-0000-0000000000e2', '00000000-0000-0000-0000-0000000000d8', 0, 's2/d8/q0.webm');
+insert into public.assessments (student_id, attempt_id, writing_submission_id, assessor_type, assessor_id, mark, is_final) values
+  (:S1, '00000000-0000-0000-0000-0000000000d7', '00000000-0000-0000-0000-0000000000e3', 'teacher', :T1, 3, true),
+  (:S2, '00000000-0000-0000-0000-0000000000d8', '00000000-0000-0000-0000-0000000000e4', 'teacher', :A, 2, true);
+do $$ begin
+  begin
+    insert into public.speaking_recordings (student_id, speaking_task_id, attempt_id, question_index, storage_path)
+      values ('00000000-0000-0000-0000-00000000000d', '00000000-0000-0000-0000-0000000000e2', '00000000-0000-0000-0000-0000000000d7', 0, 'again.webm');
+    raise exception 'FAIL: two recordings for one exam question';
+  exception when unique_violation then
+    raise notice 'PASS: One recording per exam question (no second take)';
+  end;
+end $$;
+
+begin;
+select set_config('request.jwt.claim.sub', :S1, true);
+set local role authenticated;
+select tests.ok((select count(*) from public.writing_submissions where attempt_id is not null) = 1, 'Student sees only own exam writing');
+select tests.ok((select count(*) from public.speaking_recordings) = 1, 'Student sees only own recordings');
+select tests.ok((select count(*) from public.assessments where attempt_id is not null) = 1, 'Student sees only own exam marks');
+update public.assessments set mark = 5;
+update public.writing_submissions set body = 'changed after the exam' where attempt_id is not null;
+do $$ begin
+  begin
+    insert into public.writing_submissions (student_id, writing_task_id, attempt_id, body)
+      values ('00000000-0000-0000-0000-00000000000d', '00000000-0000-0000-0000-0000000000d2', '00000000-0000-0000-0000-0000000000d7', 'late text');
+    raise exception 'FAIL: student wrote exam text directly';
+  exception when insufficient_privilege then
+    raise notice 'PASS: Student CANNOT write exam texts directly (the server checks the timer)';
+  end;
+  begin
+    insert into public.speaking_recordings (student_id, speaking_task_id, attempt_id, question_index, storage_path)
+      values ('00000000-0000-0000-0000-00000000000d', '00000000-0000-0000-0000-0000000000e2', '00000000-0000-0000-0000-0000000000d7', 1, 'x.webm');
+    raise exception 'FAIL: student added an exam recording directly';
+  exception when insufficient_privilege then
+    raise notice 'PASS: Student CANNOT add exam recordings directly';
+  end;
+  begin
+    insert into public.assessments (student_id, attempt_id, writing_submission_id, assessor_type, assessor_id, mark)
+      values ('00000000-0000-0000-0000-00000000000d', '00000000-0000-0000-0000-0000000000d7', '00000000-0000-0000-0000-0000000000e3', 'teacher', '00000000-0000-0000-0000-00000000000d', 5);
+    raise exception 'FAIL: student marked own work';
+  exception when insufficient_privilege then
+    raise notice 'PASS: Student CANNOT mark own work';
+  end;
+end $$;
+commit;
+select tests.ok((select mark from public.assessments where writing_submission_id = '00000000-0000-0000-0000-0000000000e3') = 3, 'Student could not change own mark');
+select tests.ok((select body from public.writing_submissions where id = '00000000-0000-0000-0000-0000000000e3') = 'S1 exam text', 'Student could not change exam text after submitting');
+
+begin;
+select set_config('request.jwt.claim.sub', :T2, true);
+set local role authenticated;
+select tests.ok((select count(*) from public.speaking_recordings) = 0, 'Other teacher sees no recordings of students not in their groups');
+do $$ begin
+  begin
+    insert into public.assessments (student_id, attempt_id, writing_submission_id, assessor_type, assessor_id, mark)
+      values ('00000000-0000-0000-0000-00000000000d', '00000000-0000-0000-0000-0000000000d7', '00000000-0000-0000-0000-0000000000e3', 'teacher', '00000000-0000-0000-0000-00000000000c', 5);
+    raise exception 'FAIL: another teacher marked S1';
+  exception when insufficient_privilege then
+    raise notice 'PASS: A teacher CANNOT mark students outside their groups';
+  end;
+end $$;
+commit;
+
+begin;
+select set_config('request.jwt.claim.sub', :T1, true);
+set local role authenticated;
+select tests.ok((select count(*) from public.speaking_recordings) = 1, 'Teacher hears recordings of own students only');
+select tests.ok((select count(*) from public.writing_submissions where attempt_id is not null) = 1, 'Teacher reads exam texts of own students only');
+commit;
 \echo ALL SECURITY TESTS PASSED

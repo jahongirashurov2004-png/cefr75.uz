@@ -18,8 +18,10 @@ export default async function StudioMockEdit({ params }: PageProps<"/[lang]/stud
   if (!profile || profile.role !== "platform_admin") notFound();
   const t = dict.mock;
   const admin = createAdminClient();
-  const [{ data: sets }, form] = await Promise.all([
+  const [{ data: sets }, { data: wSets }, { data: sSets }, form] = await Promise.all([
     admin.from("item_groups").select("id, exam_part, title, level, purpose").eq("status", "published").in("skill", ["reading", "listening"]).order("exam_part"),
+    admin.from("writing_sets").select("id, title, level").eq("status", "published").order("created_at"),
+    admin.from("speaking_sets").select("id, title").eq("status", "published").order("created_at"),
     isNew ? Promise.resolve(null) : admin.from("exam_forms").select("id, title, status, composition").eq("id", id).maybeSingle().then((r) => r.data),
   ]);
   if (!isNew && !form) notFound();
@@ -32,6 +34,8 @@ export default async function StudioMockEdit({ params }: PageProps<"/[lang]/stud
           lang={lang}
           t={t as unknown as Record<string, string>}
           sets={(sets ?? []).map((s) => ({ id: s.id, part: s.exam_part ?? "", label: `${s.title ?? "—"}${s.level ? ` (${s.level})` : ""}${s.purpose === "mock" ? " · mock" : ""}` }))}
+          writingSets={(wSets ?? []).map((s) => ({ id: s.id, label: `${s.title}${s.level ? ` (${s.level})` : ""}` }))}
+          speakingSets={(sSets ?? []).map((s) => ({ id: s.id, label: s.title }))}
           initial={form ? { id: form.id, title: form.title, status: form.status, composition: form.composition as Record<string, string> } : undefined}
         />
       </Card>

@@ -18,6 +18,7 @@ export default async function AdminLayout({ children, params }: LayoutProps<"/[l
         { href: `/${lang}/admin/users`, label: dict.nav.users },
         { href: `/${lang}/teacher/groups`, label: dict.nav.groups },
         { href: `/${lang}/teacher/assignments`, label: dict.nav.assignments },
+        { href: `/${lang}/teacher/marking`, label: dict.nav.marking },
         { href: `/${lang}/teacher/announcements`, label: dict.nav.announcements },
         { href: `/${lang}/studio`, label: dict.nav.studio },
         { href: `/${lang}/admin/outbox`, label: dict.nav.outbox },
