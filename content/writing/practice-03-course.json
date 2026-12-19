@@ -1,0 +1,10 @@
+{"slug": "practice-03-course", "title": "Changes to your English course", "level": "B2",
+ "context": "You study English at a language centre. You have received this email from the centre's director.",
+ "input_text": "Dear learners,\n\nFrom next term, some of our lessons may move online. Before we decide, we would like your opinion:\n\n• What do you think about having some lessons online?\n• Which part of the course has helped you most so far?\n• What one thing could we improve?\n\nBest regards,\nNodira Yusupova\nDirector, Bright Future Language Centre",
+ "action_points": ["online lessons", "the most helpful part", "one improvement"],
+ "discussion_question": "You are taking part in an online discussion on an education blog. The topic is:\n\n“Mobile phones should be banned in schools.”\n\nWrite your post. Do you agree or disagree? Give reasons and examples.",
+ "tasks": [
+  {"part": "1.1", "instructions": "Write an email to a friend in your group. Tell your friend about the director's email and what you are going to say.", "min_words": 50, "max_words": 50, "register": "informal", "max_mark": 5},
+  {"part": "1.2", "instructions": "Write an email to the director. Answer all three questions and give reasons for your opinions.", "min_words": 120, "max_words": 150, "register": "formal", "max_mark": 5},
+  {"part": "2", "instructions": "Write your post for the online discussion.", "min_words": 180, "max_words": 200, "register": "neutral", "max_mark": 6}
+ ]}

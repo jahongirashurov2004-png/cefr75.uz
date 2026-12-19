@@ -14,6 +14,8 @@ export default async function StudentLayout({ children, params }: LayoutProps<"/
         { href: `/${lang}/student`, label: dict.nav.overview },
         { href: `/${lang}/practice/reading`, label: dict.nav.reading },
         { href: `/${lang}/practice/listening`, label: dict.nav.listening },
+        { href: `/${lang}/practice/writing`, label: dict.nav.writing },
+        { href: `/${lang}/practice/speaking`, label: dict.nav.speaking },
         { href: `/${lang}/grammar`, label: dict.nav.grammar },
         { href: `/${lang}/vocabulary`, label: dict.nav.vocabulary },
         { href: `/${lang}/mock`, label: dict.nav.mock },

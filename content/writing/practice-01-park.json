@@ -1,0 +1,10 @@
+{"slug": "practice-01-park", "title": "Our neighbourhood park", "level": "B2",
+ "context": "You live near a small park. You have received this email from your local council.",
+ "input_text": "Dear resident,\n\nThis spring we are going to renovate the park on Navoi Street, and we would like to hear from people who use it. Please tell us:\n\n• Which new facilities would you like to see in the park?\n• What opening hours would suit you best?\n• How could local residents help to keep the park clean?\n\nKind regards,\nDilnoza Rakhimova\nCommunity Officer",
+ "action_points": ["new facilities", "opening hours", "how residents can help"],
+ "discussion_question": "You are taking part in an online discussion on a school website. The topic is:\n\n“Every student should learn to cook at school.”\n\nWrite your post. Do you agree? Give reasons and examples.",
+ "tasks": [
+  {"part": "1.1", "instructions": "Write an email to your friend, who also uses the park. Tell your friend about the council's plans and what you are going to suggest.", "min_words": 50, "max_words": 50, "register": "informal", "max_mark": 5},
+  {"part": "1.2", "instructions": "Write an email to the Community Officer. Answer all three questions and explain your ideas.", "min_words": 120, "max_words": 150, "register": "formal", "max_mark": 5},
+  {"part": "2", "instructions": "Write your post for the online discussion.", "min_words": 180, "max_words": 200, "register": "neutral", "max_mark": 6}
+ ]}

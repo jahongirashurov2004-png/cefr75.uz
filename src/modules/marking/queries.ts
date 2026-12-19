@@ -115,3 +115,50 @@ export async function getMarkingAttempt(profile: Profile, attemptId: string) {
     result,
   };
 }
+
+export type PracticeQueueRow = { id: string; student_id: string; student: string; title: string; skill: "writing" | "speaking"; parts: string[]; submitted_at: string | null; teacherless: boolean };
+
+/** Writing and Speaking practice waiting for marks, with the same rules as the mock queue. */
+export async function listPracticeQueue(profile: Profile, scope: MarkingScope): Promise<PracticeQueueRow[]> {
+  const admin = createAdminClient();
+  const { data } = await admin
+    .from("practice_submissions")
+    .select("id, student_id, skill, parts, submitted_at, w:writing_sets(title), s:speaking_sets(title), student:profiles!practice_submissions_student_id_fkey(full_name, email)")
+    .eq("status", "submitted")
+    .order("submitted_at", { ascending: true })
+    .limit(300);
+  const rows = data ?? [];
+  const ids = [...new Set(rows.map((r) => r.student_id))];
+  const { data: members } = ids.length ? await admin.from("group_members").select("student_id").in("student_id", ids) : { data: [] };
+  const inGroup = new Set((members ?? []).map((m) => m.student_id));
+  const mine = profile.role === "platform_admin" && scope !== "mine" ? null : await myStudentIds(profile.id);
+  return rows
+    .filter((r) => {
+      if (profile.role !== "platform_admin") return mine!.has(r.student_id);
+      if (scope === "mine") return mine!.has(r.student_id);
+      if (scope === "unassigned") return !inGroup.has(r.student_id);
+      return true;
+    })
+    .map((r) => {
+      const w = (Array.isArray(r.w) ? r.w[0] : r.w) as { title: string } | null;
+      const s = (Array.isArray(r.s) ? r.s[0] : r.s) as { title: string } | null;
+      const st = (Array.isArray(r.student) ? r.student[0] : r.student) as { full_name: string | null; email: string | null } | null;
+      return { id: r.id, student_id: r.student_id, student: st?.full_name || st?.email || "—", title: w?.title ?? s?.title ?? "", skill: r.skill as "writing" | "speaking", parts: r.parts, submitted_at: r.submitted_at, teacherless: !inGroup.has(r.student_id) };
+    });
+}
+
+export async function listRecentlyMarkedPractice(profile: Profile) {
+  const { data } = await createAdminClient()
+    .from("practice_submissions")
+    .select("id, skill, parts, marked_at, w:writing_sets(title), s:speaking_sets(title), student:profiles!practice_submissions_student_id_fkey(full_name, email)")
+    .eq("marked_by", profile.id)
+    .eq("status", "marked")
+    .order("marked_at", { ascending: false })
+    .limit(10);
+  return (data ?? []).map((r) => {
+    const w = (Array.isArray(r.w) ? r.w[0] : r.w) as { title: string } | null;
+    const s = (Array.isArray(r.s) ? r.s[0] : r.s) as { title: string } | null;
+    const st = (Array.isArray(r.student) ? r.student[0] : r.student) as { full_name: string | null; email: string | null } | null;
+    return { id: r.id, skill: r.skill as "writing" | "speaking", parts: r.parts as string[], marked_at: r.marked_at as string, title: w?.title ?? s?.title ?? "", student: st?.full_name || st?.email || "—" };
+  });
+}

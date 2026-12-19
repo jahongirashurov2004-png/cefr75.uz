@@ -27,10 +27,13 @@ export default async function StudentHome({ params }: PageProps<"/[lang]/student
     listStudentAssignments(profile),
     listMyAnnouncements(profile),
     getStudentProgress(profile.id),
-    supabase.from("notifications").select("id, payload").eq("user_id", profile.id).eq("kind", "mock_marked").is("read_at", null).order("created_at", { ascending: false }).limit(5),
+    supabase.from("notifications").select("id, payload").eq("user_id", profile.id).in("kind", ["mock_marked", "practice_marked"]).is("read_at", null).order("created_at", { ascending: false }).limit(5),
     myVocabStats(profile.id),
   ]);
   const markedIds = (markedNotes ?? []).map((n) => (n.payload as { attempt_id?: string }).attempt_id).filter(Boolean) as string[];
+  const practiceMarked = (markedNotes ?? [])
+    .map((n) => n.payload as { practice_id?: string; skill?: "writing" | "speaking" })
+    .filter((x) => x.practice_id && x.skill);
   const { data: markedAttempts } = markedIds.length
     ? await supabase.from("exam_attempts").select("id, form:exam_forms(title), result:exam_results(estimated_level)").in("id", markedIds)
     : { data: [] };
@@ -55,13 +58,20 @@ export default async function StudentHome({ params }: PageProps<"/[lang]/student
       tone: "from-brand-50",
       text: vocab.due ? fmt(dict.vocab.cardDue, { n: vocab.due }) : dict.vocab.cardText,
     },
+    { name: dict.wsp.writingTitle, href: `/${lang}/practice/writing`, tone: "from-brand-50", text: dict.wsp.writingCard },
+    { name: dict.wsp.speakingTitle, href: `/${lang}/practice/speaking`, tone: "from-violet-50", text: dict.wsp.speakingCard },
     { name: dict.mock.title, href: `/${lang}/mock`, tone: "from-mint-50", text: dict.mock.intro },
   ];
-  const sections = [s.writing, s.speaking];
 
   return (
     <div className="space-y-6">
       <PageTitle title={fmt(dict.student.welcome, { name: profile.full_name ?? "" })} subtitle={dict.student.intro} />
+      {practiceMarked.map((x) => (
+        <div key={x.practice_id} className="flex flex-wrap items-center justify-between gap-3 rounded-card border border-mint-100 bg-mint-50 px-4 py-3 text-sm">
+          <span>✍️ {fmt(dict.wsp.markedNotice, { skill: x.skill === "writing" ? dict.mock.writing : dict.mock.speaking })}</span>
+          <Link href={`/${lang}/practice/${x.skill}/${x.practice_id}`} className="font-semibold text-brand-700 hover:underline">{dict.marking.markedView} →</Link>
+        </div>
+      ))}
       {marked.map((m) => (
         <div key={m.id} className="flex flex-wrap items-center justify-between gap-3 rounded-card border border-mint-100 bg-mint-50 px-4 py-3 text-sm">
           <span>🎉 {fmt(dict.marking.markedNotice, { title: m.title, level: m.level })}</span>
@@ -151,17 +161,6 @@ export default async function StudentHome({ params }: PageProps<"/[lang]/student
             <p className="mt-1 text-sm text-muted">{"text" in o ? o.text : dict.practice.intro}</p>
             <p className="mt-3 text-sm font-semibold text-brand-700">{dict.practice.start} →</p>
           </Link>
-        ))}
-      </div>
-      <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
-        {sections.map((name) => (
-          <Card key={name} className="opacity-80">
-            <div className="flex items-center justify-between gap-2">
-              <h3 className="font-semibold">{name}</h3>
-              <Badge tone="grey">{dict.common.comingSoon}</Badge>
-            </div>
-            <p className="mt-2 text-xs text-muted">{dict.common.comingSoonText}</p>
-          </Card>
         ))}
       </div>
     </div>

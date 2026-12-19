@@ -1,0 +1,10 @@
+{"slug": "practice-02-trip", "title": "The school trip", "level": "B2",
+ "context": "Your class is planning an end-of-year trip. You have received this email from the deputy head teacher.",
+ "input_text": "Dear students,\n\nWe have money for one class trip in May, and we want you to help us plan it. Please write and tell us:\n\n• Where should we go, and why?\n• Would you prefer a one-day trip or two days with one night away?\n• What activities should we include?\n\nThank you,\nMr Sobirov\nDeputy Head Teacher",
+ "action_points": ["where to go", "one day or two days", "activities"],
+ "discussion_question": "You are taking part in an online discussion on a careers website. The topic is:\n\n“It is better to work for a big company than to start your own business.”\n\nWrite your post. Give your opinion, with reasons and examples.",
+ "tasks": [
+  {"part": "1.1", "instructions": "Write an email to a classmate who was absent today. Tell them about the trip and what you think the class should choose.", "min_words": 50, "max_words": 50, "register": "informal", "max_mark": 5},
+  {"part": "1.2", "instructions": "Write an email to Mr Sobirov. Answer all three of his questions and give reasons.", "min_words": 120, "max_words": 150, "register": "formal", "max_mark": 5},
+  {"part": "2", "instructions": "Write your post for the online discussion.", "min_words": 180, "max_words": 200, "register": "neutral", "max_mark": 6}
+ ]}

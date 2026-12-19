@@ -509,4 +509,45 @@ select set_config('request.jwt.claim.sub', :T1, true);
 set local role authenticated;
 select tests.ok((select count(*) from public.vocab_reviews) = 1, 'Teacher sees word progress of own students only');
 commit;
+-- ======================= Writing and Speaking practice =======================
+insert into public.practice_submissions (id, student_id, skill, writing_set_id, parts, status) values
+  ('00000000-0000-0000-0000-0000000000b1', :S1, 'writing', '00000000-0000-0000-0000-0000000000d1', '{1.1}', 'submitted'),
+  ('00000000-0000-0000-0000-0000000000b2', :S2, 'writing', '00000000-0000-0000-0000-0000000000d1', '{1.1}', 'submitted');
+insert into public.writing_submissions (id, student_id, writing_task_id, practice_id, body, status) values
+  ('00000000-0000-0000-0000-0000000000b3', :S1, '00000000-0000-0000-0000-0000000000d2', '00000000-0000-0000-0000-0000000000b1', 'S1 practice text', 'submitted');
+
+begin;
+select set_config('request.jwt.claim.sub', :S1, true);
+set local role authenticated;
+select tests.ok((select count(*) from public.practice_submissions) = 1, 'Student sees only own practice work');
+update public.writing_submissions set body = 'changed after sending' where practice_id is not null;
+update public.practice_submissions set status = 'marked';
+do $$ begin
+  begin
+    insert into public.practice_submissions (student_id, skill, writing_set_id, parts) values ('00000000-0000-0000-0000-00000000000d', 'writing', '00000000-0000-0000-0000-0000000000d1', '{1.1}');
+    raise exception 'FAIL: student created practice work directly';
+  exception when insufficient_privilege then
+    raise notice 'PASS: Student CANNOT create practice submissions directly (the server does)';
+  end;
+  begin
+    insert into public.writing_submissions (student_id, writing_task_id, practice_id, body) values ('00000000-0000-0000-0000-00000000000d', '00000000-0000-0000-0000-0000000000d2', '00000000-0000-0000-0000-0000000000b1', 'extra');
+    raise exception 'FAIL: student added text to sent practice';
+  exception when insufficient_privilege then
+    raise notice 'PASS: Student CANNOT add text to practice work directly';
+  end;
+end $$;
+commit;
+select tests.ok((select body from public.writing_submissions where id = '00000000-0000-0000-0000-0000000000b3') = 'S1 practice text', 'Student could not change practice text after sending');
+select tests.ok((select status from public.practice_submissions where id = '00000000-0000-0000-0000-0000000000b1') = 'submitted', 'Student could not mark own practice');
+
+begin;
+select set_config('request.jwt.claim.sub', :T1, true);
+set local role authenticated;
+select tests.ok((select count(*) from public.practice_submissions) = 1, 'Teacher sees practice of own students only');
+commit;
+begin;
+select set_config('request.jwt.claim.sub', :T2, true);
+set local role authenticated;
+select tests.ok((select count(*) from public.practice_submissions) = 0, 'Other teacher sees no practice of students outside their groups');
+commit;
 \echo ALL SECURITY TESTS PASSED

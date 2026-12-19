@@ -1,0 +1,19 @@
+{"slug": "practice-02-cities", "title": "Cities, villages and travel", "topic": "city", "media_dir": "/media/speaking/practice-02/",
+ "tasks": [
+  {"part": "1.1", "max_mark": 5, "prep_seconds": 0, "questions": [
+    {"text": "Tell me about your hometown.", "speak_seconds": 30},
+    {"text": "How do you usually travel to school or work?", "speak_seconds": 30},
+    {"text": "Where would you like to travel in the future?", "speak_seconds": 30}]},
+  {"part": "1.2", "max_mark": 5, "prep_seconds": 0, "images": ["city.jpg", "village.jpg"], "questions": [
+    {"text": "Look at the two pictures. Describe them, and say how life in these two places is different.", "speak_seconds": 45},
+    {"text": "Where would you prefer to live, and why?", "speak_seconds": 30},
+    {"text": "What could make cities better places to live?", "speak_seconds": 30}]},
+  {"part": "2", "max_mark": 5, "prep_seconds": 60, "total_seconds": 120, "images": ["historic-site.jpg"], "questions": [
+    {"text": "Why do people like to visit historical places?"},
+    {"text": "How does tourism help a country?"},
+    {"text": "What problems can tourism cause?"}]},
+  {"part": "3", "max_mark": 6, "prep_seconds": 60, "total_seconds": 120, "questions": [{"text": "Talk about both sides of this statement and give your own opinion."}],
+   "for_against": {"statement": "Public transport in cities should be free for everyone.",
+     "for": ["Fewer cars and less pollution", "Fairer for people with low incomes", "Less traffic in the city centre"],
+     "against": ["It costs the government a lot of money", "Buses and the metro could become overcrowded", "Less money to repair and improve the service"]}}
+ ]}

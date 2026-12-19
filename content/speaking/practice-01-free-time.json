@@ -1,0 +1,19 @@
+{"slug": "practice-01-free-time", "title": "Free time, sport and family", "topic": "free-time", "media_dir": "/media/speaking/practice-01/",
+ "tasks": [
+  {"part": "1.1", "max_mark": 5, "prep_seconds": 0, "questions": [
+    {"text": "What do you usually do after school or work?", "speak_seconds": 30},
+    {"text": "Do you prefer spending time indoors or outdoors? Why?", "speak_seconds": 30},
+    {"text": "What kind of music do you like?", "speak_seconds": 30}]},
+  {"part": "1.2", "max_mark": 5, "prep_seconds": 0, "images": ["football.jpg", "running.jpg"], "questions": [
+    {"text": "Look at the two pictures. Describe them, and say how these two activities are different.", "speak_seconds": 45},
+    {"text": "Which of these activities would you prefer to do, and why?", "speak_seconds": 30},
+    {"text": "Why do you think some people don't do any sport?", "speak_seconds": 30}]},
+  {"part": "2", "max_mark": 5, "prep_seconds": 60, "total_seconds": 120, "images": ["family-dinner.jpg"], "questions": [
+    {"text": "Why is it important for families to spend time together?"},
+    {"text": "How has technology changed family life?"},
+    {"text": "Do young people spend enough time with their grandparents?"}]},
+  {"part": "3", "max_mark": 6, "prep_seconds": 60, "total_seconds": 120, "questions": [{"text": "Talk about both sides of this statement and give your own opinion."}],
+   "for_against": {"statement": "Homework should be banned in schools.",
+     "for": ["Students need time to rest and do hobbies", "Some students have no help or quiet place at home", "Learning can happen in the classroom"],
+     "against": ["Homework helps students remember what they learned", "It teaches independence and time management", "Parents can see what their children are learning"]}}
+ ]}
