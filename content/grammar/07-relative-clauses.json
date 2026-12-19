@@ -1,0 +1,60 @@
+{
+  "slug": "relative-clauses", "level": "B2", "position": 3,
+  "title": {"en": "Relative clauses: who, which, that, whose, where", "uz": "Nisbiy ergash gaplar: who, which, that, whose, where", "ru": "Относительные придаточные: who, which, that, whose, where"},
+  "explanation": {
+    "en": "A relative clause gives more information about a noun, so we can join two short sentences into one longer one. This makes your writing smoother and is rewarded in Writing.\n\nDefining clauses tell us WHICH person or thing we mean. No commas: The teacher who helped me is retired now. You can use 'that' instead of who/which here, and you can leave the pronoun out when it is the object: The book (that) I bought is great.\n\nNon-defining clauses add extra information about someone already clear. They have commas, and you cannot use 'that' or leave the pronoun out: My mother, who is a doctor, works at night.",
+    "uz": "Nisbiy ergash gap otga qo‘shimcha ma’lumot beradi, shuning uchun ikkita qisqa gapni bitta uzunroq gapga birlashtira olamiz. Bu yozuvingizni ravonroq qiladi va Writing’da yuqori baholanadi.\n\nAniqlovchi (defining) ergash gaplar QAYSI odam yoki narsa nazarda tutilganini bildiradi. Vergul qo‘yilmaydi: The teacher who helped me is retired now. Bu yerda who/which o‘rniga 'that' ishlatish mumkin, olmosh to‘ldiruvchi bo‘lsa, uni tushirib qoldirish ham mumkin: The book (that) I bought is great.\n\nAniqlamaydigan (non-defining) ergash gaplar allaqachon aniq bo‘lgan kishi yoki narsa haqida qo‘shimcha ma’lumot beradi. Vergul bilan ajratiladi, 'that' ishlatilmaydi va olmoshni tushirib bo‘lmaydi: My mother, who is a doctor, works at night.",
+    "ru": "Относительное придаточное даёт дополнительную информацию о существительном, поэтому два коротких предложения можно объединить в одно. Это делает текст более гладким и ценится в Writing.\n\nОпределительные (defining) придаточные указывают, КАКОГО человека или предмет мы имеем в виду. Без запятых: The teacher who helped me is retired now. Здесь вместо who/which можно использовать 'that', а если местоимение — дополнение, его можно опустить: The book (that) I bought is great.\n\nНеопределительные (non-defining) придаточные добавляют информацию о том, кто уже понятен. Они выделяются запятыми, 'that' в них не используется и местоимение не опускается: My mother, who is a doctor, works at night."
+  },
+  "rules": [
+    {"title": {"en": "who / which / that", "uz": "who / which / that", "ru": "who / which / that"}, "form": "people: who · things: which · both (defining only): that",
+     "use": {"en": "The girl who won the prize… · The phone which I lost… · The film that we watched…", "uz": "The girl who won the prize… · The phone which I lost… · The film that we watched…", "ru": "The girl who won the prize… · The phone which I lost… · The film that we watched…"}},
+    {"title": {"en": "whose / where / when", "uz": "whose / where / when", "ru": "whose / where / when"}, "form": "whose + noun · where = in which · when = at which time",
+     "use": {"en": "The student whose bag was stolen… · The town where I grew up… · The day when we met…", "uz": "The student whose bag was stolen… · The town where I grew up… · The day when we met…", "ru": "The student whose bag was stolen… · The town where I grew up… · The day when we met…"}},
+    {"title": {"en": "Commas change the meaning", "uz": "Vergul ma’noni o‘zgartiradi", "ru": "Запятые меняют смысл"}, "form": "non-defining: , who … ,",
+     "use": {"en": "Tashkent, which is the capital, has a metro. (extra information, no 'that')", "uz": "Tashkent, which is the capital, has a metro. (qo‘shimcha ma’lumot, 'that' emas)", "ru": "Tashkent, which is the capital, has a metro. (дополнительная информация, без 'that')"}}
+  ],
+  "examples": [
+    {"en": "The man who lives next door is a pilot.", "uz": "Qo‘shnimiz bo‘lgan erkak — uchuvchi.", "ru": "Мужчина, который живёт по соседству, — пилот."},
+    {"en": "This is the café where we first met.", "uz": "Bu biz birinchi marta uchrashgan kafe.", "ru": "Это кафе, где мы впервые встретились."},
+    {"en": "I have a friend whose father is a famous singer.", "uz": "Otasi mashhur xonanda bo‘lgan do‘stim bor.", "ru": "У меня есть друг, чей отец — известный певец."},
+    {"en": "Samarkand, which is over 2,500 years old, attracts many tourists.", "uz": "2500 yildan ortiq tarixga ega Samarqand ko‘plab sayyohlarni jalb qiladi.", "ru": "Самарканд, которому более 2500 лет, привлекает много туристов."}
+  ],
+  "mistakes": [
+    {"wrong": "The book which I bought it is very interesting.", "right": "The book which I bought is very interesting.", "note": {"en": "Don't repeat the object (it) — 'which' already replaces it.", "uz": "To‘ldiruvchini (it) takrorlamang — 'which' uning o‘rnini bosadi.", "ru": "Не повторяйте дополнение (it) — 'which' уже его заменяет."}},
+    {"wrong": "My brother, that lives in Moscow, is an engineer.", "right": "My brother, who lives in Moscow, is an engineer.", "note": {"en": "No 'that' in non-defining clauses (with commas).", "uz": "Vergulli (non-defining) ergash gaplarda 'that' ishlatilmaydi.", "ru": "В придаточных с запятыми (non-defining) 'that' не используется."}},
+    {"wrong": "The people which work here are friendly.", "right": "The people who work here are friendly.", "note": {"en": "People → who (or that), not which.", "uz": "Odamlar → which emas, who (yoki that).", "ru": "Люди → who (или that), а не which."}}
+  ],
+  "practice": [
+    {"kind": "choose", "prompt": "The doctor ___ treated me was very kind.", "options": ["who", "which", "where"], "answers": ["who"],
+     "explanation": {"en": "Person → who.", "uz": "Odam → who.", "ru": "Человек → who."}},
+    {"kind": "choose", "prompt": "This is the village ___ my grandparents live.", "options": ["which", "where", "whose"], "answers": ["where"],
+     "explanation": {"en": "Place = in which → where.", "uz": "Joy = in which → where.", "ru": "Место = in which → where."}},
+    {"kind": "gap", "prompt": "That's the girl ___ brother plays for Pakhtakor.", "hint": "relative pronoun", "answers": ["whose"],
+     "explanation": {"en": "Possession (her brother) → whose.", "uz": "Egalik (uning akasi) → whose.", "ru": "Принадлежность (её брат) → whose."}},
+    {"kind": "error", "prompt": "The laptop which I bought it last month has stopped working.", "answers": ["it"],
+     "explanation": {"en": "Delete 'it': which already refers to the laptop.", "uz": "'It' ni olib tashlang: which allaqachon laptopni bildiradi.", "ru": "Уберите 'it': which уже указывает на ноутбук."}},
+    {"kind": "error", "prompt": "My aunt, that is a teacher, gave me this book.", "answers": ["that"],
+     "explanation": {"en": "Non-defining (commas) → who.", "uz": "Vergulli ergash gap → who.", "ru": "С запятыми → who."}},
+    {"kind": "choose", "prompt": "The bus, ___ was full, didn't stop.", "options": ["that", "which", "who"], "answers": ["which"],
+     "explanation": {"en": "Thing + commas → which (not that).", "uz": "Narsa + vergul → which (that emas).", "ru": "Предмет + запятые → which (не that)."}},
+    {"kind": "order", "prompt": "Make a sentence.", "options": ["where", "This", "the", "is", "school", "studied", "I"], "answers": ["This is the school where I studied."],
+     "explanation": {"en": "Place + where + clause.", "uz": "Joy + where + ergash gap.", "ru": "Место + where + придаточное."}},
+    {"kind": "gap", "prompt": "I'll never forget the day ___ I passed my driving test.", "hint": "relative word", "answers": ["when", "that"],
+     "explanation": {"en": "Time → when (or that).", "uz": "Vaqt → when (yoki that).", "ru": "Время → when (или that)."}}
+  ],
+  "test": [
+    {"kind": "choose", "prompt": "Students ___ want to join the club should register online.", "options": ["who", "which", "whose"], "answers": ["who"],
+     "explanation": {"en": "People → who.", "uz": "Odamlar → who.", "ru": "Люди → who."}},
+    {"kind": "gap", "prompt": "Bukhara, ___ is famous for its old buildings, is a UNESCO site.", "hint": "relative pronoun", "answers": ["which"],
+     "explanation": {"en": "Thing + commas → which.", "uz": "Narsa + vergul → which.", "ru": "Предмет + запятые → which."}},
+    {"kind": "error", "prompt": "The company which products we use is based in Germany.", "answers": ["which"],
+     "explanation": {"en": "Its products → whose products.", "uz": "Uning mahsulotlari → whose products.", "ru": "Её продукты → whose products."}},
+    {"kind": "choose", "prompt": "Is this the hotel ___ you stayed last summer?", "options": ["which", "where", "who"], "answers": ["where"],
+     "explanation": {"en": "Place → where.", "uz": "Joy → where.", "ru": "Место → where."}},
+    {"kind": "gap", "prompt": "The man ___ car was stolen called the police.", "hint": "relative pronoun", "answers": ["whose"],
+     "explanation": {"en": "His car → whose car.", "uz": "Uning mashinasi → whose car.", "ru": "Его машина → whose car."}},
+    {"kind": "order", "prompt": "Make a sentence.", "options": ["who", "The", "woman", "called", "is", "my", "aunt"], "answers": ["The woman who called is my aunt."],
+     "explanation": {"en": "Noun + who + clause + main verb.", "uz": "Ot + who + ergash gap + asosiy fe’l.", "ru": "Существительное + who + придаточное + основной глагол."}}
+  ]
+}

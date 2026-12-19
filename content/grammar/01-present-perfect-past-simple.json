@@ -1,0 +1,325 @@
+{
+ "slug": "present-perfect-past-simple",
+ "level": "B1",
+ "position": 1,
+ "title": {
+  "en": "Present perfect or past simple?",
+  "uz": "Present perfect yoki past simple?",
+  "ru": "Present perfect или past simple?"
+ },
+ "explanation": {
+  "en": "Both tenses talk about the past. The difference is the time we have in mind.\n\nUse the past simple for a finished time: yesterday, last year, in 2020, when I was a child. The action and the time are both over.\n\nUse the present perfect when the time is not finished or not said: today, this week, ever, never, yet, already, since, for. It connects the past with now — often the result is important now.",
+  "uz": "Ikkala zamon ham o‘tmish haqida gapiradi. Farq — biz nazarda tutgan vaqtda.\n\nPast simple tugagan vaqt uchun ishlatiladi: yesterday, last year, in 2020, when I was a child. Harakat ham, vaqt ham tugagan.\n\nPresent perfect esa vaqt tugamagan yoki aytilmagan bo‘lsa ishlatiladi: today, this week, ever, never, yet, already, since, for. U o‘tmishni hozirgi payt bilan bog‘laydi — ko‘pincha natija hozir muhim.",
+  "ru": "Оба времени говорят о прошлом. Разница — в том, какое время мы имеем в виду.\n\nPast simple — для законченного периода: yesterday, last year, in 2020, when I was a child. И действие, и время уже закончились.\n\nPresent perfect — когда период не закончился или не назван: today, this week, ever, never, yet, already, since, for. Он связывает прошлое с настоящим — часто важен результат сейчас."
+ },
+ "rules": [
+  {
+   "title": {
+    "en": "Past simple",
+    "uz": "Past simple",
+    "ru": "Past simple"
+   },
+   "form": "V2 (went, saw, worked) · did not + V1",
+   "use": {
+    "en": "Finished time: yesterday, ago, last week, in 2019. Stories and sequences of past events.",
+    "uz": "Tugagan vaqt: yesterday, ago, last week, in 2019. Hikoyalar va o‘tmishdagi voqealar ketma-ketligi.",
+    "ru": "Законченное время: yesterday, ago, last week, in 2019. Рассказы и последовательность событий в прошлом."
+   }
+  },
+  {
+   "title": {
+    "en": "Present perfect",
+    "uz": "Present perfect",
+    "ru": "Present perfect"
+   },
+   "form": "have / has + V3 (gone, seen, worked)",
+   "use": {
+    "en": "Experience (ever, never), unfinished time (today, this year), recent news with a result now (just, already, yet).",
+    "uz": "Tajriba (ever, never), tugamagan vaqt (today, this year), hozirgi natijasi bor yangiliklar (just, already, yet).",
+    "ru": "Опыт (ever, never), незаконченный период (today, this year), недавние новости с результатом сейчас (just, already, yet)."
+   }
+  },
+  {
+   "title": {
+    "en": "for and since",
+    "uz": "for va since",
+    "ru": "for и since"
+   },
+   "form": "for + a period · since + a starting point",
+   "use": {
+    "en": "Something that started in the past and is still true: I have lived here for five years / since 2021.",
+    "uz": "O‘tmishda boshlanib, hozir ham davom etayotgan holat: I have lived here for five years / since 2021.",
+    "ru": "То, что началось в прошлом и продолжается сейчас: I have lived here for five years / since 2021."
+   }
+  }
+ ],
+ "examples": [
+  {
+   "en": "I visited Samarkand last summer.",
+   "uz": "O‘tgan yozda Samarqandga bordim.",
+   "ru": "Прошлым летом я ездил в Самарканд."
+  },
+  {
+   "en": "I have visited Samarkand three times.",
+   "uz": "Samarqandda uch marta bo‘lganman.",
+   "ru": "Я был в Самарканде три раза."
+  },
+  {
+   "en": "Have you ever taken an online course?",
+   "uz": "Hech onlayn kursda o‘qiganmisiz?",
+   "ru": "Вы когда-нибудь проходили онлайн-курс?"
+  },
+  {
+   "en": "She has worked here since 2022.",
+   "uz": "U 2022-yildan beri shu yerda ishlaydi.",
+   "ru": "Она работает здесь с 2022 года."
+  },
+  {
+   "en": "I've lost my keys. I can't open the door.",
+   "uz": "Kalitlarimni yo‘qotib qo‘ydim. Eshikni ocholmayapman.",
+   "ru": "Я потерял ключи. Не могу открыть дверь."
+  }
+ ],
+ "mistakes": [
+  {
+   "wrong": "I have seen him yesterday.",
+   "right": "I saw him yesterday.",
+   "note": {
+    "en": "'Yesterday' is a finished time, so use the past simple.",
+    "uz": "'Yesterday' — tugagan vaqt, shuning uchun past simple ishlatiladi.",
+    "ru": "'Yesterday' — законченное время, поэтому нужен past simple."
+   }
+  },
+  {
+   "wrong": "I live here since 2020.",
+   "right": "I have lived here since 2020.",
+   "note": {
+    "en": "In Uzbek and Russian the present tense is used here, but English needs the present perfect.",
+    "uz": "O‘zbek tilida bu yerda hozirgi zamon ishlatiladi, lekin ingliz tilida present perfect kerak.",
+    "ru": "В русском здесь настоящее время, а в английском нужен present perfect."
+   }
+  },
+  {
+   "wrong": "Did you ever be in London?",
+   "right": "Have you ever been to London?",
+   "note": {
+    "en": "Life experience with 'ever' takes the present perfect. Note: been TO a place.",
+    "uz": "'Ever' bilan hayotiy tajriba present perfect bilan aytiladi. Diqqat: been TO a place.",
+    "ru": "Жизненный опыт с 'ever' — present perfect. Обратите внимание: been TO a place."
+   }
+  }
+ ],
+ "practice": [
+  {
+   "kind": "choose",
+   "prompt": "I ___ my homework an hour ago.",
+   "options": [
+    "finished",
+    "have finished"
+   ],
+   "answers": [
+    "finished"
+   ],
+   "explanation": {
+    "en": "'An hour ago' is a finished time → past simple.",
+    "uz": "'An hour ago' — tugagan vaqt → past simple.",
+    "ru": "'An hour ago' — законченное время → past simple."
+   }
+  },
+  {
+   "kind": "choose",
+   "prompt": "We ___ three tests this week.",
+   "options": [
+    "had",
+    "have had"
+   ],
+   "answers": [
+    "have had"
+   ],
+   "explanation": {
+    "en": "'This week' is not finished yet → present perfect.",
+    "uz": "'This week' hali tugamagan → present perfect.",
+    "ru": "'This week' ещё не закончилась → present perfect."
+   }
+  },
+  {
+   "kind": "gap",
+   "prompt": "My brother ___ in Tashkent since 2019.",
+   "hint": "live",
+   "answers": [
+    "has lived",
+    "has been living"
+   ],
+   "explanation": {
+    "en": "'Since 2019' + still true now → has lived.",
+    "uz": "'Since 2019' va hozir ham davom etyapti → has lived.",
+    "ru": "'Since 2019' и это правда сейчас → has lived."
+   }
+  },
+  {
+   "kind": "gap",
+   "prompt": "When ___ your first phone?",
+   "hint": "you / get",
+   "answers": [
+    "did you get"
+   ],
+   "explanation": {
+    "en": "'When' asks about a finished time → past simple: When did you get…?",
+    "uz": "'When' tugagan vaqt haqida so‘raydi → past simple: When did you get…?",
+    "ru": "'When' спрашивает о законченном времени → past simple: When did you get…?"
+   }
+  },
+  {
+   "kind": "error",
+   "prompt": "I have met my best friend in 2015.",
+   "answers": [
+    "have"
+   ],
+   "explanation": {
+    "en": "'In 2015' is finished: I met my best friend in 2015.",
+    "uz": "'In 2015' tugagan vaqt: I met my best friend in 2015.",
+    "ru": "'In 2015' — законченное время: I met my best friend in 2015."
+   }
+  },
+  {
+   "kind": "error",
+   "prompt": "She works at the bank for ten years.",
+   "answers": [
+    "works"
+   ],
+   "explanation": {
+    "en": "Started in the past and still true → She has worked at the bank for ten years.",
+    "uz": "O‘tmishda boshlangan va hali davom etmoqda → She has worked at the bank for ten years.",
+    "ru": "Началось в прошлом и продолжается → She has worked at the bank for ten years."
+   }
+  },
+  {
+   "kind": "order",
+   "prompt": "Make a question.",
+   "options": [
+    "you",
+    "ever",
+    "Have",
+    "abroad",
+    "been"
+   ],
+   "answers": [
+    "Have you ever been abroad?"
+   ],
+   "explanation": {
+    "en": "Question: Have + subject + ever + V3.",
+    "uz": "So‘roq gap: Have + ega + ever + V3.",
+    "ru": "Вопрос: Have + подлежащее + ever + V3."
+   }
+  },
+  {
+   "kind": "choose",
+   "prompt": "I can't find my bag. Someone ___ it!",
+   "options": [
+    "took",
+    "has taken"
+   ],
+   "answers": [
+    "has taken"
+   ],
+   "explanation": {
+    "en": "The result is important now (the bag is not here) → present perfect.",
+    "uz": "Natija hozir muhim (sumka yo‘q) → present perfect.",
+    "ru": "Важен результат сейчас (сумки нет) → present perfect."
+   }
+  }
+ ],
+ "test": [
+  {
+   "kind": "choose",
+   "prompt": "Shakespeare ___ many famous plays.",
+   "options": [
+    "wrote",
+    "has written"
+   ],
+   "answers": [
+    "wrote"
+   ],
+   "explanation": {
+    "en": "Shakespeare's life is finished → past simple.",
+    "uz": "Shekspirning hayoti tugagan → past simple.",
+    "ru": "Жизнь Шекспира закончилась → past simple."
+   }
+  },
+  {
+   "kind": "gap",
+   "prompt": "I ___ sushi. Is it good?",
+   "hint": "never / try",
+   "answers": [
+    "have never tried",
+    "'ve never tried"
+   ],
+   "explanation": {
+    "en": "Experience with 'never' → have never tried.",
+    "uz": "'Never' bilan tajriba → have never tried.",
+    "ru": "Опыт с 'never' → have never tried."
+   }
+  },
+  {
+   "kind": "gap",
+   "prompt": "They ___ to Bukhara two weeks ago.",
+   "hint": "go",
+   "answers": [
+    "went"
+   ],
+   "explanation": {
+    "en": "'Two weeks ago' → past simple: went.",
+    "uz": "'Two weeks ago' → past simple: went.",
+    "ru": "'Two weeks ago' → past simple: went."
+   }
+  },
+  {
+   "kind": "error",
+   "prompt": "Did you finish the report yet?",
+   "answers": [
+    "Did"
+   ],
+   "explanation": {
+    "en": "'Yet' goes with the present perfect: Have you finished the report yet?",
+    "uz": "'Yet' present perfect bilan keladi: Have you finished the report yet?",
+    "ru": "'Yet' употребляется с present perfect: Have you finished the report yet?"
+   }
+  },
+  {
+   "kind": "choose",
+   "prompt": "We have known each other ___ primary school.",
+   "options": [
+    "for",
+    "since",
+    "from"
+   ],
+   "answers": [
+    "since"
+   ],
+   "explanation": {
+    "en": "'Primary school' is a starting point → since.",
+    "uz": "'Primary school' — boshlanish nuqtasi → since.",
+    "ru": "'Primary school' — точка начала → since."
+   }
+  },
+  {
+   "kind": "order",
+   "prompt": "Make a sentence.",
+   "options": [
+    "already",
+    "The",
+    "has",
+    "film",
+    "started"
+   ],
+   "answers": [
+    "The film has already started."
+   ],
+   "explanation": {
+    "en": "'Already' goes between has and the V3.",
+    "uz": "'Already' has va V3 orasida keladi.",
+    "ru": "'Already' ставится между has и V3."
+   }
+  }
+ ]
+}

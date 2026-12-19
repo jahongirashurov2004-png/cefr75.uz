@@ -1,0 +1,60 @@
+{
+  "slug": "narrative-tenses", "level": "B1", "position": 2,
+  "title": {"en": "Telling stories: past simple, past continuous, past perfect", "uz": "Hikoya qilish: past simple, past continuous, past perfect", "ru": "Рассказ о прошлом: past simple, past continuous, past perfect"},
+  "explanation": {
+    "en": "When we tell a story, we use three past tenses together.\n\nThe past simple tells the main events, one after another: I opened the door and saw a letter.\n\nThe past continuous describes the background — what was happening at that moment: It was raining and people were hurrying home.\n\nThe past perfect goes further back: something that happened before another past event: When I arrived, the bus had already left.",
+    "uz": "Hikoya qilganda biz uchta o‘tgan zamonni birga ishlatamiz.\n\nPast simple asosiy voqealarni ketma-ket aytadi: I opened the door and saw a letter.\n\nPast continuous fonni tasvirlaydi — o‘sha paytda nima bo‘layotgan edi: It was raining and people were hurrying home.\n\nPast perfect yanada orqaga qaytadi: boshqa o‘tmishdagi voqeadan oldin sodir bo‘lgan narsa: When I arrived, the bus had already left.",
+    "ru": "Когда мы рассказываем историю, мы используем три прошедших времени вместе.\n\nPast simple передаёт основные события одно за другим: I opened the door and saw a letter.\n\nPast continuous описывает фон — что происходило в тот момент: It was raining and people were hurrying home.\n\nPast perfect уходит ещё дальше в прошлое: то, что случилось до другого события в прошлом: When I arrived, the bus had already left."
+  },
+  "rules": [
+    {"title": {"en": "Past continuous", "uz": "Past continuous", "ru": "Past continuous"}, "form": "was / were + V-ing",
+     "use": {"en": "An action in progress at a past moment, often interrupted by a short action: I was cooking when the phone rang.", "uz": "O‘tmishdagi biror paytda davom etayotgan harakat, ko‘pincha qisqa harakat bilan bo‘linadi: I was cooking when the phone rang.", "ru": "Действие в процессе в момент прошлого, часто прерванное коротким действием: I was cooking when the phone rang."}},
+    {"title": {"en": "Past perfect", "uz": "Past perfect", "ru": "Past perfect"}, "form": "had + V3",
+     "use": {"en": "The earlier of two past actions: She was tired because she had worked all night.", "uz": "Ikki o‘tmishdagi harakatdan oldingisi: She was tired because she had worked all night.", "ru": "Более раннее из двух прошлых действий: She was tired because she had worked all night."}},
+    {"title": {"en": "when and while", "uz": "when va while", "ru": "when и while"}, "form": "while + past continuous · when + past simple",
+     "use": {"en": "While I was walking home, I met an old friend. I was walking home when I met an old friend.", "uz": "While I was walking home, I met an old friend. I was walking home when I met an old friend.", "ru": "While I was walking home, I met an old friend. I was walking home when I met an old friend."}}
+  ],
+  "examples": [
+    {"en": "I was doing my homework when the lights went out.", "uz": "Chiroqlar o‘chganda men uy vazifamni qilayotgan edim.", "ru": "Я делал домашнее задание, когда погас свет."},
+    {"en": "When we got to the cinema, the film had already started.", "uz": "Kinoteatrga yetib kelganimizda, film allaqachon boshlangan edi.", "ru": "Когда мы пришли в кинотеатр, фильм уже начался."},
+    {"en": "The sun was shining and the children were playing outside.", "uz": "Quyosh charaqlab turardi, bolalar esa tashqarida o‘ynayotgan edi.", "ru": "Светило солнце, и дети играли на улице."},
+    {"en": "She had never flown before, so she was nervous.", "uz": "U ilgari hech qachon samolyotda uchmagan edi, shuning uchun hayajonlanardi.", "ru": "Она никогда раньше не летала, поэтому волновалась."}
+  ],
+  "mistakes": [
+    {"wrong": "When I arrived, the bus left.", "right": "When I arrived, the bus had left.", "note": {"en": "If the bus left BEFORE you arrived, use the past perfect. 'The bus left' means it left at the moment you arrived.", "uz": "Agar avtobus siz yetib kelishingizdan OLDIN ketgan bo‘lsa, past perfect ishlatiladi.", "ru": "Если автобус ушёл ДО вашего прихода, нужен past perfect."}},
+    {"wrong": "I was knowing the answer.", "right": "I knew the answer.", "note": {"en": "State verbs (know, like, want, believe) are not used in continuous tenses.", "uz": "Holat fe’llari (know, like, want, believe) davomli zamonlarda ishlatilmaydi.", "ru": "Глаголы состояния (know, like, want, believe) не употребляются в длительных временах."}},
+    {"wrong": "While I walked home, it started to rain.", "right": "While I was walking home, it started to rain.", "note": {"en": "After 'while', use the past continuous for the longer background action.", "uz": "'While' dan keyin uzoqroq davom etgan fon harakati uchun past continuous ishlatiladi.", "ru": "После 'while' для более длительного фонового действия нужен past continuous."}}
+  ],
+  "practice": [
+    {"kind": "choose", "prompt": "I ___ TV when my friend called.", "options": ["watched", "was watching", "had watched"], "answers": ["was watching"],
+     "explanation": {"en": "Action in progress, interrupted by the call → past continuous.", "uz": "Qo‘ng‘iroq bilan bo‘lingan davomli harakat → past continuous.", "ru": "Действие в процессе, прерванное звонком → past continuous."}},
+    {"kind": "choose", "prompt": "By the time we arrived, everyone ___ home.", "options": ["went", "was going", "had gone"], "answers": ["had gone"],
+     "explanation": {"en": "'By the time' + earlier action → past perfect.", "uz": "'By the time' + oldinroq harakat → past perfect.", "ru": "'By the time' + более раннее действие → past perfect."}},
+    {"kind": "gap", "prompt": "It ___ heavily, so we stayed at home.", "hint": "rain", "answers": ["was raining"],
+     "explanation": {"en": "Background situation → was raining.", "uz": "Fon holati → was raining.", "ru": "Фоновая ситуация → was raining."}},
+    {"kind": "gap", "prompt": "She couldn't pay because she ___ her wallet at home.", "hint": "leave", "answers": ["had left", "'d left"],
+     "explanation": {"en": "She left the wallet before the moment of paying → had left.", "uz": "Hamyonni to‘lov paytidan oldin qoldirgan → had left.", "ru": "Кошелёк она оставила до момента оплаты → had left."}},
+    {"kind": "error", "prompt": "While we were having dinner, the doorbell was ringing.", "answers": ["was"],
+     "explanation": {"en": "The doorbell is a short action → the doorbell rang.", "uz": "Qo‘ng‘iroq — qisqa harakat → the doorbell rang.", "ru": "Звонок — короткое действие → the doorbell rang."}},
+    {"kind": "error", "prompt": "I didn't recognise him because he has changed a lot.", "answers": ["has"],
+     "explanation": {"en": "Earlier than 'didn't recognise' → he had changed a lot.", "uz": "'Didn't recognise' dan oldin → he had changed a lot.", "ru": "Раньше, чем 'didn't recognise' → he had changed a lot."}},
+    {"kind": "order", "prompt": "Make a sentence.", "options": ["already", "had", "The", "begun", "lesson"], "answers": ["The lesson had already begun."],
+     "explanation": {"en": "had + already + V3.", "uz": "had + already + V3.", "ru": "had + already + V3."}},
+    {"kind": "choose", "prompt": "What ___ at 8 pm yesterday? — I was at the gym.", "options": ["did you do", "were you doing", "had you done"], "answers": ["were you doing"],
+     "explanation": {"en": "At a specific past moment → past continuous question.", "uz": "O‘tmishdagi aniq bir paytda → past continuous so‘roq gap.", "ru": "В конкретный момент прошлого → вопрос в past continuous."}}
+  ],
+  "test": [
+    {"kind": "choose", "prompt": "He ___ his leg while he was skiing.", "options": ["broke", "was breaking", "had broken"], "answers": ["broke"],
+     "explanation": {"en": "A short event during a longer one → past simple.", "uz": "Uzoqroq harakat davomida sodir bo‘lgan qisqa voqea → past simple.", "ru": "Короткое событие на фоне длительного → past simple."}},
+    {"kind": "gap", "prompt": "I ___ that film before, so I knew the ending.", "hint": "see", "answers": ["had seen", "'d seen"],
+     "explanation": {"en": "Before the moment in the story → had seen.", "uz": "Hikoyadagi paytdan oldin → had seen.", "ru": "До момента в рассказе → had seen."}},
+    {"kind": "gap", "prompt": "While the teacher ___, the students took notes.", "hint": "speak", "answers": ["was speaking"],
+     "explanation": {"en": "'While' + longer action → was speaking.", "uz": "'While' + uzoqroq harakat → was speaking.", "ru": "'While' + длительное действие → was speaking."}},
+    {"kind": "error", "prompt": "When I got home, my parents were already eaten.", "answers": ["were"],
+     "explanation": {"en": "Earlier finished action → had already eaten.", "uz": "Oldinroq tugagan harakat → had already eaten.", "ru": "Более раннее законченное действие → had already eaten."}},
+    {"kind": "choose", "prompt": "She ___ to music, so she didn't hear me.", "options": ["listened", "was listening", "has listened"], "answers": ["was listening"],
+     "explanation": {"en": "Action in progress at that moment → past continuous.", "uz": "O‘sha paytda davom etayotgan harakat → past continuous.", "ru": "Действие в процессе в тот момент → past continuous."}},
+    {"kind": "order", "prompt": "Make a sentence.", "options": ["was", "when", "I", "sleeping", "phone", "rang", "the"], "answers": ["I was sleeping when the phone rang."],
+     "explanation": {"en": "Long action (past continuous) + when + short action (past simple).", "uz": "Uzun harakat (past continuous) + when + qisqa harakat (past simple).", "ru": "Длительное действие (past continuous) + when + короткое (past simple)."}}
+  ]
+}

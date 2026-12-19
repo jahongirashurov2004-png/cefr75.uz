@@ -1,0 +1,280 @@
+{
+ "topic": "environment",
+ "words": [
+  {
+   "word": "pollution",
+   "pos": "noun",
+   "ipa": "/pəˈluːʃn/",
+   "level": "B1",
+   "uz": "ifloslanish",
+   "ru": "загрязнение",
+   "def": "damage to air, water or land by harmful substances",
+   "ex": "Air pollution is a big problem in large cities.",
+   "col": [
+    "air pollution",
+    "reduce pollution"
+   ]
+  },
+  {
+   "word": "climate change",
+   "pos": "noun",
+   "ipa": "/ˈklaɪmət tʃeɪndʒ/",
+   "level": "B1",
+   "uz": "iqlim o‘zgarishi",
+   "ru": "изменение климата",
+   "def": "long-term changes in the Earth's weather, especially warming",
+   "ex": "Climate change is affecting farmers in Central Asia.",
+   "col": [
+    "tackle climate change",
+    "effects of climate change"
+   ]
+  },
+  {
+   "word": "recycle",
+   "pos": "verb",
+   "ipa": "/ˌriːˈsaɪkl/",
+   "level": "B1",
+   "uz": "qayta ishlamoq",
+   "ru": "перерабатывать",
+   "def": "to treat used things so they can be used again",
+   "ex": "We recycle plastic bottles and paper.",
+   "col": [
+    "recycle waste",
+    "recycle plastic"
+   ]
+  },
+  {
+   "word": "waste",
+   "pos": "noun",
+   "ipa": "/weɪst/",
+   "level": "B1",
+   "uz": "chiqindi; isrof",
+   "ru": "отходы; трата",
+   "def": "things that are thrown away because they are not needed",
+   "ex": "Every family produces a lot of plastic waste.",
+   "col": [
+    "food waste",
+    "a waste of time"
+   ]
+  },
+  {
+   "word": "drought",
+   "pos": "noun",
+   "ipa": "/draʊt/",
+   "level": "B2",
+   "uz": "qurg‘oqchilik",
+   "ru": "засуха",
+   "def": "a long time with little or no rain",
+   "ex": "The drought destroyed most of the crops.",
+   "col": [
+    "severe drought",
+    "long drought"
+   ]
+  },
+  {
+   "word": "renewable",
+   "pos": "adjective",
+   "ipa": "/rɪˈnjuːəbl/",
+   "level": "B2",
+   "uz": "qayta tiklanadigan",
+   "ru": "возобновляемый",
+   "def": "(energy) that comes from sources that do not run out, like the sun",
+   "ex": "The country plans to produce more renewable energy.",
+   "col": [
+    "renewable energy",
+    "renewable sources"
+   ]
+  },
+  {
+   "word": "endangered",
+   "pos": "adjective",
+   "ipa": "/ɪnˈdeɪndʒəd/",
+   "level": "B2",
+   "uz": "yo‘qolib ketish xavfi ostidagi",
+   "ru": "исчезающий",
+   "def": "(animals or plants) that may soon disappear",
+   "ex": "The snow leopard is an endangered species.",
+   "col": [
+    "endangered species",
+    "endangered animals"
+   ]
+  },
+  {
+   "word": "emissions",
+   "pos": "noun",
+   "ipa": "/iˈmɪʃnz/",
+   "level": "C1",
+   "uz": "chiqindi gazlar, tashlamalar",
+   "ru": "выбросы",
+   "def": "gases sent into the air, e.g. by cars and factories",
+   "ex": "Cars are responsible for a large share of carbon emissions.",
+   "col": [
+    "carbon emissions",
+    "cut emissions"
+   ]
+  },
+  {
+   "word": "protect",
+   "pos": "verb",
+   "ipa": "/prəˈtekt/",
+   "level": "B1",
+   "uz": "himoya qilmoq",
+   "ru": "защищать",
+   "def": "to keep something safe from harm",
+   "ex": "We must protect our rivers and lakes.",
+   "col": [
+    "protect the environment",
+    "protect wildlife"
+   ]
+  },
+  {
+   "word": "carbon footprint",
+   "pos": "noun",
+   "ipa": "/ˌkɑːbən ˈfʊtprɪnt/",
+   "level": "C1",
+   "uz": "uglerod izi",
+   "ru": "углеродный след",
+   "def": "the amount of carbon dioxide your activities produce",
+   "ex": "Flying less is one way to reduce your carbon footprint.",
+   "col": [
+    "reduce your carbon footprint"
+   ]
+  },
+  {
+   "word": "sustainable",
+   "pos": "adjective",
+   "ipa": "/səˈsteɪnəbl/",
+   "level": "C1",
+   "uz": "barqaror",
+   "ru": "устойчивый, экологичный",
+   "def": "using resources in a way that does not harm the future",
+   "ex": "We need more sustainable ways of farming.",
+   "col": [
+    "sustainable development",
+    "sustainable energy"
+   ]
+  },
+  {
+   "word": "deforestation",
+   "pos": "noun",
+   "ipa": "/diːˌfɒrɪˈsteɪʃn/",
+   "level": "C1",
+   "uz": "o‘rmonlarni kesish",
+   "ru": "вырубка лесов",
+   "def": "cutting down large areas of forest",
+   "ex": "Deforestation destroys the homes of many animals.",
+   "col": [
+    "stop deforestation"
+   ]
+  },
+  {
+   "word": "shortage",
+   "pos": "noun",
+   "ipa": "/ˈʃɔːtɪdʒ/",
+   "level": "B2",
+   "uz": "tanqislik",
+   "ru": "нехватка, дефицит",
+   "def": "a situation when there is not enough of something",
+   "ex": "Many regions face a water shortage in summer.",
+   "col": [
+    "water shortage",
+    "food shortage"
+   ]
+  },
+  {
+   "word": "harmful",
+   "pos": "adjective",
+   "ipa": "/ˈhɑːmfl/",
+   "level": "B1",
+   "uz": "zararli",
+   "ru": "вредный",
+   "def": "causing damage or injury",
+   "ex": "Plastic bags are harmful to sea animals.",
+   "col": [
+    "harmful to",
+    "harmful effects"
+   ]
+  },
+  {
+   "word": "dispose of",
+   "pos": "phrasal verb",
+   "ipa": "/dɪˈspəʊz əv/",
+   "level": "C1",
+   "uz": "yo‘q qilmoq, tashlamoq",
+   "ru": "утилизировать",
+   "def": "to get rid of something you do not want",
+   "ex": "It is important to dispose of old batteries safely.",
+   "col": [
+    "dispose of waste"
+   ]
+  },
+  {
+   "word": "solar panel",
+   "pos": "noun",
+   "ipa": "/ˈsəʊlə ˌpænl/",
+   "level": "B2",
+   "uz": "quyosh paneli",
+   "ru": "солнечная панель",
+   "def": "a flat piece of equipment that makes electricity from sunlight",
+   "ex": "More families are putting a solar panel on their roof.",
+   "col": [
+    "install solar panels"
+   ]
+  },
+  {
+   "word": "flood",
+   "pos": "noun",
+   "ipa": "/flʌd/",
+   "level": "B1",
+   "uz": "toshqin, suv toshqini",
+   "ru": "наводнение",
+   "def": "a large amount of water covering land that is usually dry",
+   "ex": "The flood damaged hundreds of homes.",
+   "col": [
+    "heavy floods",
+    "flood warning"
+   ]
+  },
+  {
+   "word": "wildlife",
+   "pos": "noun",
+   "ipa": "/ˈwaɪldlaɪf/",
+   "level": "B2",
+   "uz": "yovvoyi tabiat",
+   "ru": "дикая природа",
+   "def": "animals and plants that live in natural conditions",
+   "ex": "The national park is full of wildlife.",
+   "col": [
+    "protect wildlife",
+    "wildlife reserve"
+   ]
+  },
+  {
+   "word": "eco-friendly",
+   "pos": "adjective",
+   "ipa": "/ˌiːkəʊ ˈfrendli/",
+   "level": "B2",
+   "uz": "ekologik toza",
+   "ru": "экологичный",
+   "def": "not harmful to the environment",
+   "ex": "Choose eco-friendly products when you can.",
+   "col": [
+    "eco-friendly products",
+    "eco-friendly transport"
+   ]
+  },
+  {
+   "word": "global warming",
+   "pos": "noun",
+   "ipa": "/ˌɡləʊbl ˈwɔːmɪŋ/",
+   "level": "B1",
+   "uz": "global isish",
+   "ru": "глобальное потепление",
+   "def": "the rise in the Earth's temperature caused by pollution",
+   "ex": "Global warming is melting the glaciers.",
+   "col": [
+    "cause global warming"
+   ]
+  }
+ ]
+}

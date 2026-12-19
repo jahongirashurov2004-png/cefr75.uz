@@ -4,6 +4,7 @@ import { hasLocale } from "@/i18n/config";
 import { getDictionary } from "@/i18n/get-dictionary";
 import { getSessionProfile } from "@/modules/auth/session";
 import { createSet } from "@/modules/studio/actions";
+import { ImportContentButton } from "@/components/studio/import-content";
 import { isAdmin, listStudioSets, type ContentStatus, type StudioListRow } from "@/modules/studio/queries";
 import { PARTS } from "@/modules/studio/templates";
 import { PART_NAMES } from "@/modules/practice/types";
@@ -68,6 +69,7 @@ export default async function StudioPage({ params, searchParams }: PageProps<"/[
           {dict.mock.builderTitle} →
         </Link>
       )}
+      {admin && <ImportContentButton lang={lang} t={t as unknown as Record<string, string>} />}
       {sp.error === "create" && <Alert tone="error">{t.createError}</Alert>}
 
       {admin && (

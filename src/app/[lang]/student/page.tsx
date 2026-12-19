@@ -8,6 +8,7 @@ import { Badge, Card, PageTitle } from "@/components/ui";
 import { listStudentAssignments } from "@/modules/assignments/queries";
 import { listMyAnnouncements } from "@/modules/announcements/queries";
 import { getStudentProgress } from "@/modules/progress/queries";
+import { myVocabStats } from "@/modules/vocab/queries";
 import { AnnouncementList } from "@/components/announcements/announcement-list";
 import { MarkAnnouncementsRead } from "@/components/announcements/mark-read";
 import { PartResults, ProgressTiles, WeakTypes } from "@/components/progress/progress-panels";
@@ -20,13 +21,14 @@ export default async function StudentHome({ params }: PageProps<"/[lang]/student
   if (!profile) notFound(); // the layout redirects signed-out visitors; this page may render alongside it
   const supabase = await createClient();
 
-  const [{ data: sp }, { data: memberships }, assignments, announcements, progress, { data: markedNotes }] = await Promise.all([
+  const [{ data: sp }, { data: memberships }, assignments, announcements, progress, { data: markedNotes }, vocab] = await Promise.all([
     supabase.from("student_profiles").select("current_level, target_level").eq("user_id", profile.id).maybeSingle(),
     supabase.from("group_members").select("group:groups(id, name, level, teacher:profiles!groups_teacher_id_fkey(full_name))").eq("student_id", profile.id),
     listStudentAssignments(profile),
     listMyAnnouncements(profile),
     getStudentProgress(profile.id),
     supabase.from("notifications").select("id, payload").eq("user_id", profile.id).eq("kind", "mock_marked").is("read_at", null).order("created_at", { ascending: false }).limit(5),
+    myVocabStats(profile.id),
   ]);
   const markedIds = (markedNotes ?? []).map((n) => (n.payload as { attempt_id?: string }).attempt_id).filter(Boolean) as string[];
   const { data: markedAttempts } = markedIds.length
@@ -46,9 +48,16 @@ export default async function StudentHome({ params }: PageProps<"/[lang]/student
   const open = [
     { name: s.reading, href: `/${lang}/practice/reading`, tone: "from-brand-50" },
     { name: s.listening, href: `/${lang}/practice/listening`, tone: "from-violet-50" },
+    { name: dict.grammar.title, href: `/${lang}/grammar`, tone: "from-violet-50", text: dict.grammar.cardText },
+    {
+      name: dict.vocab.title,
+      href: vocab.due ? `/${lang}/vocabulary/review` : `/${lang}/vocabulary`,
+      tone: "from-brand-50",
+      text: vocab.due ? fmt(dict.vocab.cardDue, { n: vocab.due }) : dict.vocab.cardText,
+    },
     { name: dict.mock.title, href: `/${lang}/mock`, tone: "from-mint-50", text: dict.mock.intro },
   ];
-  const sections = [s.writing, s.speaking, s.grammar, s.vocabulary];
+  const sections = [s.writing, s.speaking];
 
   return (
     <div className="space-y-6">

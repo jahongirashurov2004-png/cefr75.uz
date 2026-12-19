@@ -1,0 +1,60 @@
+{
+  "slug": "future-forms", "level": "B1", "position": 3,
+  "title": {"en": "Talking about the future: will, going to, present continuous", "uz": "Kelajak haqida: will, going to, present continuous", "ru": "О будущем: will, going to, present continuous"},
+  "explanation": {
+    "en": "English has no single future tense. We choose the form by what we mean.\n\nWill: decisions made at the moment of speaking, promises, offers and predictions based on opinion (I think…).\n\nGoing to: plans we have already decided, and predictions based on what we can see now.\n\nPresent continuous: fixed arrangements with a time and place, usually with other people (I'm meeting Aziz at six).",
+    "uz": "Ingliz tilida yagona kelasi zamon yo‘q. Shaklni nima demoqchi ekanimizga qarab tanlaymiz.\n\nWill: gapirayotgan paytda qabul qilingan qarorlar, va’dalar, takliflar va fikrga asoslangan bashoratlar (I think…).\n\nGoing to: oldindan qaror qilingan rejalar va hozir ko‘rib turgan narsamizga asoslangan bashoratlar.\n\nPresent continuous: vaqti va joyi belgilangan, odatda boshqa odamlar bilan kelishilgan uchrashuvlar (I'm meeting Aziz at six).",
+    "ru": "В английском нет одного будущего времени. Форму выбирают по смыслу.\n\nWill: решения, принятые в момент речи, обещания, предложения и прогнозы на основе мнения (I think…).\n\nGoing to: заранее решённые планы и прогнозы на основе того, что мы видим сейчас.\n\nPresent continuous: договорённости с конкретным временем и местом, обычно с другими людьми (I'm meeting Aziz at six)."
+  },
+  "rules": [
+    {"title": {"en": "will", "uz": "will", "ru": "will"}, "form": "will + V1 · won't + V1",
+     "use": {"en": "Instant decisions (I'll take this one), promises (I'll call you), opinions about the future (I think it will be hard).", "uz": "Tezkor qarorlar (I'll take this one), va’dalar (I'll call you), kelajak haqida fikrlar (I think it will be hard).", "ru": "Мгновенные решения (I'll take this one), обещания (I'll call you), мнения о будущем (I think it will be hard)."}},
+    {"title": {"en": "be going to", "uz": "be going to", "ru": "be going to"}, "form": "am / is / are going to + V1",
+     "use": {"en": "Plans and intentions (I'm going to study medicine); evidence now (Look at those clouds — it's going to rain).", "uz": "Rejalar va niyatlar (I'm going to study medicine); hozirgi dalil (Look at those clouds — it's going to rain).", "ru": "Планы и намерения (I'm going to study medicine); признаки сейчас (Look at those clouds — it's going to rain)."}},
+    {"title": {"en": "Present continuous for arrangements", "uz": "Kelishuvlar uchun present continuous", "ru": "Present continuous для договорённостей"}, "form": "am / is / are + V-ing + time",
+     "use": {"en": "Things already arranged in your diary: We're flying to Istanbul on Friday.", "uz": "Kundalikda allaqachon belgilangan ishlar: We're flying to Istanbul on Friday.", "ru": "То, что уже записано в ежедневнике: We're flying to Istanbul on Friday."}}
+  ],
+  "examples": [
+    {"en": "It's cold in here. — I'll close the window.", "uz": "Bu yer sovuq. — Derazani yopib qo‘yaman.", "ru": "Здесь холодно. — Я закрою окно."},
+    {"en": "I'm going to take the IELTS next year.", "uz": "Keyingi yili IELTS topshirmoqchiman.", "ru": "В следующем году я собираюсь сдавать IELTS."},
+    {"en": "We're having a party on Saturday. Can you come?", "uz": "Shanba kuni ziyofat qilyapmiz. Kela olasizmi?", "ru": "В субботу мы устраиваем вечеринку. Сможешь прийти?"},
+    {"en": "I think robots will do many jobs in the future.", "uz": "Menimcha, kelajakda robotlar ko‘p ishlarni bajaradi.", "ru": "Думаю, в будущем роботы будут выполнять много работы."}
+  ],
+  "mistakes": [
+    {"wrong": "I will to visit my grandmother.", "right": "I will visit my grandmother.", "note": {"en": "No 'to' after will.", "uz": "Will dan keyin 'to' ishlatilmaydi.", "ru": "После will не ставится 'to'."}},
+    {"wrong": "When I will finish school, I will go to university.", "right": "When I finish school, I will go to university.", "note": {"en": "After when, if, before, after, until — use the present, not will.", "uz": "When, if, before, after, until dan keyin will emas, hozirgi zamon ishlatiladi.", "ru": "После when, if, before, after, until используется настоящее время, а не will."}},
+    {"wrong": "Wait, I'm going to help you with that bag!", "right": "Wait, I'll help you with that bag!", "note": {"en": "A decision made right now → will.", "uz": "Ayni paytda qabul qilingan qaror → will.", "ru": "Решение, принятое прямо сейчас → will."}}
+  ],
+  "practice": [
+    {"kind": "choose", "prompt": "The phone's ringing. — OK, I ___ it.", "options": ["'ll answer", "'m going to answer"], "answers": ["'ll answer"],
+     "explanation": {"en": "Decision at the moment of speaking → will.", "uz": "Gapirish paytida qabul qilingan qaror → will.", "ru": "Решение в момент речи → will."}},
+    {"kind": "choose", "prompt": "We've bought paint. We ___ the kitchen this weekend.", "options": ["will paint", "are going to paint"], "answers": ["are going to paint"],
+     "explanation": {"en": "A plan already decided (they bought the paint) → going to.", "uz": "Oldindan qilingan reja (bo‘yoq sotib olingan) → going to.", "ru": "Заранее решённый план (краску уже купили) → going to."}},
+    {"kind": "gap", "prompt": "I ___ the dentist at 4 o'clock tomorrow. It's in my diary.", "hint": "see", "answers": ["am seeing", "'m seeing"],
+     "explanation": {"en": "Fixed arrangement with a time → present continuous.", "uz": "Vaqti belgilangan kelishuv → present continuous.", "ru": "Договорённость с точным временем → present continuous."}},
+    {"kind": "gap", "prompt": "Look at that car! It ___!", "hint": "crash", "answers": ["is going to crash", "'s going to crash"],
+     "explanation": {"en": "We can see it now → going to.", "uz": "Hozir ko‘rib turibmiz → going to.", "ru": "Мы видим это сейчас → going to."}},
+    {"kind": "error", "prompt": "I will call you when I will arrive.", "answers": ["will"],
+     "explanation": {"en": "After 'when' use the present: when I arrive.", "uz": "'When' dan keyin hozirgi zamon: when I arrive.", "ru": "После 'when' — настоящее время: when I arrive."}},
+    {"kind": "choose", "prompt": "I promise I ___ anyone your secret.", "options": ["won't tell", "am not telling"], "answers": ["won't tell"],
+     "explanation": {"en": "Promises → will / won't.", "uz": "Va’dalar → will / won't.", "ru": "Обещания → will / won't."}},
+    {"kind": "order", "prompt": "Make a sentence.", "options": ["going", "I'm", "study", "to", "abroad"], "answers": ["I'm going to study abroad."],
+     "explanation": {"en": "be + going to + V1.", "uz": "be + going to + V1.", "ru": "be + going to + V1."}},
+    {"kind": "gap", "prompt": "Do you think it ___ sunny tomorrow?", "hint": "be", "answers": ["will be"],
+     "explanation": {"en": "Opinion about the future → will.", "uz": "Kelajak haqida fikr → will.", "ru": "Мнение о будущем → will."}}
+  ],
+  "test": [
+    {"kind": "choose", "prompt": "I'm hungry. — I ___ you a sandwich.", "options": ["'ll make", "'m making"], "answers": ["'ll make"],
+     "explanation": {"en": "An offer decided now → will.", "uz": "Hozir qilingan taklif → will.", "ru": "Предложение, решённое сейчас → will."}},
+    {"kind": "gap", "prompt": "My sister ___ next month. The wedding is on the 12th.", "hint": "get married", "answers": ["is getting married", "'s getting married"],
+     "explanation": {"en": "Arranged event with a date → present continuous.", "uz": "Sanasi belgilangan tadbir → present continuous.", "ru": "Событие с назначенной датой → present continuous."}},
+    {"kind": "error", "prompt": "Before you will leave, please turn off the lights.", "answers": ["will"],
+     "explanation": {"en": "After 'before' → present: Before you leave.", "uz": "'Before' dan keyin → hozirgi zamon: Before you leave.", "ru": "После 'before' → настоящее время: Before you leave."}},
+    {"kind": "choose", "prompt": "She's decided: she ___ a doctor.", "options": ["will become", "is going to become"], "answers": ["is going to become"],
+     "explanation": {"en": "A decision made earlier → going to.", "uz": "Oldinroq qabul qilingan qaror → going to.", "ru": "Решение, принятое раньше → going to."}},
+    {"kind": "gap", "prompt": "Don't worry, I ___ late. I promise.", "hint": "not / be", "answers": ["won't be", "will not be"],
+     "explanation": {"en": "Promise → won't be.", "uz": "Va’da → won't be.", "ru": "Обещание → won't be."}},
+    {"kind": "order", "prompt": "Make a sentence.", "options": ["are", "We", "tonight", "meeting", "Kamila"], "answers": ["We are meeting Kamila tonight."],
+     "explanation": {"en": "Arrangement → present continuous + time.", "uz": "Kelishuv → present continuous + vaqt.", "ru": "Договорённость → present continuous + время."}}
+  ]
+}

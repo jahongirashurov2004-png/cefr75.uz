@@ -1,0 +1,284 @@
+{
+ "topic": "education",
+ "words": [
+  {
+   "word": "curriculum",
+   "pos": "noun",
+   "ipa": "/kəˈrɪkjələm/",
+   "level": "B2",
+   "uz": "o‘quv dasturi",
+   "ru": "учебная программа",
+   "def": "the subjects taught in a school or course",
+   "ex": "Coding is now part of the school curriculum.",
+   "col": [
+    "national curriculum",
+    "school curriculum"
+   ]
+  },
+  {
+   "word": "assignment",
+   "pos": "noun",
+   "ipa": "/əˈsaɪnmənt/",
+   "level": "B1",
+   "uz": "topshiriq",
+   "ru": "задание",
+   "def": "a piece of work a student is given to do",
+   "ex": "I have to hand in my assignment by Friday.",
+   "col": [
+    "hand in an assignment",
+    "written assignment"
+   ]
+  },
+  {
+   "word": "graduate",
+   "pos": "verb",
+   "ipa": "/ˈɡrædʒueɪt/",
+   "level": "B1",
+   "uz": "o‘qishni tamomlamoq",
+   "ru": "окончить (вуз)",
+   "def": "to complete a university or college course",
+   "ex": "She graduated from university last year.",
+   "col": [
+    "graduate from",
+    "graduate in law"
+   ]
+  },
+  {
+   "word": "scholarship",
+   "pos": "noun",
+   "ipa": "/ˈskɒləʃɪp/",
+   "level": "B2",
+   "uz": "grant, stipendiya",
+   "ru": "стипендия, грант",
+   "def": "money given to a student to pay for their studies",
+   "ex": "He won a scholarship to study in Korea.",
+   "col": [
+    "win a scholarship",
+    "full scholarship"
+   ]
+  },
+  {
+   "word": "tuition fees",
+   "pos": "noun",
+   "ipa": "/tjuˈɪʃn fiːz/",
+   "level": "B2",
+   "uz": "o‘qish to‘lovi (kontrakt)",
+   "ru": "плата за обучение",
+   "def": "the money you pay to study at a college or university",
+   "ex": "Tuition fees have risen sharply this year.",
+   "col": [
+    "pay tuition fees",
+    "high tuition fees"
+   ]
+  },
+  {
+   "word": "revise",
+   "pos": "verb",
+   "ipa": "/rɪˈvaɪz/",
+   "level": "B1",
+   "uz": "takrorlamoq (imtihonga)",
+   "ru": "повторять (к экзамену)",
+   "def": "to study again something you have learned, before an exam",
+   "ex": "I need to revise for my chemistry exam.",
+   "col": [
+    "revise for an exam",
+    "revise carefully"
+   ]
+  },
+  {
+   "word": "attend",
+   "pos": "verb",
+   "ipa": "/əˈtend/",
+   "level": "B1",
+   "uz": "qatnashmoq",
+   "ru": "посещать",
+   "def": "to go regularly to a school, class or event",
+   "ex": "All students must attend at least 80% of lessons.",
+   "col": [
+    "attend classes",
+    "attend a lecture"
+   ]
+  },
+  {
+   "word": "knowledge",
+   "pos": "noun",
+   "ipa": "/ˈnɒlɪdʒ/",
+   "level": "B1",
+   "uz": "bilim",
+   "ru": "знание, знания",
+   "def": "information and understanding that you get by learning",
+   "ex": "Reading improves your general knowledge.",
+   "col": [
+    "general knowledge",
+    "gain knowledge"
+   ]
+  },
+  {
+   "word": "qualification",
+   "pos": "noun",
+   "ipa": "/ˌkwɒlɪfɪˈkeɪʃn/",
+   "level": "B2",
+   "uz": "malaka, diplom",
+   "ru": "квалификация, диплом",
+   "def": "an exam you have passed or a course you have finished",
+   "ex": "You need a teaching qualification to work in a state school.",
+   "col": [
+    "professional qualification",
+    "gain a qualification"
+   ]
+  },
+  {
+   "word": "lecture",
+   "pos": "noun",
+   "ipa": "/ˈlektʃə/",
+   "level": "B1",
+   "uz": "ma’ruza",
+   "ru": "лекция",
+   "def": "a talk to students about a subject, especially at university",
+   "ex": "The lecture on climate change lasted two hours.",
+   "col": [
+    "give a lecture",
+    "attend a lecture"
+   ]
+  },
+  {
+   "word": "deadline",
+   "pos": "noun",
+   "ipa": "/ˈdedlaɪn/",
+   "level": "B1",
+   "uz": "muddat (oxirgi)",
+   "ru": "крайний срок",
+   "def": "the time by which something must be finished",
+   "ex": "The deadline for applications is 1 March.",
+   "col": [
+    "meet a deadline",
+    "miss a deadline"
+   ]
+  },
+  {
+   "word": "compulsory",
+   "pos": "adjective",
+   "ipa": "/kəmˈpʌlsəri/",
+   "level": "B2",
+   "uz": "majburiy",
+   "ru": "обязательный",
+   "def": "that must be done because of a rule or law",
+   "ex": "English is a compulsory subject in our school.",
+   "col": [
+    "compulsory subject",
+    "compulsory education"
+   ]
+  },
+  {
+   "word": "distance learning",
+   "pos": "noun",
+   "ipa": "/ˈdɪstəns ˌlɜːnɪŋ/",
+   "level": "B2",
+   "uz": "masofaviy ta’lim",
+   "ru": "дистанционное обучение",
+   "def": "studying from home with lessons online or by post",
+   "ex": "Distance learning became popular during the pandemic.",
+   "col": [
+    "distance learning course"
+   ]
+  },
+  {
+   "word": "plagiarism",
+   "pos": "noun",
+   "ipa": "/ˈpleɪdʒərɪzəm/",
+   "level": "C1",
+   "uz": "plagiat, ko‘chirmachilik",
+   "ru": "плагиат",
+   "def": "copying someone else's work and pretending it is your own",
+   "ex": "The university has strict rules against plagiarism.",
+   "col": [
+    "accused of plagiarism",
+    "detect plagiarism"
+   ]
+  },
+  {
+   "word": "motivated",
+   "pos": "adjective",
+   "ipa": "/ˈməʊtɪveɪtɪd/",
+   "level": "B1",
+   "uz": "g‘ayratli, motivatsiyali",
+   "ru": "мотивированный",
+   "def": "wanting to do something and work hard at it",
+   "ex": "Students who are motivated learn much faster.",
+   "col": [
+    "highly motivated",
+    "stay motivated"
+   ]
+  },
+  {
+   "word": "acquire",
+   "pos": "verb",
+   "ipa": "/əˈkwaɪə/",
+   "level": "C1",
+   "uz": "egallamoq, o‘zlashtirmoq",
+   "ru": "приобретать, овладевать",
+   "def": "to gain knowledge or a skill",
+   "ex": "Children acquire languages more easily than adults.",
+   "col": [
+    "acquire skills",
+    "acquire knowledge"
+   ]
+  },
+  {
+   "word": "certificate",
+   "pos": "noun",
+   "ipa": "/səˈtɪfɪkət/",
+   "level": "B1",
+   "uz": "sertifikat, guvohnoma",
+   "ru": "сертификат",
+   "def": "an official document that shows you have passed an exam",
+   "ex": "She received a B2 certificate after the exam.",
+   "col": [
+    "receive a certificate",
+    "language certificate"
+   ]
+  },
+  {
+   "word": "enrol",
+   "pos": "verb",
+   "ipa": "/ɪnˈrəʊl/",
+   "level": "B2",
+   "uz": "o‘qishga yozilmoq",
+   "ru": "зачисляться, записываться",
+   "def": "to officially join a course or school",
+   "ex": "You can enrol on the course online until Friday.",
+   "col": [
+    "enrol on a course",
+    "enrol at a university"
+   ]
+  },
+  {
+   "word": "peer",
+   "pos": "noun",
+   "ipa": "/pɪə/",
+   "level": "C1",
+   "uz": "tengdosh",
+   "ru": "сверстник",
+   "def": "a person of the same age or level as you",
+   "ex": "Teenagers often care more about their peers than their parents.",
+   "col": [
+    "peer pressure",
+    "peer review"
+   ]
+  },
+  {
+   "word": "academic",
+   "pos": "adjective",
+   "ipa": "/ˌækəˈdemɪk/",
+   "level": "B2",
+   "uz": "akademik, o‘quvga oid",
+   "ru": "академический, учебный",
+   "def": "connected with studying and education",
+   "ex": "His academic results improved in the second year.",
+   "col": [
+    "academic year",
+    "academic writing"
+   ]
+  }
+ ]
+}

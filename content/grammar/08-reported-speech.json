@@ -1,0 +1,60 @@
+{
+  "slug": "reported-speech", "level": "B2", "position": 4,
+  "title": {"en": "Reported speech", "uz": "O‘zlashtirma gap (reported speech)", "ru": "Косвенная речь"},
+  "explanation": {
+    "en": "When we report what someone said, we usually move the tense one step back, because the words were said in the past: 'I am tired.' → She said (that) she was tired.\n\nAlso change pronouns and time/place words: today → that day, tomorrow → the next day, yesterday → the day before, here → there.\n\nFor questions, use normal word order (no do/does/did) and 'if' or a question word: 'Do you like it?' → He asked if I liked it. 'Where do you live?' → She asked where I lived.\n\nFor requests and orders, use tell/ask + object + to-infinitive: 'Please sit down.' → He asked me to sit down.",
+    "uz": "Kimningdir gapini yetkazganda, odatda zamonni bir pog‘ona orqaga suramiz, chunki gap o‘tmishda aytilgan: 'I am tired.' → She said (that) she was tired.\n\nOlmoshlar va vaqt/joy so‘zlarini ham o‘zgartiring: today → that day, tomorrow → the next day, yesterday → the day before, here → there.\n\nSo‘roq gaplarda oddiy so‘z tartibi ishlatiladi (do/does/did yo‘q) va 'if' yoki so‘roq so‘zi qo‘llanadi: 'Do you like it?' → He asked if I liked it. 'Where do you live?' → She asked where I lived.\n\nIltimos va buyruqlarda tell/ask + to‘ldiruvchi + to-infinitive ishlatiladi: 'Please sit down.' → He asked me to sit down.",
+    "ru": "Когда мы передаём чужие слова, обычно сдвигаем время на шаг назад, потому что слова прозвучали в прошлом: 'I am tired.' → She said (that) she was tired.\n\nТакже меняются местоимения и слова времени/места: today → that day, tomorrow → the next day, yesterday → the day before, here → there.\n\nВ вопросах используется прямой порядок слов (без do/does/did) и 'if' или вопросительное слово: 'Do you like it?' → He asked if I liked it. 'Where do you live?' → She asked where I lived.\n\nДля просьб и приказов: tell/ask + дополнение + инфинитив с to: 'Please sit down.' → He asked me to sit down."
+  },
+  "rules": [
+    {"title": {"en": "Tense backshift", "uz": "Zamonni orqaga surish", "ru": "Сдвиг времён"}, "form": "am/is → was · will → would · can → could · past → had V3",
+     "use": {"en": "'I will help.' → He said he would help. 'I saw it.' → She said she had seen it.", "uz": "'I will help.' → He said he would help. 'I saw it.' → She said she had seen it.", "ru": "'I will help.' → He said he would help. 'I saw it.' → She said she had seen it."}},
+    {"title": {"en": "say or tell?", "uz": "say yoki tell?", "ru": "say или tell?"}, "form": "say (that) … · tell + person (that) …",
+     "use": {"en": "She said that… / She told me that… (not 'She said me').", "uz": "She said that… / She told me that… ('She said me' emas).", "ru": "She said that… / She told me that… (не 'She said me')."}},
+    {"title": {"en": "Reported questions", "uz": "O‘zlashtirma so‘roq", "ru": "Косвенные вопросы"}, "form": "asked + if / wh-word + subject + verb",
+     "use": {"en": "'Are you ready?' → He asked if we were ready. 'What time is it?' → I asked what time it was.", "uz": "'Are you ready?' → He asked if we were ready. 'What time is it?' → I asked what time it was.", "ru": "'Are you ready?' → He asked if we were ready. 'What time is it?' → I asked what time it was."}}
+  ],
+  "examples": [
+    {"en": "'I'm learning Korean.' → She said she was learning Korean.", "uz": "'Koreys tilini o‘rganyapman.' → U koreys tilini o‘rganayotganini aytdi.", "ru": "«Я учу корейский». → Она сказала, что учит корейский."},
+    {"en": "'We'll arrive tomorrow.' → They said they would arrive the next day.", "uz": "'Ertaga yetib kelamiz.' → Ular ertasi kuni yetib kelishlarini aytishdi.", "ru": "«Мы приедем завтра». → Они сказали, что приедут на следующий день."},
+    {"en": "'Have you finished?' → The teacher asked if we had finished.", "uz": "'Tugatdingizmi?' → O‘qituvchi tugatgan-tugatmaganimizni so‘radi.", "ru": "«Вы закончили?» → Учитель спросил, закончили ли мы."},
+    {"en": "'Don't be late.' → My father told me not to be late.", "uz": "'Kechikma.' → Otam menga kechikmaslikni aytdi.", "ru": "«Не опаздывай». → Отец сказал мне не опаздывать."}
+  ],
+  "mistakes": [
+    {"wrong": "He said me that he was busy.", "right": "He told me that he was busy.", "note": {"en": "tell + person; say without a person.", "uz": "tell + kishi; say kishisiz ishlatiladi.", "ru": "tell + кому; say — без указания лица."}},
+    {"wrong": "She asked me where did I live.", "right": "She asked me where I lived.", "note": {"en": "Reported questions use statement word order, no 'did'.", "uz": "O‘zlashtirma so‘roqda darak gap tartibi ishlatiladi, 'did' yo‘q.", "ru": "В косвенном вопросе прямой порядок слов, без 'did'."}},
+    {"wrong": "The teacher told us don't talk.", "right": "The teacher told us not to talk.", "note": {"en": "Negative order → not to + V1.", "uz": "Inkor buyruq → not to + V1.", "ru": "Отрицательный приказ → not to + V1."}}
+  ],
+  "practice": [
+    {"kind": "choose", "prompt": "'I live in Fergana.' → He said he ___ in Fergana.", "options": ["lives", "lived", "has lived"], "answers": ["lived"],
+     "explanation": {"en": "Present → past: lived.", "uz": "Hozirgi → o‘tgan: lived.", "ru": "Настоящее → прошедшее: lived."}},
+    {"kind": "gap", "prompt": "'I will call you.' → She promised she ___ me.", "hint": "call", "answers": ["would call"],
+     "explanation": {"en": "will → would.", "uz": "will → would.", "ru": "will → would."}},
+    {"kind": "choose", "prompt": "He ___ me that the shop was closed.", "options": ["said", "told", "asked"], "answers": ["told"],
+     "explanation": {"en": "With a person (me) → told.", "uz": "Kishi bilan (me) → told.", "ru": "С указанием лица (me) → told."}},
+    {"kind": "gap", "prompt": "'Can you swim?' → She asked me if I ___ swim.", "hint": "can", "answers": ["could"],
+     "explanation": {"en": "can → could.", "uz": "can → could.", "ru": "can → could."}},
+    {"kind": "error", "prompt": "He asked me where was the station.", "answers": ["was"],
+     "explanation": {"en": "Statement order: where the station was.", "uz": "Darak gap tartibi: where the station was.", "ru": "Прямой порядок: where the station was."}},
+    {"kind": "error", "prompt": "My mum told me don't forget my keys.", "answers": ["don't"],
+     "explanation": {"en": "told me not to forget.", "uz": "told me not to forget.", "ru": "told me not to forget."}},
+    {"kind": "order", "prompt": "Report the question 'Are you hungry?'", "options": ["if", "asked", "She", "hungry", "was", "I"], "answers": ["She asked if I was hungry."],
+     "explanation": {"en": "asked + if + subject + verb.", "uz": "asked + if + ega + fe’l.", "ru": "asked + if + подлежащее + глагол."}},
+    {"kind": "gap", "prompt": "'I saw the film yesterday.' → He said he had seen the film ___.", "hint": "yesterday →", "answers": ["the day before", "the previous day"],
+     "explanation": {"en": "yesterday → the day before / the previous day.", "uz": "yesterday → the day before / the previous day.", "ru": "yesterday → the day before / the previous day."}}
+  ],
+  "test": [
+    {"kind": "choose", "prompt": "'I'm tired.' → Aziz said he ___ tired.", "options": ["is", "was", "had"], "answers": ["was"],
+     "explanation": {"en": "am → was.", "uz": "am → was.", "ru": "am → was."}},
+    {"kind": "gap", "prompt": "'We have finished.' → They said they ___.", "hint": "finish", "answers": ["had finished"],
+     "explanation": {"en": "present perfect → past perfect.", "uz": "present perfect → past perfect.", "ru": "present perfect → past perfect."}},
+    {"kind": "error", "prompt": "She said me that the test was easy.", "answers": ["said"],
+     "explanation": {"en": "She told me / She said that…", "uz": "She told me / She said that…", "ru": "She told me / She said that…"}},
+    {"kind": "gap", "prompt": "'Please close the door.' → The teacher asked me ___ the door.", "hint": "close", "answers": ["to close"],
+     "explanation": {"en": "ask + person + to + V1.", "uz": "ask + kishi + to + V1.", "ru": "ask + кого + to + V1."}},
+    {"kind": "choose", "prompt": "'What are you doing?' → My brother asked me what I ___.", "options": ["am doing", "was doing", "did"], "answers": ["was doing"],
+     "explanation": {"en": "present continuous → past continuous.", "uz": "present continuous → past continuous.", "ru": "present continuous → past continuous."}},
+    {"kind": "order", "prompt": "Report: 'Don't touch it!'", "options": ["not", "He", "told", "touch", "to", "us", "it"], "answers": ["He told us not to touch it."],
+     "explanation": {"en": "told + person + not to + V1.", "uz": "told + kishi + not to + V1.", "ru": "told + кому + not to + V1."}}
+  ]
+}

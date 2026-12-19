@@ -1,0 +1,60 @@
+{
+  "slug": "conditionals-0-1-2", "level": "B1", "position": 4,
+  "title": {"en": "Conditionals: zero, first and second", "uz": "Shart gaplar: zero, first va second", "ru": "Условные предложения: zero, first и second"},
+  "explanation": {
+    "en": "A conditional has two parts: the 'if' part (the condition) and the result. The order can change; when 'if' comes first, put a comma.\n\nZero conditional: things that are always true. If you heat ice, it melts.\n\nFirst conditional: a real possibility in the future. If it rains tomorrow, we will stay at home.\n\nSecond conditional: an imaginary or unlikely situation, now or in the future. If I had more time, I would learn Chinese. With 'be' we often use 'were' for all persons: If I were you…",
+    "uz": "Shart gap ikki qismdan iborat: 'if' qismi (shart) va natija. Tartibi o‘zgarishi mumkin; 'if' boshida kelsa, vergul qo‘yiladi.\n\nZero conditional: doim to‘g‘ri bo‘lgan narsalar. If you heat ice, it melts.\n\nFirst conditional: kelajakdagi real imkoniyat. If it rains tomorrow, we will stay at home.\n\nSecond conditional: hozir yoki kelajakdagi xayoliy yoki ehtimoli kam vaziyat. If I had more time, I would learn Chinese. 'Be' bilan ko‘pincha barcha shaxslar uchun 'were' ishlatiladi: If I were you…",
+    "ru": "Условное предложение состоит из двух частей: части с 'if' (условие) и результата. Порядок может меняться; если 'if' стоит первым, ставится запятая.\n\nZero conditional: то, что всегда верно. If you heat ice, it melts.\n\nFirst conditional: реальная возможность в будущем. If it rains tomorrow, we will stay at home.\n\nSecond conditional: воображаемая или маловероятная ситуация сейчас или в будущем. If I had more time, I would learn Chinese. С 'be' часто используется 'were' для всех лиц: If I were you…"
+  },
+  "rules": [
+    {"title": {"en": "Zero", "uz": "Zero", "ru": "Zero"}, "form": "If + present, present",
+     "use": {"en": "Facts and general truths: If people don't sleep, they get ill.", "uz": "Faktlar va umumiy haqiqatlar: If people don't sleep, they get ill.", "ru": "Факты и общие истины: If people don't sleep, they get ill."}},
+    {"title": {"en": "First", "uz": "First", "ru": "First"}, "form": "If + present, will + V1",
+     "use": {"en": "Real future possibility: If you study hard, you will pass.", "uz": "Kelajakdagi real imkoniyat: If you study hard, you will pass.", "ru": "Реальная возможность в будущем: If you study hard, you will pass."}},
+    {"title": {"en": "Second", "uz": "Second", "ru": "Second"}, "form": "If + past, would + V1",
+     "use": {"en": "Imaginary or unlikely: If I won a lot of money, I would travel the world.", "uz": "Xayoliy yoki ehtimoli kam: If I won a lot of money, I would travel the world.", "ru": "Воображаемое или маловероятное: If I won a lot of money, I would travel the world."}}
+  ],
+  "examples": [
+    {"en": "If you mix blue and yellow, you get green.", "uz": "Ko‘k va sariqni aralashtirsangiz, yashil hosil bo‘ladi.", "ru": "Если смешать синий и жёлтый, получится зелёный."},
+    {"en": "If I finish early, I'll call you.", "uz": "Ertaroq tugatsam, sizga qo‘ng‘iroq qilaman.", "ru": "Если я закончу рано, я тебе позвоню."},
+    {"en": "If I lived by the sea, I would swim every day.", "uz": "Agar dengiz bo‘yida yashaganimda, har kuni suzardim.", "ru": "Если бы я жил у моря, я бы плавал каждый день."},
+    {"en": "What would you do if you were the president?", "uz": "Agar prezident bo‘lganingizda nima qilardingiz?", "ru": "Что бы вы сделали, если бы были президентом?"}
+  ],
+  "mistakes": [
+    {"wrong": "If it will rain, we will stay at home.", "right": "If it rains, we will stay at home.", "note": {"en": "No 'will' in the if-part.", "uz": "'If' qismida 'will' ishlatilmaydi.", "ru": "В части с 'if' не используется 'will'."}},
+    {"wrong": "If I would have money, I would buy a car.", "right": "If I had money, I would buy a car.", "note": {"en": "Second conditional: past simple after 'if', 'would' only in the result.", "uz": "Second conditional: 'if' dan keyin past simple, 'would' faqat natija qismida.", "ru": "Second conditional: после 'if' — past simple, 'would' только в результате."}},
+    {"wrong": "If I am you, I would apply.", "right": "If I were you, I would apply.", "note": {"en": "Advice: If I were you…", "uz": "Maslahat: If I were you…", "ru": "Совет: If I were you…"}}
+  ],
+  "practice": [
+    {"kind": "choose", "prompt": "If you ___ water to 100°C, it boils.", "options": ["heat", "will heat", "heated"], "answers": ["heat"],
+     "explanation": {"en": "General truth → zero conditional: present + present.", "uz": "Umumiy haqiqat → zero conditional: present + present.", "ru": "Общая истина → zero conditional: present + present."}},
+    {"kind": "gap", "prompt": "If you leave now, you ___ the bus.", "hint": "catch", "answers": ["will catch", "'ll catch"],
+     "explanation": {"en": "Real possibility → will + V1.", "uz": "Real imkoniyat → will + V1.", "ru": "Реальная возможность → will + V1."}},
+    {"kind": "gap", "prompt": "If I ___ a bird, I would fly over the mountains.", "hint": "be", "answers": ["were", "was"],
+     "explanation": {"en": "Imaginary → If I were…", "uz": "Xayoliy → If I were…", "ru": "Воображаемое → If I were…"}},
+    {"kind": "choose", "prompt": "She would be happier if she ___ a different job.", "options": ["has", "had", "will have"], "answers": ["had"],
+     "explanation": {"en": "Second conditional → past after 'if'.", "uz": "Second conditional → 'if' dan keyin o‘tgan zamon.", "ru": "Second conditional → прошедшее время после 'if'."}},
+    {"kind": "error", "prompt": "If you will need help, call me.", "answers": ["will"],
+     "explanation": {"en": "No 'will' after if → If you need help…", "uz": "'If' dan keyin 'will' yo‘q → If you need help…", "ru": "После if нет 'will' → If you need help…"}},
+    {"kind": "error", "prompt": "If I knew her number, I will call her.", "answers": ["will"],
+     "explanation": {"en": "Second conditional result → I would call her.", "uz": "Second conditional natijasi → I would call her.", "ru": "Результат second conditional → I would call her."}},
+    {"kind": "order", "prompt": "Make a sentence.", "options": ["you,", "were", "If", "I", "I'd", "apply"], "answers": ["If I were you, I'd apply."],
+     "explanation": {"en": "Advice with the second conditional.", "uz": "Second conditional bilan maslahat.", "ru": "Совет со second conditional."}},
+    {"kind": "choose", "prompt": "If we don't hurry, we ___ late.", "options": ["are", "will be", "would be"], "answers": ["will be"],
+     "explanation": {"en": "A real risk → first conditional.", "uz": "Real xavf → first conditional.", "ru": "Реальный риск → first conditional."}}
+  ],
+  "test": [
+    {"kind": "gap", "prompt": "If plants don't get water, they ___.", "hint": "die", "answers": ["die"],
+     "explanation": {"en": "Always true → zero conditional.", "uz": "Doim to‘g‘ri → zero conditional.", "ru": "Всегда верно → zero conditional."}},
+    {"kind": "choose", "prompt": "If I ___ you, I would talk to the teacher.", "options": ["am", "were", "will be"], "answers": ["were"],
+     "explanation": {"en": "If I were you → advice.", "uz": "If I were you → maslahat.", "ru": "If I were you → совет."}},
+    {"kind": "gap", "prompt": "What ___ you do if you lost your passport abroad?", "hint": "will / would", "answers": ["would"],
+     "explanation": {"en": "Imagined situation → would.", "uz": "Xayoliy vaziyat → would.", "ru": "Воображаемая ситуация → would."}},
+    {"kind": "error", "prompt": "If it is sunny tomorrow, we would go to the park.", "answers": ["would"],
+     "explanation": {"en": "Real future plan → we will go.", "uz": "Kelajakdagi real reja → we will go.", "ru": "Реальный план на будущее → we will go."}},
+    {"kind": "gap", "prompt": "If she ___ harder, she'll get a scholarship.", "hint": "work", "answers": ["works"],
+     "explanation": {"en": "First conditional → present after if: works.", "uz": "First conditional → 'if' dan keyin hozirgi zamon: works.", "ru": "First conditional → настоящее время после if: works."}},
+    {"kind": "order", "prompt": "Make a question.", "options": ["you", "If", "could", "would", "fly,", "you", "go?", "where"], "answers": ["If you could fly, where would you go?"],
+     "explanation": {"en": "If + past (could), question with would.", "uz": "If + o‘tgan zamon (could), would bilan so‘roq.", "ru": "If + прошедшее (could), вопрос с would."}}
+  ]
+}

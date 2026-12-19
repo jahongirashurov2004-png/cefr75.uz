@@ -461,4 +461,52 @@ set local role authenticated;
 select tests.ok((select count(*) from public.speaking_recordings) = 1, 'Teacher hears recordings of own students only');
 select tests.ok((select count(*) from public.writing_submissions where attempt_id is not null) = 1, 'Teacher reads exam texts of own students only');
 commit;
+-- ======================= Stage 7: Grammar and Vocabulary =======================
+insert into public.grammar_topics (id, slug, level, title, status, author_id) values
+  ('00000000-0000-0000-0000-0000000000a1', 'pub-topic', 'B1', '{"en":"Published"}', 'published', :A),
+  ('00000000-0000-0000-0000-0000000000a2', 'draft-topic', 'B1', '{"en":"Draft"}', 'draft', :A);
+insert into public.grammar_exercises (id, topic_id, section, position, kind, prompt) values
+  ('00000000-0000-0000-0000-0000000000a3', '00000000-0000-0000-0000-0000000000a1', 'test', 1, 'gap', 'I ___ here.'),
+  ('00000000-0000-0000-0000-0000000000a4', '00000000-0000-0000-0000-0000000000a2', 'test', 1, 'gap', 'Secret ___.');
+insert into public.grammar_keys (exercise_id, answers) values
+  ('00000000-0000-0000-0000-0000000000a3', '{live}'), ('00000000-0000-0000-0000-0000000000a4', '{x}');
+insert into public.vocab_items (id, word, status, author_id) values ('00000000-0000-0000-0000-0000000000a5', 'curriculum', 'published', :A);
+insert into public.vocab_reviews (student_id, vocab_item_id) values (:S2, '00000000-0000-0000-0000-0000000000a5');
+
+begin;
+select set_config('request.jwt.claim.sub', :S1, true);
+set local role authenticated;
+select tests.ok((select count(*) from public.grammar_exercises) = 1, 'Student sees exercises of published grammar topics only');
+select tests.ok((select count(*) from public.grammar_keys) = 0, 'Student CANNOT read grammar answers (marked on the server)');
+insert into public.vocab_reviews (student_id, vocab_item_id) values (:S1, '00000000-0000-0000-0000-0000000000a5');
+update public.vocab_reviews set interval_days = 30, in_notebook = true where vocab_item_id = '00000000-0000-0000-0000-0000000000a5';
+select tests.ok((select count(*) from public.vocab_reviews) = 1, 'Student sees only own word reviews');
+do $$ begin
+  begin
+    insert into public.vocab_reviews (student_id, vocab_item_id) values ('00000000-0000-0000-0000-00000000000e', '00000000-0000-0000-0000-0000000000a5');
+    raise exception 'FAIL: student wrote another student''s review';
+  exception when insufficient_privilege or unique_violation then
+    raise notice 'PASS: Student CANNOT add words to another student''s review';
+  end;
+  begin
+    insert into public.grammar_keys (exercise_id, answers) values ('00000000-0000-0000-0000-0000000000a3', '{anything}');
+    raise exception 'FAIL: student changed a grammar key';
+  exception when insufficient_privilege or unique_violation then
+    raise notice 'PASS: Student CANNOT change grammar answers';
+  end;
+  begin
+    insert into public.progress_events (student_id, event_type, data) values ('00000000-0000-0000-0000-00000000000d', 'grammar_test', '{"percent":100}');
+    raise exception 'FAIL: student wrote own test score';
+  exception when insufficient_privilege then
+    raise notice 'PASS: Student CANNOT write own grammar scores (the server does)';
+  end;
+end $$;
+commit;
+select tests.ok((select interval_days from public.vocab_reviews where student_id = :S2) = 0, 'Other student''s word review unchanged');
+
+begin;
+select set_config('request.jwt.claim.sub', :T1, true);
+set local role authenticated;
+select tests.ok((select count(*) from public.vocab_reviews) = 1, 'Teacher sees word progress of own students only');
+commit;
 \echo ALL SECURITY TESTS PASSED

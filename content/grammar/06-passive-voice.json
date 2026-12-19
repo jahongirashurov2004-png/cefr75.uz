@@ -1,0 +1,60 @@
+{
+  "slug": "passive-voice", "level": "B2", "position": 2,
+  "title": {"en": "The passive voice", "uz": "Majhul nisbat (passive voice)", "ru": "Пассивный залог"},
+  "explanation": {
+    "en": "In a passive sentence the important thing is the action or the person/thing it happens to — not who does it. The new library was opened in 2023.\n\nForm: the right form of 'be' + past participle (V3). The tense is shown by 'be': is made, was made, has been made, will be made, is being made.\n\nWe add 'by' only when the doer is important or new information: The bridge was designed by a famous architect. The passive is common in news, reports, science and formal writing — useful for Writing Part 1.2 and Part 2.",
+    "uz": "Majhul nisbatdagi gapda muhim narsa — harakatning o‘zi yoki harakat kimga/nimaga yo‘naltirilgani, kim bajargani emas. The new library was opened in 2023.\n\nTuzilishi: 'be' ning kerakli shakli + V3 (past participle). Zamonni 'be' ko‘rsatadi: is made, was made, has been made, will be made, is being made.\n\n'By' faqat bajaruvchi muhim yoki yangi ma’lumot bo‘lsa qo‘shiladi: The bridge was designed by a famous architect. Majhul nisbat yangiliklar, hisobotlar, fan va rasmiy yozuvda ko‘p uchraydi — Writing 1.2 va 2-qism uchun foydali.",
+    "ru": "В пассивном предложении важно само действие или то, с чем оно происходит, а не тот, кто его выполняет. The new library was opened in 2023.\n\nОбразование: нужная форма 'be' + причастие прошедшего времени (V3). Время показывает 'be': is made, was made, has been made, will be made, is being made.\n\n'By' добавляют только тогда, когда исполнитель важен или это новая информация: The bridge was designed by a famous architect. Пассив часто встречается в новостях, отчётах, науке и официальных текстах — полезно для Writing 1.2 и части 2."
+  },
+  "rules": [
+    {"title": {"en": "Present and past", "uz": "Hozirgi va o‘tgan zamon", "ru": "Настоящее и прошедшее"}, "form": "is / are + V3 · was / were + V3",
+     "use": {"en": "Cotton is grown in Uzbekistan. The museum was built in the 19th century.", "uz": "Cotton is grown in Uzbekistan. The museum was built in the 19th century.", "ru": "Cotton is grown in Uzbekistan. The museum was built in the 19th century."}},
+    {"title": {"en": "Perfect, future, continuous, modals", "uz": "Perfect, kelasi, davomli, modal", "ru": "Perfect, будущее, длительное, модальные"}, "form": "has been V3 · will be V3 · is being V3 · must be V3",
+     "use": {"en": "The results have been published. The road is being repaired. Phones must be switched off.", "uz": "The results have been published. The road is being repaired. Phones must be switched off.", "ru": "The results have been published. The road is being repaired. Phones must be switched off."}},
+    {"title": {"en": "It is said that… / He is believed to…", "uz": "It is said that… / He is believed to…", "ru": "It is said that… / He is believed to…"}, "form": "It + is + said/believed/thought + that…",
+     "use": {"en": "Formal reporting: It is believed that the city is 2,500 years old.", "uz": "Rasmiy uslubda xabar berish: It is believed that the city is 2,500 years old.", "ru": "Официальное сообщение: It is believed that the city is 2,500 years old."}}
+  ],
+  "examples": [
+    {"en": "English is spoken in many countries.", "uz": "Ingliz tilida ko‘plab mamlakatlarda gaplashiladi.", "ru": "На английском говорят во многих странах."},
+    {"en": "The exam results will be announced next week.", "uz": "Imtihon natijalari keyingi hafta e’lon qilinadi.", "ru": "Результаты экзамена объявят на следующей неделе."},
+    {"en": "My car has been stolen!", "uz": "Mashinamni o‘g‘irlab ketishdi!", "ru": "Мою машину угнали!"},
+    {"en": "A new hospital is being built near our house.", "uz": "Uyimiz yaqinida yangi kasalxona qurilmoqda.", "ru": "Рядом с нашим домом строится новая больница."}
+  ],
+  "mistakes": [
+    {"wrong": "The letter was wrote by my sister.", "right": "The letter was written by my sister.", "note": {"en": "Use the past participle (V3), not the past simple.", "uz": "Past simple emas, V3 (past participle) ishlatiladi.", "ru": "Нужно причастие (V3), а не past simple."}},
+    {"wrong": "The bridge built in 1990.", "right": "The bridge was built in 1990.", "note": {"en": "Don't forget 'be'.", "uz": "'Be' ni unutmang.", "ru": "Не забывайте 'be'."}},
+    {"wrong": "This problem was happened last year.", "right": "This problem happened last year.", "note": {"en": "Verbs with no object (happen, arrive, die) have no passive.", "uz": "To‘ldiruvchisiz fe’llar (happen, arrive, die) majhul nisbatda ishlatilmaydi.", "ru": "Непереходные глаголы (happen, arrive, die) не имеют пассива."}}
+  ],
+  "practice": [
+    {"kind": "choose", "prompt": "Paper ___ from wood.", "options": ["makes", "is made", "made"], "answers": ["is made"],
+     "explanation": {"en": "General fact, passive present → is made.", "uz": "Umumiy fakt, majhul hozirgi zamon → is made.", "ru": "Общий факт, пассив в настоящем → is made."}},
+    {"kind": "gap", "prompt": "The Registan ___ in the 15th–17th centuries.", "hint": "build", "answers": ["was built"],
+     "explanation": {"en": "Past, passive → was built.", "uz": "O‘tgan zamon, majhul → was built.", "ru": "Прошлое, пассив → was built."}},
+    {"kind": "gap", "prompt": "Your order ___ tomorrow morning.", "hint": "deliver", "answers": ["will be delivered"],
+     "explanation": {"en": "Future passive → will be + V3.", "uz": "Kelasi zamon majhul → will be + V3.", "ru": "Пассив в будущем → will be + V3."}},
+    {"kind": "choose", "prompt": "Sorry, the room can't be used. It ___ at the moment.", "options": ["is cleaned", "is being cleaned", "has cleaned"], "answers": ["is being cleaned"],
+     "explanation": {"en": "Happening now → is being + V3.", "uz": "Hozir sodir bo‘lmoqda → is being + V3.", "ru": "Происходит сейчас → is being + V3."}},
+    {"kind": "error", "prompt": "The windows was cleaned yesterday.", "answers": ["was"],
+     "explanation": {"en": "Plural subject → were cleaned.", "uz": "Ko‘plikdagi ega → were cleaned.", "ru": "Подлежащее во множественном числе → were cleaned."}},
+    {"kind": "error", "prompt": "The accident was happened at night.", "answers": ["was"],
+     "explanation": {"en": "'Happen' has no passive → The accident happened.", "uz": "'Happen' majhul nisbatda ishlatilmaydi → The accident happened.", "ru": "'Happen' не имеет пассива → The accident happened."}},
+    {"kind": "order", "prompt": "Make a sentence.", "options": ["been", "has", "The", "cancelled", "meeting"], "answers": ["The meeting has been cancelled."],
+     "explanation": {"en": "Present perfect passive → has been + V3.", "uz": "Present perfect majhul → has been + V3.", "ru": "Present perfect в пассиве → has been + V3."}},
+    {"kind": "gap", "prompt": "It ___ that the new metro line will open next year.", "hint": "say", "answers": ["is said"],
+     "explanation": {"en": "Formal reporting → It is said that…", "uz": "Rasmiy xabar → It is said that…", "ru": "Официальное сообщение → It is said that…"}}
+  ],
+  "test": [
+    {"kind": "choose", "prompt": "Mobile phones must ___ during the exam.", "options": ["switch off", "be switched off", "be switch off"], "answers": ["be switched off"],
+     "explanation": {"en": "Modal + be + V3.", "uz": "Modal + be + V3.", "ru": "Модальный глагол + be + V3."}},
+    {"kind": "gap", "prompt": "Over 30 languages ___ in this city.", "hint": "speak", "answers": ["are spoken"],
+     "explanation": {"en": "Present passive, plural → are spoken.", "uz": "Hozirgi majhul, ko‘plik → are spoken.", "ru": "Пассив в настоящем, мн. число → are spoken."}},
+    {"kind": "error", "prompt": "Thousands of trees have been cut down and the forest destroyed was.", "answers": ["was"],
+     "explanation": {"en": "Word order: the forest was destroyed.", "uz": "So‘z tartibi: the forest was destroyed.", "ru": "Порядок слов: the forest was destroyed."}},
+    {"kind": "gap", "prompt": "The winners ___ by email last Friday.", "hint": "inform", "answers": ["were informed"],
+     "explanation": {"en": "Past passive, plural → were informed.", "uz": "O‘tgan majhul, ko‘plik → were informed.", "ru": "Пассив в прошлом, мн. число → were informed."}},
+    {"kind": "choose", "prompt": "A lot of new jobs ___ by technology in recent years.", "options": ["created", "have been created", "are creating"], "answers": ["have been created"],
+     "explanation": {"en": "'In recent years' + passive → have been created.", "uz": "'In recent years' + majhul → have been created.", "ru": "'In recent years' + пассив → have been created."}},
+    {"kind": "order", "prompt": "Make a sentence.", "options": ["being", "The", "is", "road", "repaired"], "answers": ["The road is being repaired."],
+     "explanation": {"en": "Present continuous passive → is being + V3.", "uz": "Present continuous majhul → is being + V3.", "ru": "Present continuous в пассиве → is being + V3."}}
+  ]
+}

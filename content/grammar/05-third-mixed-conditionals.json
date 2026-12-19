@@ -1,0 +1,60 @@
+{
+  "slug": "third-mixed-conditionals", "level": "B2", "position": 1,
+  "title": {"en": "Third and mixed conditionals; wish and regrets", "uz": "Third va mixed conditionals; wish va afsuslar", "ru": "Third и mixed conditionals; wish и сожаления"},
+  "explanation": {
+    "en": "The third conditional is about the past that did not happen — an imaginary past. We use it for regrets and criticism: If I had left earlier, I would have caught the train (but I didn't leave early, so I missed it).\n\nMixed conditionals join two times: an imaginary past with a present result (If I had studied medicine, I would be a doctor now), or a present situation with a past result (If I were braver, I would have said something).\n\n'I wish' + past perfect expresses regret about the past: I wish I had listened. 'I wish' + past simple is about now: I wish I knew the answer.",
+    "uz": "Third conditional — sodir bo‘lmagan o‘tmish, ya’ni xayoliy o‘tmish haqida. Uni afsus va tanqid uchun ishlatamiz: If I had left earlier, I would have caught the train (lekin ertaroq chiqmadim, shuning uchun poyezdga ulgurmadim).\n\nMixed conditionals ikki vaqtni bog‘laydi: xayoliy o‘tmish va hozirgi natija (If I had studied medicine, I would be a doctor now) yoki hozirgi holat va o‘tmishdagi natija (If I were braver, I would have said something).\n\n'I wish' + past perfect o‘tmish haqidagi afsusni bildiradi: I wish I had listened. 'I wish' + past simple esa hozir haqida: I wish I knew the answer.",
+    "ru": "Third conditional — о прошлом, которого не было, то есть о воображаемом прошлом. Его используют для сожалений и критики: If I had left earlier, I would have caught the train (но я не вышел рано и опоздал на поезд).\n\nMixed conditionals соединяют два времени: воображаемое прошлое с результатом в настоящем (If I had studied medicine, I would be a doctor now) или ситуацию в настоящем с результатом в прошлом (If I were braver, I would have said something).\n\n'I wish' + past perfect выражает сожаление о прошлом: I wish I had listened. 'I wish' + past simple — о настоящем: I wish I knew the answer."
+  },
+  "rules": [
+    {"title": {"en": "Third conditional", "uz": "Third conditional", "ru": "Third conditional"}, "form": "If + had + V3, would have + V3",
+     "use": {"en": "Imaginary past and its imaginary result: If we had booked, we would have got a table.", "uz": "Xayoliy o‘tmish va uning xayoliy natijasi: If we had booked, we would have got a table.", "ru": "Воображаемое прошлое и его воображаемый результат: If we had booked, we would have got a table."}},
+    {"title": {"en": "Mixed: past → present", "uz": "Mixed: o‘tmish → hozir", "ru": "Mixed: прошлое → настоящее"}, "form": "If + had + V3, would + V1 (now)",
+     "use": {"en": "If I hadn't missed the flight, I would be in Dubai now.", "uz": "If I hadn't missed the flight, I would be in Dubai now.", "ru": "If I hadn't missed the flight, I would be in Dubai now."}},
+    {"title": {"en": "wish / if only", "uz": "wish / if only", "ru": "wish / if only"}, "form": "wish + past (now) · wish + had V3 (past)",
+     "use": {"en": "I wish I lived closer (now). I wish I hadn't said that (past).", "uz": "I wish I lived closer (hozir). I wish I hadn't said that (o‘tmish).", "ru": "I wish I lived closer (сейчас). I wish I hadn't said that (прошлое)."}}
+  ],
+  "examples": [
+    {"en": "If you had told me, I would have helped you.", "uz": "Agar menga aytganingizda, sizga yordam bergan bo‘lardim.", "ru": "Если бы ты мне сказал, я бы тебе помог."},
+    {"en": "She wouldn't have failed if she had revised.", "uz": "Agar takrorlaganida, u yiqilmagan bo‘lardi.", "ru": "Она бы не провалилась, если бы повторила материал."},
+    {"en": "If I had learned English as a child, my job would be easier now.", "uz": "Agar bolaligimda ingliz tilini o‘rganganimda, hozir ishim osonroq bo‘lardi.", "ru": "Если бы я выучил английский в детстве, сейчас мне было бы легче работать."},
+    {"en": "I wish I had taken that opportunity.", "uz": "Kani endi o‘sha imkoniyatdan foydalangan bo‘lsam.", "ru": "Жаль, что я не воспользовался той возможностью."}
+  ],
+  "mistakes": [
+    {"wrong": "If I would have known, I would have come.", "right": "If I had known, I would have come.", "note": {"en": "Past perfect in the if-part, not 'would have'.", "uz": "'If' qismida 'would have' emas, past perfect ishlatiladi.", "ru": "В части с if — past perfect, а не 'would have'."}},
+    {"wrong": "I wish I didn't eat so much last night.", "right": "I wish I hadn't eaten so much last night.", "note": {"en": "Regret about the past → wish + past perfect.", "uz": "O‘tmish haqidagi afsus → wish + past perfect.", "ru": "Сожаление о прошлом → wish + past perfect."}},
+    {"wrong": "If he had taken the medicine, he would have be better.", "right": "If he had taken the medicine, he would have been better.", "note": {"en": "would have + V3 (been, gone, done).", "uz": "would have + V3 (been, gone, done).", "ru": "would have + V3 (been, gone, done)."}}
+  ],
+  "practice": [
+    {"kind": "choose", "prompt": "If we had left on time, we ___ the beginning of the film.", "options": ["wouldn't miss", "wouldn't have missed", "didn't miss"], "answers": ["wouldn't have missed"],
+     "explanation": {"en": "Imaginary past result → would have + V3.", "uz": "Xayoliy o‘tmish natijasi → would have + V3.", "ru": "Воображаемый результат в прошлом → would have + V3."}},
+    {"kind": "gap", "prompt": "If she ___ the instructions, she wouldn't have made that mistake.", "hint": "read", "answers": ["had read", "'d read"],
+     "explanation": {"en": "If-part of the third conditional → had + V3.", "uz": "Third conditional 'if' qismi → had + V3.", "ru": "Часть с if в third conditional → had + V3."}},
+    {"kind": "gap", "prompt": "I wish I ___ more attention in maths lessons at school.", "hint": "pay", "answers": ["had paid", "'d paid"],
+     "explanation": {"en": "Regret about the past → wish + had paid.", "uz": "O‘tmish haqidagi afsus → wish + had paid.", "ru": "Сожаление о прошлом → wish + had paid."}},
+    {"kind": "choose", "prompt": "If I had accepted that job in Tashkent, I ___ there now.", "options": ["would live", "would have lived", "will live"], "answers": ["would live"],
+     "explanation": {"en": "Mixed: past condition, present result → would + V1.", "uz": "Mixed: o‘tmishdagi shart, hozirgi natija → would + V1.", "ru": "Mixed: условие в прошлом, результат сейчас → would + V1."}},
+    {"kind": "error", "prompt": "If I had saved money, I would have buy a laptop.", "answers": ["buy"],
+     "explanation": {"en": "would have + V3 → would have bought.", "uz": "would have + V3 → would have bought.", "ru": "would have + V3 → would have bought."}},
+    {"kind": "error", "prompt": "If they would have asked me, I would have agreed.", "answers": ["would"],
+     "explanation": {"en": "If-part → If they had asked me.", "uz": "'If' qismi → If they had asked me.", "ru": "Часть с if → If they had asked me."}},
+    {"kind": "order", "prompt": "Make a sentence.", "options": ["I", "wish", "hadn't", "I", "that", "said"], "answers": ["I wish I hadn't said that."],
+     "explanation": {"en": "wish + had(n't) + V3.", "uz": "wish + had(n't) + V3.", "ru": "wish + had(n't) + V3."}},
+    {"kind": "choose", "prompt": "If he ___ so lazy, he would have finished the project.", "options": ["isn't", "weren't", "won't be"], "answers": ["weren't"],
+     "explanation": {"en": "Mixed: present character (he is lazy) → past result.", "uz": "Mixed: hozirgi xarakter (u dangasa) → o‘tmishdagi natija.", "ru": "Mixed: черта характера сейчас (он ленивый) → результат в прошлом."}}
+  ],
+  "test": [
+    {"kind": "gap", "prompt": "If I had known about the party, I ___.", "hint": "come", "answers": ["would have come", "'d have come"],
+     "explanation": {"en": "Third conditional result → would have come.", "uz": "Third conditional natijasi → would have come.", "ru": "Результат third conditional → would have come."}},
+    {"kind": "choose", "prompt": "I wish I ___ to her yesterday.", "options": ["spoke", "had spoken", "would speak"], "answers": ["had spoken"],
+     "explanation": {"en": "Yesterday → wish + past perfect.", "uz": "Yesterday → wish + past perfect.", "ru": "Yesterday → wish + past perfect."}},
+    {"kind": "error", "prompt": "If you had checked your answers, you would get a better mark.", "answers": ["get"],
+     "explanation": {"en": "Past result → you would have got a better mark.", "uz": "O‘tmishdagi natija → you would have got a better mark.", "ru": "Результат в прошлом → you would have got a better mark."}},
+    {"kind": "choose", "prompt": "If I hadn't broken my leg, I ___ in the match tomorrow.", "options": ["would play", "would have played", "had played"], "answers": ["would play"],
+     "explanation": {"en": "Past cause, future/present result → would + V1.", "uz": "O‘tmishdagi sabab, kelajak/hozirgi natija → would + V1.", "ru": "Причина в прошлом, результат сейчас/в будущем → would + V1."}},
+    {"kind": "gap", "prompt": "If only I ___ my phone at home! I can't call anyone.", "hint": "not / leave", "answers": ["hadn't left", "had not left"],
+     "explanation": {"en": "Regret about a past action → hadn't left.", "uz": "O‘tmishdagi harakat haqida afsus → hadn't left.", "ru": "Сожаление о прошлом действии → hadn't left."}},
+    {"kind": "order", "prompt": "Make a sentence.", "options": ["had", "If", "we", "booked,", "a", "we'd", "table", "got", "have"], "answers": ["If we had booked, we'd have got a table."],
+     "explanation": {"en": "If + had V3, would have V3.", "uz": "If + had V3, would have V3.", "ru": "If + had V3, would have V3."}}
+  ]
+}

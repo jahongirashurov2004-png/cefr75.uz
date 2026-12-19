@@ -14,7 +14,7 @@ export type StudentProgress = {
 /** Progress for one student. Row-Level Security: the student themself, their teachers, or an admin. */
 export async function getStudentProgress(studentId: string): Promise<StudentProgress> {
   const supabase = await createClient();
-  const [{ data: attempts }, { data: answers }, { data: completed }] = await Promise.all([
+  const [{ data: attempts }, { data: answers }, { data: completed }, { data: otherDays }] = await Promise.all([
     supabase
       .from("exercise_attempts")
       .select("item_group_id, score, max_score, completed_at, group:item_groups(exam_part, skill)")
@@ -24,6 +24,14 @@ export async function getStudentProgress(studentId: string): Promise<StudentProg
       .limit(2000),
     supabase.from("progress_events").select("task_type, correct, total").eq("student_id", studentId).eq("event_type", "item_answered").order("created_at", { ascending: false }).limit(5000),
     supabase.from("progress_events").select("duration_seconds").eq("student_id", studentId).eq("event_type", "practice_completed").limit(5000),
+    // Grammar tests, vocabulary sessions and mocks also count as study days for the streak.
+    supabase
+      .from("progress_events")
+      .select("created_at")
+      .eq("student_id", studentId)
+      .in("event_type", ["grammar_test", "words_reviewed", "vocab_practice", "mock_completed"])
+      .order("created_at", { ascending: false })
+      .limit(2000),
   ]);
   const rows: AttemptRow[] = (attempts ?? []).flatMap((a) => {
     const g = (Array.isArray(a.group) ? a.group[0] : a.group) as { exam_part: string; skill: string } | null;
@@ -33,7 +41,7 @@ export async function getStudentProgress(studentId: string): Promise<StudentProg
   return {
     parts: partStats(ALL_PARTS, rows),
     types: typeStats(events),
-    streak: streak(rows.map((r) => r.completed_at)),
+    streak: streak([...rows.map((r) => r.completed_at), ...(otherDays ?? []).map((e) => e.created_at as string)]),
     totals: {
       sets: rows.length,
       questions: events.reduce((n, e) => n + (e.total ?? 0), 0),

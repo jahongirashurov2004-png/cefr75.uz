@@ -1,0 +1,279 @@
+{
+ "topic": "city",
+ "words": [
+  {
+   "word": "neighbourhood",
+   "pos": "noun",
+   "ipa": "/ˈneɪbəhʊd/",
+   "level": "B1",
+   "uz": "mahalla, tuman",
+   "ru": "район, округа",
+   "def": "the area of a town where you live",
+   "ex": "Our neighbourhood is quiet and friendly.",
+   "col": [
+    "quiet neighbourhood",
+    "local neighbourhood"
+   ]
+  },
+  {
+   "word": "suburb",
+   "pos": "noun",
+   "ipa": "/ˈsʌbɜːb/",
+   "level": "B2",
+   "uz": "shahar chekkasi",
+   "ru": "пригород",
+   "def": "an area where people live outside the centre of a city",
+   "ex": "Many families move to the suburbs for more space.",
+   "col": [
+    "live in the suburbs"
+   ]
+  },
+  {
+   "word": "rent",
+   "pos": "noun",
+   "ipa": "/rent/",
+   "level": "B1",
+   "uz": "ijara haqi",
+   "ru": "арендная плата",
+   "def": "money you pay to live in a house or flat that you do not own",
+   "ex": "The rent for a flat in the centre is very high.",
+   "col": [
+    "pay the rent",
+    "high rent"
+   ]
+  },
+  {
+   "word": "crowded",
+   "pos": "adjective",
+   "ipa": "/ˈkraʊdɪd/",
+   "level": "B1",
+   "uz": "gavjum, odam ko‘p",
+   "ru": "переполненный, людный",
+   "def": "full of people",
+   "ex": "The bazaar is always crowded at the weekend.",
+   "col": [
+    "crowded street",
+    "overcrowded"
+   ]
+  },
+  {
+   "word": "facilities",
+   "pos": "noun",
+   "ipa": "/fəˈsɪlətiz/",
+   "level": "B2",
+   "uz": "sharoitlar, inshootlar",
+   "ru": "удобства, учреждения",
+   "def": "buildings and services for a particular use",
+   "ex": "The town has good sports facilities.",
+   "col": [
+    "sports facilities",
+    "public facilities"
+   ]
+  },
+  {
+   "word": "residents",
+   "pos": "noun",
+   "ipa": "/ˈrezɪdənts/",
+   "level": "B2",
+   "uz": "aholi, yashovchilar",
+   "ru": "жители",
+   "def": "people who live in a particular place",
+   "ex": "Local residents complained about the noise.",
+   "col": [
+    "local residents"
+   ]
+  },
+  {
+   "word": "urban",
+   "pos": "adjective",
+   "ipa": "/ˈɜːbən/",
+   "level": "B2",
+   "uz": "shaharga oid",
+   "ru": "городской",
+   "def": "connected with towns and cities",
+   "ex": "More people now live in urban areas than in villages.",
+   "col": [
+    "urban area",
+    "urban life"
+   ]
+  },
+  {
+   "word": "rural",
+   "pos": "adjective",
+   "ipa": "/ˈrʊərəl/",
+   "level": "B2",
+   "uz": "qishloqqa oid",
+   "ru": "сельский",
+   "def": "connected with the countryside",
+   "ex": "Life in rural areas is often slower and calmer.",
+   "col": [
+    "rural area",
+    "rural life"
+   ]
+  },
+  {
+   "word": "flat",
+   "pos": "noun",
+   "ipa": "/flæt/",
+   "level": "B1",
+   "uz": "kvartira",
+   "ru": "квартира",
+   "def": "a set of rooms on one floor of a building",
+   "ex": "They live in a flat on the fifth floor.",
+   "col": [
+    "rent a flat",
+    "one-bedroom flat"
+   ]
+  },
+  {
+   "word": "spacious",
+   "pos": "adjective",
+   "ipa": "/ˈspeɪʃəs/",
+   "level": "B2",
+   "uz": "keng, kengri",
+   "ru": "просторный",
+   "def": "with a lot of space",
+   "ex": "The new apartments are bright and spacious.",
+   "col": [
+    "spacious room"
+   ]
+  },
+  {
+   "word": "noise",
+   "pos": "noun",
+   "ipa": "/nɔɪz/",
+   "level": "B1",
+   "uz": "shovqin",
+   "ru": "шум",
+   "def": "a loud or unpleasant sound",
+   "ex": "I can't sleep because of the noise from the street.",
+   "col": [
+    "make a noise",
+    "traffic noise"
+   ]
+  },
+  {
+   "word": "affordable",
+   "pos": "adjective",
+   "ipa": "/əˈfɔːdəbl/",
+   "level": "B2",
+   "uz": "arzon, hamyonbop",
+   "ru": "доступный (по цене)",
+   "def": "cheap enough for people to buy or rent",
+   "ex": "Young couples need more affordable housing.",
+   "col": [
+    "affordable housing",
+    "affordable price"
+   ]
+  },
+  {
+   "word": "infrastructure",
+   "pos": "noun",
+   "ipa": "/ˈɪnfrəstrʌktʃə/",
+   "level": "C1",
+   "uz": "infratuzilma",
+   "ru": "инфраструктура",
+   "def": "roads, bridges, water and power systems a place needs",
+   "ex": "The government is investing in infrastructure.",
+   "col": [
+    "transport infrastructure",
+    "improve infrastructure"
+   ]
+  },
+  {
+   "word": "overcrowded",
+   "pos": "adjective",
+   "ipa": "/ˌəʊvəˈkraʊdɪd/",
+   "level": "B2",
+   "uz": "haddan tashqari gavjum",
+   "ru": "перенаселённый",
+   "def": "with too many people in it",
+   "ex": "Big cities are becoming overcrowded.",
+   "col": [
+    "overcrowded city",
+    "overcrowded classrooms"
+   ]
+  },
+  {
+   "word": "landlord",
+   "pos": "noun",
+   "ipa": "/ˈlændlɔːd/",
+   "level": "B2",
+   "uz": "uy egasi (ijaraga beruvchi)",
+   "ru": "арендодатель",
+   "def": "a person who rents a house or flat to someone",
+   "ex": "Our landlord is going to repair the heating.",
+   "col": [
+    "private landlord"
+   ]
+  },
+  {
+   "word": "pavement",
+   "pos": "noun",
+   "ipa": "/ˈpeɪvmənt/",
+   "level": "B2",
+   "uz": "piyodalar yo‘lagi, trotuar",
+   "ru": "тротуар",
+   "def": "the path at the side of a road for people to walk on",
+   "ex": "Cars should not park on the pavement.",
+   "col": [
+    "walk on the pavement"
+   ]
+  },
+  {
+   "word": "community",
+   "pos": "noun",
+   "ipa": "/kəˈmjuːnəti/",
+   "level": "B2",
+   "uz": "jamoa, jamiyat",
+   "ru": "сообщество",
+   "def": "the people living in one area",
+   "ex": "The mahalla is a strong community.",
+   "col": [
+    "local community",
+    "sense of community"
+   ]
+  },
+  {
+   "word": "vibrant",
+   "pos": "adjective",
+   "ipa": "/ˈvaɪbrənt/",
+   "level": "C1",
+   "uz": "jo‘shqin, hayotga to‘la",
+   "ru": "яркий, оживлённый",
+   "def": "full of life and energy",
+   "ex": "Tashkent has a vibrant cultural life.",
+   "col": [
+    "vibrant city",
+    "vibrant culture"
+   ]
+  },
+  {
+   "word": "household",
+   "pos": "noun",
+   "ipa": "/ˈhaʊshəʊld/",
+   "level": "B2",
+   "uz": "xonadon, oila",
+   "ru": "домохозяйство, семья",
+   "def": "all the people who live together in a house",
+   "ex": "Most households now have internet access.",
+   "col": [
+    "household chores",
+    "household items"
+   ]
+  },
+  {
+   "word": "move out",
+   "pos": "phrasal verb",
+   "ipa": "/ˌmuːv ˈaʊt/",
+   "level": "B1",
+   "uz": "ko‘chib ketmoq",
+   "ru": "съехать",
+   "def": "to leave the house where you live to live somewhere else",
+   "ex": "Many young people want to move out of their parents' house.",
+   "col": [
+    "move out of"
+   ]
+  }
+ ]
+}
