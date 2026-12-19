@@ -363,7 +363,8 @@
     "importButton": "Import learning content",
     "importing": "Importing…",
     "importDone": "Imported {topics} grammar topics ({exercises} questions), {words} words, {writingSets} Writing sets and {speakingSets} Speaking sets.",
-    "importError": "Only the platform admin can import content."
+    "importError": "Only the platform admin can import content.",
+    "importDone2": "Reading: {readingSets} sets ({questions} questions). Mock exams created or updated: {mocks}."
   },
   "assign": {
     "title": "Assignments",

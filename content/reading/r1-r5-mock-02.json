@@ -1,0 +1,766 @@
+{
+ "_note": "CEFR75.uz original. Reading paper for Mock 2 (kept out of practice).",
+ "purpose": "mock",
+ "groups": [
+  {
+   "slug": "m2-r1-plov-centre",
+   "exam_part": "R1",
+   "level": "B1",
+   "title": "A visit to the plov centre",
+   "instructions": {
+    "en": "Read the text. Fill in each gap with ONE word. You must use a word which is somewhere in the rest of the text."
+   },
+   "stimulus": {
+    "title": "A visit to the plov centre",
+    "passage": "Last Sunday my cousin from Kazakhstan visited us, and we decided to take him to a famous plov centre in Tashkent. We arrived at about eleven o'clock, because in Tashkent people traditionally eat plov for lunch, not for dinner, and the best plov is often finished by two o'clock.\n\nThe centre was very big and very (1) ________. Hundreds of people were sitting at long tables, talking and laughing. In the yard, cooks were standing next to a huge pot called a kazan. The (2) ________ was so big that it could cook plov for more than a thousand people. My cousin took a lot of photos of the cooks.\n\nWe sat down and ordered plov, salad and green tea. The waiters were very busy, but one of them brought our (3) ________ in less than five minutes. The food was hot and smelled wonderful. The plov had rice, carrots, meat, chickpeas and raisins, and there was a boiled egg on top. My cousin said it was the most delicious plov he had ever (4) ________, and he asked for a second plate.\n\nAfter we had eaten, we walked to the TV tower, which is not far from the centre. My cousin was tired but very happy. He said that next time he wants to learn how to (5) ________ plov himself. My grandmother has already promised to teach him, because she says that every man in Uzbekistan should know how to cook a good plov. The (6) ________ he took that day are now on the wall in his room."
+   },
+   "items": [
+    {
+     "number": 1,
+     "task_type": "gap_fill_open",
+     "accepted": [
+      "busy"
+     ],
+     "rule": "ONE WORD",
+     "explanation": {
+      "en": "We need an adjective for a place with hundreds of people. Paragraph 3 uses it: 'The waiters were very busy'.",
+      "uz": "Yuzlab odam bor joyga sifat kerak. 3-xatboshida: 'The waiters were very busy'.",
+      "ru": "Нужно прилагательное для места, где сотни людей. В 3-м абзаце: «The waiters were very busy»."
+     }
+    },
+    {
+     "number": 2,
+     "task_type": "gap_fill_open",
+     "accepted": [
+      "kazan"
+     ],
+     "rule": "ONE WORD",
+     "explanation": {
+      "en": "The huge pot is called a kazan; 'The kazan was so big…' refers back to it.",
+      "uz": "Katta qozon 'kazan' deb ataladi; 'The kazan was so big…' unga qaytadi.",
+      "ru": "Огромный котёл называется kazan; «The kazan was so big…» отсылает к нему."
+     }
+    },
+    {
+     "number": 3,
+     "task_type": "gap_fill_open",
+     "accepted": [
+      "food"
+     ],
+     "rule": "ONE WORD",
+     "explanation": {
+      "en": "The waiter brought what they ordered. The next sentence uses the word: 'The food was hot'.",
+      "uz": "Ofitsiant buyurtmani olib keldi. Keyingi gapda: 'The food was hot'.",
+      "ru": "Официант принёс заказ. В следующем предложении: «The food was hot»."
+     }
+    },
+    {
+     "number": 4,
+     "task_type": "gap_fill_open",
+     "accepted": [
+      "eaten"
+     ],
+     "rule": "ONE WORD",
+     "explanation": {
+      "en": "Present perfect after 'had ever' needs the past participle 'eaten'. The text uses it: 'After we had eaten'.",
+      "uz": "'had ever' dan keyin III shakl kerak: eaten. Matnda: 'After we had eaten'.",
+      "ru": "После «had ever» нужно причастие eaten. В тексте: «After we had eaten»."
+     }
+    },
+    {
+     "number": 5,
+     "task_type": "gap_fill_open",
+     "accepted": [
+      "cook"
+     ],
+     "rule": "ONE WORD",
+     "explanation": {
+      "en": "'learn how to cook plov'. Grandmother says every man 'should know how to cook a good plov'.",
+      "uz": "'plov cook qilishni o‘rganish'. Buvisi: 'should know how to cook a good plov'.",
+      "ru": "«научиться cook плов». Бабушка говорит: «should know how to cook a good plov»."
+     }
+    },
+    {
+     "number": 6,
+     "task_type": "gap_fill_open",
+     "accepted": [
+      "photos"
+     ],
+     "rule": "ONE WORD",
+     "explanation": {
+      "en": "What did he take that day? Paragraph 2: 'My cousin took a lot of photos'.",
+      "uz": "U o‘sha kuni nima oldi? 2-xatboshi: 'took a lot of photos'.",
+      "ru": "Что он снял в тот день? 2-й абзац: «took a lot of photos»."
+     }
+    }
+   ]
+  },
+  {
+   "slug": "m2-r2-where-to-stay-samarkand",
+   "exam_part": "R2",
+   "level": "B1",
+   "title": "Where to stay in Samarkand",
+   "instructions": {
+    "en": "Read the texts 7–14 and the statements A–J. Decide which text matches the situation described in the statements. Each statement can be used ONCE only. There are TWO extra statements which you do not need to use."
+   },
+   "stimulus": {
+    "texts": [
+     {
+      "number": 7,
+      "title": "Hotel Samarkand Palace",
+      "body": "A large modern hotel next to the Registan. Every room has a view of the square. There is an indoor swimming pool, a gym and two restaurants. Free airport transfer for all guests."
+     },
+     {
+      "number": 8,
+      "title": "Old City Guesthouse",
+      "body": "A family house in the old city with only five rooms around a garden. The owner cooks breakfast every morning with fruit from her own trees. Guests often say they feel like part of the family."
+     },
+     {
+      "number": 9,
+      "title": "Silk Road Hostel",
+      "body": "Beds in shared rooms from $10 a night. A shared kitchen where you can cook your own meals, and a noticeboard where travellers find others to share a taxi to Bukhara or Shahrisabz."
+     },
+     {
+      "number": 10,
+      "title": "Mountain Camp Omonqo'ton",
+      "body": "Two hours from the city, in the hills. Sleep in yurts and go walking with a local guide during the day. There is no Wi-Fi and the phone signal is weak, so it is a real escape."
+     },
+     {
+      "number": 11,
+      "title": "Business Inn",
+      "body": "Near the railway station, ideal for people arriving on the fast train. Meeting rooms can be booked by the hour, and every room has a large desk and fast internet. Breakfast starts at 6 am."
+     },
+     {
+      "number": 12,
+      "title": "Ceramics House",
+      "body": "Stay with a family of potters. In the afternoons guests can join a two-hour class and make their own bowl, which the family will fire in their oven and send to your home address."
+     },
+     {
+      "number": 13,
+      "title": "Garden Apartments",
+      "body": "Apartments with two bedrooms and a kitchen. Perfect for families: there is a children's playground in the garden, and cots and high chairs are free. Weekly prices are cheaper."
+     },
+     {
+      "number": 14,
+      "title": "Starlight Rooftop",
+      "body": "A small hotel known for its rooftop terrace. Every evening at sunset there is live traditional music, and guests can watch the blue domes of the city change colour while they have dinner."
+     }
+    ],
+    "optionsTitle": "Statements",
+    "options": [
+     {
+      "key": "A",
+      "text": "You want to learn a traditional craft during your stay."
+     },
+     {
+      "key": "B",
+      "text": "You need to work and hold meetings while travelling."
+     },
+     {
+      "key": "C",
+      "text": "You want to stay somewhere quiet without the internet."
+     },
+     {
+      "key": "D",
+      "text": "You want home-made food in a friendly, small place."
+     },
+     {
+      "key": "E",
+      "text": "You are travelling on a small budget and want to meet other travellers."
+     },
+     {
+      "key": "F",
+      "text": "You want to enjoy music and a view in the evening."
+     },
+     {
+      "key": "G",
+      "text": "You want to swim without going outside."
+     },
+     {
+      "key": "H",
+      "text": "You are travelling with small children for a week or more."
+     },
+     {
+      "key": "I",
+      "text": "You want a hotel that organises day trips by bus."
+     },
+     {
+      "key": "J",
+      "text": "You want to stay near the airport for an early flight."
+     }
+    ]
+   },
+   "items": [
+    {
+     "number": 7,
+     "task_type": "matching_with_extras",
+     "correct": "G",
+     "stem": "Text 7",
+     "explanation": {
+      "en": "The hotel has 'an indoor swimming pool'.",
+      "uz": "Mehmonxonada 'yopiq basseyn' bor.",
+      "ru": "В отеле есть «крытый бассейн»."
+     }
+    },
+    {
+     "number": 8,
+     "task_type": "matching_with_extras",
+     "correct": "D",
+     "stem": "Text 8",
+     "explanation": {
+      "en": "Small (five rooms), the owner cooks breakfast, guests feel 'like part of the family'.",
+      "uz": "Kichik (5 xona), egasi nonushta tayyorlaydi, mehmonlar o‘zini 'oila a’zosidek' his qiladi.",
+      "ru": "Маленький (5 комнат), хозяйка готовит завтрак, гости чувствуют себя «членами семьи»."
+     }
+    },
+    {
+     "number": 9,
+     "task_type": "matching_with_extras",
+     "correct": "E",
+     "stem": "Text 9",
+     "explanation": {
+      "en": "Beds 'from $10 a night' and travellers find others to share a taxi.",
+      "uz": "Joylar 'kechasiga 10 dollardan', sayohatchilar birga taksi olish uchun hamroh topadi.",
+      "ru": "Места «от 10 долларов за ночь», путешественники находят попутчиков на такси."
+     }
+    },
+    {
+     "number": 10,
+     "task_type": "matching_with_extras",
+     "correct": "C",
+     "stem": "Text 10",
+     "explanation": {
+      "en": "'There is no Wi-Fi… it is a real escape.'",
+      "uz": "'Wi-Fi yo‘q… haqiqiy dam olish.'",
+      "ru": "«Wi-Fi нет… настоящий побег»."
+     }
+    },
+    {
+     "number": 11,
+     "task_type": "matching_with_extras",
+     "correct": "B",
+     "stem": "Text 11",
+     "explanation": {
+      "en": "Meeting rooms by the hour, a large desk and fast internet in every room.",
+      "uz": "Soatbay majlis xonalari, har xonada katta stol va tez internet.",
+      "ru": "Переговорные на час, большой стол и быстрый интернет в каждом номере."
+     }
+    },
+    {
+     "number": 12,
+     "task_type": "matching_with_extras",
+     "correct": "A",
+     "stem": "Text 12",
+     "explanation": {
+      "en": "Guests join a pottery class and make their own bowl.",
+      "uz": "Mehmonlar kulolchilik darsiga qatnashib, o‘z kosasini yasaydi.",
+      "ru": "Гости посещают урок гончарства и делают свою миску."
+     }
+    },
+    {
+     "number": 13,
+     "task_type": "matching_with_extras",
+     "correct": "H",
+     "stem": "Text 13",
+     "explanation": {
+      "en": "Family apartments with a playground, free cots, and cheaper weekly prices.",
+      "uz": "Bolalar maydonchasi, bepul beshik va arzonroq haftalik narx.",
+      "ru": "Детская площадка, бесплатные кроватки, недельные цены дешевле."
+     }
+    },
+    {
+     "number": 14,
+     "task_type": "matching_with_extras",
+     "correct": "F",
+     "stem": "Text 14",
+     "explanation": {
+      "en": "Live music at sunset on the rooftop, with a view of the blue domes.",
+      "uz": "Quyosh botishida tomda jonli musiqa va ko‘k gumbazlar manzarasi.",
+      "ru": "Живая музыка на закате на крыше и вид на голубые купола."
+     }
+    }
+   ]
+  },
+  {
+   "slug": "m2-r3-teenagers-and-sleep",
+   "exam_part": "R3",
+   "level": "B2",
+   "title": "Why teenagers need more sleep",
+   "instructions": {
+    "en": "Read the text and choose the correct heading for each paragraph from the list of headings below. There are more headings than paragraphs, so you will not use all of them. You cannot use any heading more than once."
+   },
+   "stimulus": {
+    "title": "Why teenagers need more sleep",
+    "paragraphs": [
+     {
+      "label": "I",
+      "text": "For most of history, people slept when it got dark and woke when it got light. Electric light changed that in little more than a century. Today, surveys in many countries show that teenagers sleep between one and two hours less on school nights than teenagers did fifty years ago."
+     },
+     {
+      "label": "II",
+      "text": "Many parents think their children simply choose to stay up late. In fact, during the teenage years the body's internal clock moves later. The hormone that makes us sleepy is released around two hours later than in younger children, so a fifteen-year-old who goes to bed at ten often lies awake for a long time."
+     },
+     {
+      "label": "III",
+      "text": "Phones and tablets make the situation worse. The blue light from their screens tells the brain that it is still daytime, and messages and videos keep the mind active. Doctors recommend switching off all screens at least an hour before bed, but very few teenagers do this."
+     },
+     {
+      "label": "IV",
+      "text": "The effects of too little sleep are serious. Tired students find it harder to concentrate and remember information, and they are more likely to feel anxious or irritable. Research has also linked short sleep with weaker immunity and a higher risk of accidents, especially for young drivers."
+     },
+     {
+      "label": "V",
+      "text": "Some schools have responded by starting lessons later. When a group of schools in one American city moved the start time from 7:30 to 8:30, students slept on average forty minutes longer, attendance improved, and test results rose. Teachers reported that students were more awake in morning classes."
+     },
+     {
+      "label": "VI",
+      "text": "Experts agree, however, that school timetables are only part of the answer. Teenagers can help themselves by keeping a regular bedtime, even at weekends, getting daylight in the morning and avoiding caffeine in the afternoon. Small habits, repeated every day, make the biggest difference."
+     }
+    ],
+    "optionsTitle": "List of headings",
+    "options": [
+     {
+      "key": "A",
+      "text": "A biological reason"
+     },
+     {
+      "key": "B",
+      "text": "A change in school hours"
+     },
+     {
+      "key": "C",
+      "text": "Losing sleep over the decades"
+     },
+     {
+      "key": "D",
+      "text": "Why sleep is good for sport"
+     },
+     {
+      "key": "E",
+      "text": "Everyday steps students can take"
+     },
+     {
+      "key": "F",
+      "text": "The price of tiredness"
+     },
+     {
+      "key": "G",
+      "text": "Technology keeps us awake"
+     },
+     {
+      "key": "H",
+      "text": "How animals sleep"
+     }
+    ]
+   },
+   "items": [
+    {
+     "number": 15,
+     "task_type": "matching_with_extras",
+     "correct": "C",
+     "stem": "Paragraph I",
+     "explanation": {
+      "en": "Teenagers today sleep one to two hours less than fifty years ago.",
+      "uz": "Bugungi o‘smirlar 50 yil oldingidan 1–2 soat kam uxlaydi.",
+      "ru": "Сегодняшние подростки спят на 1–2 часа меньше, чем 50 лет назад."
+     }
+    },
+    {
+     "number": 16,
+     "task_type": "matching_with_extras",
+     "correct": "A",
+     "stem": "Paragraph II",
+     "explanation": {
+      "en": "The body's internal clock moves later; the sleep hormone is released later.",
+      "uz": "Organizmning ichki soati kechroqqa suriladi; uyqu gormoni kechroq ajraladi.",
+      "ru": "Внутренние часы сдвигаются; гормон сна выделяется позже."
+     }
+    },
+    {
+     "number": 17,
+     "task_type": "matching_with_extras",
+     "correct": "G",
+     "stem": "Paragraph III",
+     "explanation": {
+      "en": "Phones and blue light tell the brain it is still daytime.",
+      "uz": "Telefonlar va ko‘k nur miyaga hali kunduz deb aytadi.",
+      "ru": "Телефоны и синий свет «говорят» мозгу, что ещё день."
+     }
+    },
+    {
+     "number": 18,
+     "task_type": "matching_with_extras",
+     "correct": "F",
+     "stem": "Paragraph IV",
+     "explanation": {
+      "en": "The effects of little sleep: poor concentration, anxiety, weaker immunity, accidents.",
+      "uz": "Kam uyqu oqibatlari: diqqat pasayishi, xavotir, immunitet zaiflashuvi, baxtsiz hodisalar.",
+      "ru": "Последствия недосыпа: плохая концентрация, тревожность, слабый иммунитет, аварии."
+     }
+    },
+    {
+     "number": 19,
+     "task_type": "matching_with_extras",
+     "correct": "B",
+     "stem": "Paragraph V",
+     "explanation": {
+      "en": "Schools moved the start time from 7:30 to 8:30.",
+      "uz": "Maktablar dars boshlanishini 7:30 dan 8:30 ga ko‘chirdi.",
+      "ru": "Школы перенесли начало уроков с 7:30 на 8:30."
+     }
+    },
+    {
+     "number": 20,
+     "task_type": "matching_with_extras",
+     "correct": "E",
+     "stem": "Paragraph VI",
+     "explanation": {
+      "en": "Regular bedtime, morning daylight, no afternoon caffeine: small daily habits.",
+      "uz": "Muntazam uyqu vaqti, ertalabki yorug‘lik, kunduzi kofeinsiz: kichik kundalik odatlar.",
+      "ru": "Режим сна, утренний свет, без кофеина днём: маленькие ежедневные привычки."
+     }
+    }
+   ]
+  },
+  {
+   "slug": "m2-r4-bread-project",
+   "exam_part": "R4",
+   "level": "B2",
+   "title": "Nothing goes to waste",
+   "instructions": {
+    "en": "Read the following text for questions 21–29."
+   },
+   "stimulus": {
+    "title": "Nothing goes to waste",
+    "passage": "Dilnoza Karimova was nineteen and studying economics when she noticed a problem in her neighbourhood in Fergana. Every week, the small bakeries on her street threw away bags of bread that had not been sold, while just a few kilometres away, families in the newer districts struggled to pay for food. 'It seemed crazy,' she remembers. 'The bread was good. It was just a day old.'\n\nHer first idea was simple. With two friends, she collected the unsold bread every evening on bicycles and took it to a community centre, where families could pick it up for free. The bakers were happy to help, although at first some of them were worried that people would stop buying fresh bread if they could get yesterday's for nothing. That never happened.\n\nWithin a year, the project had grown from three bakeries to forty, and bicycles were no longer enough. Dilnoza wrote a short programme that let bakers record in the evening how much bread they had left, so that volunteers could plan their routes. A local car dealer lent the group a small van. 'The technology was very basic,' she says, 'but it saved us hours every night.'\n\nNot everything went smoothly. In the second winter, when roads were icy, the van broke down twice, and for three weeks the volunteers went back to carrying bread on foot. Several of them left, and Dilnoza admits she thought about giving up. What kept her going, she says, were the notes that children at the community centre left for the volunteers, thanking them in brightly coloured pencil.\n\nToday the project, now called Non Bor ('There is bread'), works in three cities and has started collecting fruit and vegetables from markets too. Dilnoza graduated last summer and has turned down two job offers from banks to run it full-time. She believes the idea could work anywhere. 'You don't need a big budget,' she says. 'You need people who notice what is being wasted, and who are not too embarrassed to ask for it.'",
+    "sections": [
+     {
+      "from": 21,
+      "to": 24,
+      "instructions": "For questions 21–24, choose the correct answer A, B, C or D."
+     },
+     {
+      "from": 25,
+      "to": 29,
+      "instructions": "For questions 25–29, decide if the following statements agree with the information given in the text."
+     }
+    ]
+   },
+   "items": [
+    {
+     "number": 21,
+     "task_type": "mcq",
+     "correct": "B",
+     "stem": "What gave Dilnoza the idea for the project?",
+     "options": [
+      {
+       "key": "A",
+       "text": "She worked part-time in a bakery."
+      },
+      {
+       "key": "B",
+       "text": "She saw good food being thrown away near people who needed it."
+      },
+      {
+       "key": "C",
+       "text": "Her economics teacher gave the class a project."
+      },
+      {
+       "key": "D",
+       "text": "Her own family could not afford bread."
+      }
+     ],
+     "explanation": {
+      "en": "Bakeries threw away unsold bread 'while… families… struggled to pay for food'.",
+      "uz": "Novvoyxonalar sotilmagan nonni tashlardi, holbuki oilalar ovqat uchun pul topishga qiynalardi.",
+      "ru": "Пекарни выбрасывали непроданный хлеб, «а семьи… с трудом платили за еду»."
+     }
+    },
+    {
+     "number": 22,
+     "task_type": "mcq",
+     "correct": "D",
+     "stem": "At the start, some bakers were worried that",
+     "options": [
+      {
+       "key": "A",
+       "text": "the bread would be too old to eat."
+      },
+      {
+       "key": "B",
+       "text": "volunteers would not come every evening."
+      },
+      {
+       "key": "C",
+       "text": "the community centre was too far away."
+      },
+      {
+       "key": "D",
+       "text": "free bread would reduce their sales."
+      }
+     ],
+     "explanation": {
+      "en": "They worried 'people would stop buying fresh bread if they could get yesterday's for nothing'.",
+      "uz": "Ular 'odamlar kechagi nonni tekin olsa, yangi non sotib olmay qo‘yadi' deb xavotirlangan.",
+      "ru": "Они боялись, что «люди перестанут покупать свежий хлеб, если вчерашний будет бесплатным»."
+     }
+    },
+    {
+     "number": 23,
+     "task_type": "mcq",
+     "correct": "A",
+     "stem": "Dilnoza's computer programme helped the group to",
+     "options": [
+      {
+       "key": "A",
+       "text": "organise the volunteers' routes."
+      },
+      {
+       "key": "B",
+       "text": "sell bread to new customers."
+      },
+      {
+       "key": "C",
+       "text": "find a car dealer."
+      },
+      {
+       "key": "D",
+       "text": "pay the volunteers."
+      }
+     ],
+     "explanation": {
+      "en": "Bakers recorded leftover bread 'so that volunteers could plan their routes'.",
+      "uz": "Novvoylar qolgan nonni yozib qo‘ygan, 'shunda ko‘ngillilar yo‘nalishini rejalashtira olgan'.",
+      "ru": "Пекари записывали остатки, «чтобы волонтёры могли планировать маршруты»."
+     }
+    },
+    {
+     "number": 24,
+     "task_type": "mcq",
+     "correct": "C",
+     "stem": "What does Dilnoza say is most important for a project like hers?",
+     "options": [
+      {
+       "key": "A",
+       "text": "a large amount of money"
+      },
+      {
+       "key": "B",
+       "text": "modern technology"
+      },
+      {
+       "key": "C",
+       "text": "people who notice waste and ask for help"
+      },
+      {
+       "key": "D",
+       "text": "support from banks"
+      }
+     ],
+     "explanation": {
+      "en": "'You need people who notice what is being wasted, and who are not too embarrassed to ask for it.'",
+      "uz": "'Nimalar isrof bo‘layotganini sezadigan va so‘rashdan uyalmaydigan odamlar kerak.'",
+      "ru": "«Нужны люди, которые замечают, что пропадает, и не стесняются об этом попросить»."
+     }
+    },
+    {
+     "number": 25,
+     "task_type": "tfni",
+     "correct": "B",
+     "stem": "Dilnoza started the project on her own.",
+     "explanation": {
+      "en": "False: she started it 'with two friends'.",
+      "uz": "Noto‘g‘ri: u 'ikki do‘sti bilan' boshlagan.",
+      "ru": "Неверно: она начала «с двумя друзьями»."
+     }
+    },
+    {
+     "number": 26,
+     "task_type": "tfni",
+     "correct": "A",
+     "stem": "The bakers' fears about losing customers turned out to be wrong.",
+     "explanation": {
+      "en": "True: 'That never happened.'",
+      "uz": "To‘g‘ri: 'Bunday bo‘lmadi.'",
+      "ru": "Верно: «Этого так и не случилось»."
+     }
+    },
+    {
+     "number": 27,
+     "task_type": "tfni",
+     "correct": "C",
+     "stem": "The car dealer later became a volunteer himself.",
+     "explanation": {
+      "en": "No information: the text only says he lent a van.",
+      "uz": "Ma’lumot yo‘q: faqat furgon bergani aytilgan.",
+      "ru": "Нет информации: сказано лишь, что он одолжил фургон."
+     }
+    },
+    {
+     "number": 28,
+     "task_type": "tfni",
+     "correct": "B",
+     "stem": "All the volunteers stayed with the project during the difficult winter.",
+     "explanation": {
+      "en": "False: 'Several of them left.'",
+      "uz": "Noto‘g‘ri: 'Ulardan bir nechtasi ketdi.'",
+      "ru": "Неверно: «Несколько из них ушли»."
+     }
+    },
+    {
+     "number": 29,
+     "task_type": "tfni",
+     "correct": "A",
+     "stem": "Dilnoza has refused jobs in banking in order to work on the project.",
+     "explanation": {
+      "en": "True: she 'has turned down two job offers from banks to run it full-time'.",
+      "uz": "To‘g‘ri: u loyihani boshqarish uchun 'banklardan ikki ish taklifini rad etgan'.",
+      "ru": "Верно: она «отказалась от двух предложений банков», чтобы заниматься проектом."
+     }
+    }
+   ]
+  },
+  {
+   "slug": "m2-r5-ten-thousand-hours",
+   "exam_part": "R5",
+   "level": "C1",
+   "title": "The 10,000-hour myth",
+   "instructions": {
+    "en": "Read the following text for questions 30–35."
+   },
+   "stimulus": {
+    "title": "The 10,000-hour myth",
+    "passage": "In 1993 a psychologist named Anders Ericsson published a study of violin students in Berlin. The best performers, he found, had practised for around 10,000 hours by the age of twenty, while those who were merely good had practised considerably less. Years later, the figure was popularised in a best-selling book, and the so-called '10,000-hour rule' became one of the most widely repeated ideas about success: talent, it seemed, was largely a matter of time spent practising.\n\nEricsson himself was frustrated by this interpretation. The number, he pointed out, was an average, not a threshold; some of the violinists had practised far more, others far less. More importantly, his research concerned not just any practice but what he called 'deliberate practice': focused, effortful work on specific weaknesses, usually guided by a teacher and accompanied by immediate feedback. Playing pieces one already knows, however many hours it takes, does not qualify.\n\nSubsequent research has complicated the picture further. A large analysis published in 2014 combined the results of 88 studies and found that deliberate practice explained about 26 percent of the differences in performance in games such as chess, 21 percent in music and 18 percent in sports. In education and professions the figure was below 5 percent. Practice clearly matters, the authors concluded, but it is far from the whole story.\n\nWhat else matters? Researchers point to factors such as the age at which training begins, working memory, personality and, in sport, physical characteristics that no amount of practice can change. Opportunity also plays a role: a gifted child who never has access to a piano or a chessboard will not become a pianist or a grandmaster.\n\nNone of this means that effort is pointless. For most of us, the goal is not to become the best in the world but to become noticeably better than we are, and here the principles of deliberate practice remain valuable. The lesson of the research is perhaps less exciting than the original rule, but more useful: it is not simply how long you practise that counts, but how.",
+    "sections": [
+     {
+      "from": 30,
+      "to": 33,
+      "instructions": "For questions 30–33, fill in the missing information in the numbered spaces. Write no more than ONE WORD and/or A NUMBER for each question."
+     },
+     {
+      "from": 34,
+      "to": 35,
+      "instructions": "For questions 34–35, choose the correct answer A, B, C or D."
+     }
+    ]
+   },
+   "items": [
+    {
+     "number": 30,
+     "task_type": "gap_fill_open",
+     "accepted": [
+      "violin"
+     ],
+     "rule": "ONE WORD and/or A NUMBER",
+     "explanation": {
+      "en": "Ericsson studied 'violin students in Berlin'.",
+      "uz": "Ericsson 'Berlindagi violin talabalarini' o‘rgangan.",
+      "ru": "Эрикссон изучал «студентов-скрипачей (violin) в Берлине»."
+     },
+     "stem": "Ericsson's original study was based on (30) ________ students in Berlin."
+    },
+    {
+     "number": 31,
+     "task_type": "gap_fill_open",
+     "accepted": [
+      "feedback"
+     ],
+     "rule": "ONE WORD and/or A NUMBER",
+     "explanation": {
+      "en": "Deliberate practice is 'accompanied by immediate feedback'.",
+      "uz": "Maqsadli mashq 'darhol feedback bilan' birga keladi.",
+      "ru": "Целенаправленная практика сопровождается «немедленной feedback»."
+     },
+     "stem": "Deliberate practice usually includes a teacher and immediate (31) ________."
+    },
+    {
+     "number": 32,
+     "task_type": "gap_fill_open",
+     "accepted": [
+      "88",
+      "eighty-eight"
+     ],
+     "rule": "ONE WORD and/or A NUMBER",
+     "explanation": {
+      "en": "The 2014 analysis 'combined the results of 88 studies'.",
+      "uz": "2014-yilgi tahlil '88 ta tadqiqot natijalarini' birlashtirgan.",
+      "ru": "Анализ 2014 года «объединил результаты 88 исследований»."
+     },
+     "stem": "The 2014 analysis looked at the results of (32) ________ different studies."
+    },
+    {
+     "number": 33,
+     "task_type": "gap_fill_open",
+     "accepted": [
+      "music"
+     ],
+     "rule": "ONE WORD and/or A NUMBER",
+     "explanation": {
+      "en": "Practice explained 21 percent of differences in music.",
+      "uz": "Musiqada mashq farqlarning 21 foizini tushuntirgan.",
+      "ru": "В музыке практика объясняла 21 процент различий."
+     },
+     "stem": "Practice explained a larger share of performance differences in chess than in (33) ________ or sports."
+    },
+    {
+     "number": 34,
+     "task_type": "mcq",
+     "correct": "B",
+     "stem": "Why was Ericsson frustrated with the '10,000-hour rule'?",
+     "options": [
+      {
+       "key": "A",
+       "text": "He thought the number should be higher."
+      },
+      {
+       "key": "B",
+       "text": "It misrepresented both the number and the type of practice he studied."
+      },
+      {
+       "key": "C",
+       "text": "The book did not mention his name."
+      },
+      {
+       "key": "D",
+       "text": "He believed talent was more important than practice."
+      }
+     ],
+     "explanation": {
+      "en": "He said the number was an average, not a threshold, and that his research concerned 'deliberate practice', not any practice.",
+      "uz": "U son o‘rtacha ekanini va tadqiqot har qanday emas, 'deliberate practice' haqida ekanini aytgan.",
+      "ru": "Он указывал, что число – среднее, а не порог, и что речь шла о «deliberate practice», а не любой практике."
+     }
+    },
+    {
+     "number": 35,
+     "task_type": "mcq",
+     "correct": "D",
+     "stem": "What is the writer's main conclusion?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Practice is a waste of time for most people."
+      },
+      {
+       "key": "B",
+       "text": "Only people with natural talent can improve."
+      },
+      {
+       "key": "C",
+       "text": "The 10,000-hour rule is basically correct."
+      },
+      {
+       "key": "D",
+       "text": "The quality of practice matters more than the amount."
+      }
+     ],
+     "explanation": {
+      "en": "'It is not simply how long you practise that counts, but how.'",
+      "uz": "'Qancha vaqt emas, qanday mashq qilish muhim.'",
+      "ru": "«Важно не только сколько вы тренируетесь, но и как»."
+     }
+    }
+   ]
+  }
+ ]
+}

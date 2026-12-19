@@ -363,7 +363,8 @@
     "importButton": "Импортировать учебный контент",
     "importing": "Импорт…",
     "importDone": "Импортировано: тем по грамматике — {topics} ({exercises} вопросов), слов — {words}, наборов Writing — {writingSets}, наборов Speaking — {speakingSets}.",
-    "importError": "Импортировать контент может только администратор платформы."
+    "importError": "Импортировать контент может только администратор платформы.",
+    "importDone2": "Reading: {readingSets} наборов ({questions} вопросов). Создано или обновлено пробных экзаменов: {mocks}."
   },
   "assign": {
     "title": "Задания",

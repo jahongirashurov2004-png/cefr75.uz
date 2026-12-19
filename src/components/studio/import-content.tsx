@@ -24,6 +24,7 @@ export function ImportContentButton({ lang, t }: { lang: string; t: Record<strin
       {res && !("error" in res) && (
         <div className="mt-2 text-sm">
           <p className="text-mint-600">✓ {fill(t.importDone, { topics: res.topics, exercises: res.exercises, words: res.words, writingSets: res.writingSets, speakingSets: res.speakingSets })}</p>
+          <p className="text-mint-600">✓ {fill(t.importDone2, { readingSets: res.readingSets, questions: res.questions, mocks: res.mocks })}</p>
           {res.skipped.map((s) => (
             <p key={s} className="text-danger-600">⚠ {s}</p>
           ))}

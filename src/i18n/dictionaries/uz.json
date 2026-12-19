@@ -363,7 +363,8 @@
     "importButton": "O‘quv kontentini import qilish",
     "importing": "Import qilinmoqda…",
     "importDone": "{topics} ta grammatika mavzusi ({exercises} ta savol), {words} ta so‘z, {writingSets} ta Writing va {speakingSets} ta Speaking to‘plami import qilindi.",
-    "importError": "Kontentni faqat platforma administratori import qila oladi."
+    "importError": "Kontentni faqat platforma administratori import qila oladi.",
+    "importDone2": "Reading: {readingSets} ta to‘plam ({questions} ta savol). Yaratilgan yoki yangilangan mock imtihonlar: {mocks}."
   },
   "assign": {
     "title": "Topshiriqlar",

@@ -1,0 +1,767 @@
+{
+ "_note": "CEFR75.uz original practice material. Reading set 02 (one set per official part R1–R5). Format: Stage 1 spec, A4.",
+ "purpose": "practice",
+ "groups": [
+  {
+   "slug": "r1-why-we-yawn",
+   "exam_part": "R1",
+   "level": "B1",
+   "title": "Why do we yawn?",
+   "instructions": {
+    "en": "Read the text. Fill in each gap with ONE word. You must use a word which is somewhere in the rest of the text."
+   },
+   "stimulus": {
+    "title": "Why do we yawn?",
+    "passage": "Everybody yawns. Babies yawn before they are even born, and many animals yawn too, from cats and dogs to fish and birds. Scientists still do not fully agree about why we do it, but today many of them focus on the brain, not on the lungs.\n\nFor a long time people believed that we yawn because our body needs more (1) ________. The idea was simple: when we are tired, we breathe slowly, so we open our mouths wide to take in extra air. However, experiments have shown that people who breathe air with extra oxygen do not yawn less.\n\nMany researchers now think that yawning helps to cool the (2) ________. When we yawn, we take in a large amount of cool air, and the blood that goes to the brain becomes a little cooler. A cool brain works better, so a yawn may help us to stay awake and to (3) ________ on what we are doing.\n\nAnother interesting fact is that yawning is catching. If you see someone yawn, or even read about it, you will probably (4) ________ too. You may be doing it right now! People yawn more when they see a friend or a family member yawn than when they see a (5) ________ do it. Even dogs catch yawns from their owners, but rarely from a stranger. For this reason, some scientists believe that catching a yawn is connected with feeling close to other people.\n\nSo the next time you yawn in a lesson, you can tell your teacher that you are not bored: your brain is simply trying to stay cool and (6) ________."
+   },
+   "items": [
+    {
+     "number": 1,
+     "task_type": "gap_fill_open",
+     "accepted": [
+      "oxygen"
+     ],
+     "rule": "ONE WORD",
+     "explanation": {
+      "en": "The old idea was about breathing: experiments tested people who breathe air 'with extra oxygen'.",
+      "uz": "Eski fikr nafas olish haqida edi: tajribalarda 'qo‘shimcha oxygen bor' havo bilan nafas olgan odamlar tekshirilgan.",
+      "ru": "Старая идея касалась дыхания: в опытах проверяли людей, дышавших воздухом «с дополнительным oxygen»."
+     }
+    },
+    {
+     "number": 2,
+     "task_type": "gap_fill_open",
+     "accepted": [
+      "brain"
+     ],
+     "rule": "ONE WORD",
+     "explanation": {
+      "en": "The next sentences say the blood going to the brain becomes cooler and 'a cool brain works better'.",
+      "uz": "Keyingi gaplarda miyaga boradigan qon sovishi va 'sovuq brain yaxshiroq ishlashi' aytilgan.",
+      "ru": "Далее сказано, что кровь, идущая к мозгу, охлаждается, и «холодный brain работает лучше»."
+     }
+    },
+    {
+     "number": 3,
+     "task_type": "gap_fill_open",
+     "accepted": [
+      "focus"
+     ],
+     "rule": "ONE WORD",
+     "explanation": {
+      "en": "We need a verb that goes with 'on': 'focus on'. Paragraph 1 uses it: scientists 'focus on the brain'.",
+      "uz": "'on' bilan keladigan fe’l kerak: focus on. 1-xatboshida: olimlar 'focus on the brain'.",
+      "ru": "Нужен глагол с «on»: focus on. В 1-м абзаце: учёные «focus on the brain»."
+     }
+    },
+    {
+     "number": 4,
+     "task_type": "gap_fill_open",
+     "accepted": [
+      "yawn"
+     ],
+     "rule": "ONE WORD",
+     "explanation": {
+      "en": "Yawning is catching: if you see someone yawn, you will probably yawn too.",
+      "uz": "Esnash yuqumli: kimdir esnaganini ko‘rsangiz, siz ham yawn qilasiz.",
+      "ru": "Зевота заразна: увидев, как кто-то зевает, вы тоже, скорее всего, yawn."
+     }
+    },
+    {
+     "number": 5,
+     "task_type": "gap_fill_open",
+     "accepted": [
+      "stranger"
+     ],
+     "rule": "ONE WORD",
+     "explanation": {
+      "en": "The contrast is a friend or family member vs someone we don't know. The next sentence uses the word: 'rarely from a stranger'.",
+      "uz": "Do‘st yoki oila a’zosi va notanish odam o‘rtasidagi qarama-qarshilik. Keyingi gapda: 'rarely from a stranger'.",
+      "ru": "Противопоставление: друг или родственник и незнакомец. В следующем предложении: «rarely from a stranger»."
+     }
+    },
+    {
+     "number": 6,
+     "task_type": "gap_fill_open",
+     "accepted": [
+      "awake"
+     ],
+     "rule": "ONE WORD",
+     "explanation": {
+      "en": "Paragraph 3 says a yawn may help us 'to stay awake'.",
+      "uz": "3-xatboshida esnash 'stay awake' ga yordam berishi aytilgan.",
+      "ru": "В 3-м абзаце: зевок помогает «stay awake»."
+     }
+    }
+   ]
+  },
+  {
+   "slug": "r2-weekend-jobs",
+   "exam_part": "R2",
+   "level": "B1",
+   "title": "Weekend jobs for students",
+   "instructions": {
+    "en": "Read the texts 7–14 and the statements A–J. Decide which text matches the situation described in the statements. Each statement can be used ONCE only. There are TWO extra statements which you do not need to use."
+   },
+   "stimulus": {
+    "texts": [
+     {
+      "number": 7,
+      "title": "Café Assistant",
+      "body": "Our busy café near the university needs friendly students to serve coffee and cakes on Saturdays and Sundays from 9 to 3. No experience needed – we train you on your first day. Free lunch on every shift."
+     },
+     {
+      "number": 8,
+      "title": "Maths Helper",
+      "body": "Good at maths? Help primary-school children with their homework in our learning centre on Saturday mornings. You must be at least 17 and have a certificate from school showing top marks in maths."
+     },
+     {
+      "number": 9,
+      "title": "Market Stall",
+      "body": "Sell fresh fruit with our family at the Sunday market. The work starts very early – at 5 am – but finishes at noon, so you have the rest of the day free. Pay is in cash at the end of each day."
+     },
+     {
+      "number": 10,
+      "title": "Football Coach",
+      "body": "Our children's football club is looking for a young assistant coach for Saturday afternoon training. You should play football yourself. We pay for a coaching course, and after it you receive an official certificate."
+     },
+     {
+      "number": 11,
+      "title": "Social Media Helper",
+      "body": "A small online clothes shop needs someone to take photos of products and post them on Instagram. Work from home, any time you like at the weekend, about six hours in total."
+     },
+     {
+      "number": 12,
+      "title": "Museum Guide",
+      "body": "The city history museum needs volunteers to show visitors around on Sundays. Guides must speak good English or Russian. The job is unpaid, but you get free entry to all museum events and a reference letter."
+     },
+     {
+      "number": 13,
+      "title": "Dog Walker",
+      "body": "Busy families in our neighbourhood need someone to walk their dogs on Saturday and Sunday mornings. Each walk takes an hour. You must love animals and be ready to go out in any weather."
+     },
+     {
+      "number": 14,
+      "title": "Event Staff",
+      "body": "We organise weddings and birthday parties and need extra staff for Saturday evenings. Jobs include setting tables and helping guests. Smart clothes are provided. Work often finishes after midnight."
+     }
+    ],
+    "optionsTitle": "Statements",
+    "options": [
+     {
+      "key": "A",
+      "text": "You want to work with animals outside."
+     },
+     {
+      "key": "B",
+      "text": "You want to earn money without leaving your house."
+     },
+     {
+      "key": "C",
+      "text": "You want a job where you are given a qualification after training."
+     },
+     {
+      "key": "D",
+      "text": "You want to use your foreign languages, even if you are not paid."
+     },
+     {
+      "key": "E",
+      "text": "You want a job with free food."
+     },
+     {
+      "key": "F",
+      "text": "You want to finish work by midday so you can relax in the afternoon."
+     },
+     {
+      "key": "G",
+      "text": "You don't mind working late at night."
+     },
+     {
+      "key": "H",
+      "text": "You are very good at a school subject and want to teach children."
+     },
+     {
+      "key": "I",
+      "text": "You want a job that lasts for the whole summer holiday."
+     },
+     {
+      "key": "J",
+      "text": "You want to work with computers in an office."
+     }
+    ]
+   },
+   "items": [
+    {
+     "number": 7,
+     "task_type": "matching_with_extras",
+     "correct": "E",
+     "stem": "Text 7",
+     "explanation": {
+      "en": "The café gives 'free lunch on every shift'.",
+      "uz": "Kafe 'har smenada bepul tushlik' beradi.",
+      "ru": "Кафе даёт «бесплатный обед в каждую смену»."
+     }
+    },
+    {
+     "number": 8,
+     "task_type": "matching_with_extras",
+     "correct": "H",
+     "stem": "Text 8",
+     "explanation": {
+      "en": "You need top marks in maths and you help primary-school children.",
+      "uz": "Matematikadan a’lo baho kerak va boshlang‘ich sinf bolalariga yordam berasiz.",
+      "ru": "Нужны отличные оценки по математике, вы помогаете младшим школьникам."
+     }
+    },
+    {
+     "number": 9,
+     "task_type": "matching_with_extras",
+     "correct": "F",
+     "stem": "Text 9",
+     "explanation": {
+      "en": "Work starts at 5 am but 'finishes at noon, so you have the rest of the day free'.",
+      "uz": "Ish soat 5 da boshlanadi, lekin 'tushda tugaydi, kunning qolgan qismi bo‘sh'.",
+      "ru": "Работа с 5 утра, но «заканчивается в полдень, остаток дня свободен»."
+     }
+    },
+    {
+     "number": 10,
+     "task_type": "matching_with_extras",
+     "correct": "C",
+     "stem": "Text 10",
+     "explanation": {
+      "en": "They pay for a coaching course and 'you receive an official certificate'.",
+      "uz": "Murabbiylik kursi to‘lanadi va 'rasmiy sertifikat olasiz'.",
+      "ru": "Оплачивают курс тренера, и «вы получаете официальный сертификат»."
+     }
+    },
+    {
+     "number": 11,
+     "task_type": "matching_with_extras",
+     "correct": "B",
+     "stem": "Text 11",
+     "explanation": {
+      "en": "'Work from home': taking photos and posting them online.",
+      "uz": "'Uydan ishlash': fotosurat olish va internetga joylash.",
+      "ru": "«Работа из дома»: фото товаров и публикации в сети."
+     }
+    },
+    {
+     "number": 12,
+     "task_type": "matching_with_extras",
+     "correct": "D",
+     "stem": "Text 12",
+     "explanation": {
+      "en": "Guides must speak English or Russian, and 'the job is unpaid'.",
+      "uz": "Gidlar ingliz yoki rus tilida gapirishi kerak, 'ish haq to‘lanmaydi'.",
+      "ru": "Гиды должны говорить по-английски или по-русски, «работа не оплачивается»."
+     }
+    },
+    {
+     "number": 13,
+     "task_type": "matching_with_extras",
+     "correct": "A",
+     "stem": "Text 13",
+     "explanation": {
+      "en": "Walking dogs outside 'in any weather' – you must love animals.",
+      "uz": "Itlarni 'har qanday ob-havoda' sayr qildirish – hayvonlarni sevish kerak.",
+      "ru": "Выгуливать собак «в любую погоду» – нужно любить животных."
+     }
+    },
+    {
+     "number": 14,
+     "task_type": "matching_with_extras",
+     "correct": "G",
+     "stem": "Text 14",
+     "explanation": {
+      "en": "'Work often finishes after midnight.'",
+      "uz": "'Ish ko‘pincha yarim tundan keyin tugaydi.'",
+      "ru": "«Работа часто заканчивается после полуночи»."
+     }
+    }
+   ]
+  },
+  {
+   "slug": "r3-board-games-are-back",
+   "exam_part": "R3",
+   "level": "B2",
+   "title": "Board games are back",
+   "instructions": {
+    "en": "Read the text and choose the correct heading for each paragraph from the list of headings below. There are more headings than paragraphs, so you will not use all of them. You cannot use any heading more than once."
+   },
+   "stimulus": {
+    "title": "Board games are back",
+    "paragraphs": [
+     {
+      "label": "I",
+      "text": "Ten years ago, many people thought board games belonged in the past, together with cassette players and paper maps. Today, cafés where you can play them are opening in cities around the world, including Tashkent. Sales of new games have grown every year for more than a decade, and some games now sell millions of copies."
+     },
+     {
+      "label": "II",
+      "text": "Part of the reason is our tiredness with screens. After a day of looking at a laptop and a phone, many young adults want an activity that does not need a battery. Sitting round a table, touching real cards and pieces, feels different from tapping a screen, and players say it helps them to switch off."
+     },
+     {
+      "label": "III",
+      "text": "Board games are also a way to spend time with people face to face. In a game you have to talk, negotiate and sometimes argue – all with the person sitting opposite you. Several players told us that they have made new friends at games cafés, something that rarely happens when they play online."
+     },
+     {
+      "label": "IV",
+      "text": "Modern games are very different from the ones our grandparents played. Instead of simply throwing dice and moving forward, players build cities, trade goods or work together to stop a disease spreading. Many of them have beautiful artwork and complicated rules that take an hour to learn."
+     },
+     {
+      "label": "V",
+      "text": "Teachers have noticed the trend too. Some schools use games to practise maths, history or foreign languages, and research suggests that children who play strategy games regularly get better at planning and solving problems. 'They don't realise they are learning,' one teacher said."
+     },
+     {
+      "label": "VI",
+      "text": "Not everyone is convinced that the boom will last. Some shop owners worry that prices are rising too fast – a popular game can cost as much as a new pair of shoes – and that families will stop buying them. But for now, the tables in the games cafés are full every evening."
+     }
+    ],
+    "optionsTitle": "List of headings",
+    "options": [
+     {
+      "key": "A",
+      "text": "Learning without noticing"
+     },
+     {
+      "key": "B",
+      "text": "A comeback nobody expected"
+     },
+     {
+      "key": "C",
+      "text": "Simple rules for everyone"
+     },
+     {
+      "key": "D",
+      "text": "A break from technology"
+     },
+     {
+      "key": "E",
+      "text": "Will it continue?"
+     },
+     {
+      "key": "F",
+      "text": "Real people, real conversations"
+     },
+     {
+      "key": "G",
+      "text": "How the games have changed"
+     },
+     {
+      "key": "H",
+      "text": "The oldest game in the world"
+     }
+    ]
+   },
+   "items": [
+    {
+     "number": 15,
+     "task_type": "matching_with_extras",
+     "correct": "B",
+     "stem": "Paragraph I",
+     "explanation": {
+      "en": "Board games were thought to belong 'in the past', but now cafés are opening and sales are growing: an unexpected comeback.",
+      "uz": "Stol o‘yinlari 'o‘tmishga tegishli' deb hisoblangan, endi esa kafelar ochilmoqda: kutilmagan qaytish.",
+      "ru": "Настольные игры считали «делом прошлого», а теперь открываются кафе и растут продажи: неожиданное возвращение."
+     }
+    },
+    {
+     "number": 16,
+     "task_type": "matching_with_extras",
+     "correct": "D",
+     "stem": "Paragraph II",
+     "explanation": {
+      "en": "People are tired of screens and want an activity 'that does not need a battery'.",
+      "uz": "Odamlar ekrandan charchagan va 'batareya kerak bo‘lmagan' mashg‘ulot xohlaydi.",
+      "ru": "Люди устали от экранов и хотят занятие, «которому не нужна батарейка»."
+     }
+    },
+    {
+     "number": 17,
+     "task_type": "matching_with_extras",
+     "correct": "F",
+     "stem": "Paragraph III",
+     "explanation": {
+      "en": "Face to face: talking and arguing with the person opposite, making new friends.",
+      "uz": "Yuzma-yuz: qarshingizdagi odam bilan gaplashish, yangi do‘stlar orttirish.",
+      "ru": "Лицом к лицу: разговоры с человеком напротив, новые друзья."
+     }
+    },
+    {
+     "number": 18,
+     "task_type": "matching_with_extras",
+     "correct": "G",
+     "stem": "Paragraph IV",
+     "explanation": {
+      "en": "Modern games are 'very different' from older ones: building cities, trading, complicated rules.",
+      "uz": "Zamonaviy o‘yinlar eskilaridan 'juda farq qiladi': shahar qurish, savdo, murakkab qoidalar.",
+      "ru": "Современные игры «сильно отличаются»: строительство городов, торговля, сложные правила."
+     }
+    },
+    {
+     "number": 19,
+     "task_type": "matching_with_extras",
+     "correct": "A",
+     "stem": "Paragraph V",
+     "explanation": {
+      "en": "Schools use games and children learn 'without realising' it.",
+      "uz": "Maktablar o‘yinlardan foydalanadi, bolalar 'sezmasdan' o‘rganadi.",
+      "ru": "Школы используют игры, дети учатся, «не замечая этого»."
+     }
+    },
+    {
+     "number": 20,
+     "task_type": "matching_with_extras",
+     "correct": "E",
+     "stem": "Paragraph VI",
+     "explanation": {
+      "en": "'Not everyone is convinced that the boom will last.'",
+      "uz": "'Bu shov-shuv davom etishiga hamma ham ishonmaydi.'",
+      "ru": "«Не все уверены, что бум продлится»."
+     }
+    }
+   ]
+  },
+  {
+   "slug": "r4-first-year-village-school",
+   "exam_part": "R4",
+   "level": "B2",
+   "title": "My first year in a village school",
+   "instructions": {
+    "en": "Read the following text for questions 21–29."
+   },
+   "stimulus": {
+    "title": "My first year in a village school",
+    "passage": "When I finished university, I was offered two jobs: one in a famous school in the capital, and one in a small village school three hours away by bus. Everyone told me to choose the capital. I chose the village, mostly because the head teacher had written me a long, warm letter, while the other school had sent a short email.\n\nMy first week was a shock. The school had forty pupils, four teachers and one computer, which only worked when it was not raining. I had prepared lessons with videos and online games; none of them were possible. On the third day I sat in the empty classroom after school and seriously thought about catching the next bus home.\n\nWhat changed my mind was a boy called Sardor. He was eleven and he had never spoken a word of English in class. One morning he brought me a notebook full of English words he had copied from the labels of products in his father's shop – 'washing powder', 'sunflower oil', 'best before'. He wanted to know what they meant. That notebook became our first textbook.\n\nOver the next months I learned to teach with what the village had. We wrote dialogues about buying bread, made posters from old newspapers and recorded songs on my phone. Parents started to come to the school on Fridays to watch the children perform short plays in English, and the head teacher began to call these afternoons 'our theatre'.\n\nI stayed for three years, longer than I had planned. When I finally moved to a school in the city, I took Sardor's notebook with me – he gave it to me on my last day. I still use it in my lessons when I want to show my students that a language is not something you find only in books: it is all around us, even on a bottle of oil.",
+    "sections": [
+     {
+      "from": 21,
+      "to": 24,
+      "instructions": "For questions 21–24, choose the correct answer A, B, C or D."
+     },
+     {
+      "from": 25,
+      "to": 29,
+      "instructions": "For questions 25–29, decide if the following statements agree with the information given in the text."
+     }
+    ]
+   },
+   "items": [
+    {
+     "number": 21,
+     "task_type": "mcq",
+     "correct": "C",
+     "stem": "Why did the writer choose the village school?",
+     "options": [
+      {
+       "key": "A",
+       "text": "It was closer to her family."
+      },
+      {
+       "key": "B",
+       "text": "Her friends advised her to go there."
+      },
+      {
+       "key": "C",
+       "text": "She liked the way the head teacher wrote to her."
+      },
+      {
+       "key": "D",
+       "text": "It offered a better salary."
+      }
+     ],
+     "explanation": {
+      "en": "She chose it 'mostly because the head teacher had written me a long, warm letter'.",
+      "uz": "U asosan 'direktor uzun, samimiy xat yozgani' uchun tanlagan.",
+      "ru": "Она выбрала её «в основном потому, что директор написал длинное тёплое письмо»."
+     }
+    },
+    {
+     "number": 22,
+     "task_type": "mcq",
+     "correct": "A",
+     "stem": "During her first week, the writer",
+     "options": [
+      {
+       "key": "A",
+       "text": "could not use the lessons she had prepared."
+      },
+      {
+       "key": "B",
+       "text": "had too many pupils in each class."
+      },
+      {
+       "key": "C",
+       "text": "missed the bus home several times."
+      },
+      {
+       "key": "D",
+       "text": "had problems with the other teachers."
+      }
+     ],
+     "explanation": {
+      "en": "Her lessons used videos and online games and 'none of them were possible'.",
+      "uz": "Darslari video va onlayn o‘yinlarga asoslangan edi va 'ularning hech biri imkonsiz edi'.",
+      "ru": "Её уроки были с видео и онлайн-играми, и «ничего из этого не было возможно»."
+     }
+    },
+    {
+     "number": 23,
+     "task_type": "mcq",
+     "correct": "D",
+     "stem": "Sardor's notebook contained",
+     "options": [
+      {
+       "key": "A",
+       "text": "his homework from previous years."
+      },
+      {
+       "key": "B",
+       "text": "dialogues he had written himself."
+      },
+      {
+       "key": "C",
+       "text": "words his teacher had given him."
+      },
+      {
+       "key": "D",
+       "text": "English words from products in a shop."
+      }
+     ],
+     "explanation": {
+      "en": "He had copied words 'from the labels of products in his father's shop'.",
+      "uz": "U so‘zlarni 'otasining do‘konidagi mahsulot yorliqlaridan' ko‘chirgan.",
+      "ru": "Он переписал слова «с этикеток товаров в магазине отца»."
+     }
+    },
+    {
+     "number": 24,
+     "task_type": "mcq",
+     "correct": "B",
+     "stem": "What does the writer want to show her students today?",
+     "options": [
+      {
+       "key": "A",
+       "text": "That old notebooks are better than textbooks."
+      },
+      {
+       "key": "B",
+       "text": "That English can be found in everyday life."
+      },
+      {
+       "key": "C",
+       "text": "That village schools are better than city schools."
+      },
+      {
+       "key": "D",
+       "text": "That pupils should work in shops."
+      }
+     ],
+     "explanation": {
+      "en": "A language 'is all around us, even on a bottle of oil'.",
+      "uz": "Til 'atrofimizda, hatto yog‘ shishasida ham bor'.",
+      "ru": "Язык «повсюду, даже на бутылке масла»."
+     }
+    },
+    {
+     "number": 25,
+     "task_type": "tfni",
+     "correct": "B",
+     "stem": "Most people advised the writer to take the job in the village.",
+     "explanation": {
+      "en": "False: 'Everyone told me to choose the capital.'",
+      "uz": "Noto‘g‘ri: 'Hamma menga poytaxtni tanlashni aytdi.'",
+      "ru": "Неверно: «Все советовали мне выбрать столицу»."
+     }
+    },
+    {
+     "number": 26,
+     "task_type": "tfni",
+     "correct": "A",
+     "stem": "The school's computer did not always work.",
+     "explanation": {
+      "en": "True: it 'only worked when it was not raining'.",
+      "uz": "To‘g‘ri: u 'faqat yomg‘ir yog‘maganda ishlardi'.",
+      "ru": "Верно: он «работал, только когда не было дождя»."
+     }
+    },
+    {
+     "number": 27,
+     "task_type": "tfni",
+     "correct": "C",
+     "stem": "Sardor's father could speak English well.",
+     "explanation": {
+      "en": "No information: the text only says his father had a shop.",
+      "uz": "Ma’lumot yo‘q: matnda faqat otasining do‘koni borligi aytilgan.",
+      "ru": "Нет информации: сказано только, что у отца был магазин."
+     }
+    },
+    {
+     "number": 28,
+     "task_type": "tfni",
+     "correct": "A",
+     "stem": "Parents came to school to see their children act in English.",
+     "explanation": {
+      "en": "True: parents came on Fridays 'to watch the children perform short plays in English'.",
+      "uz": "To‘g‘ri: ota-onalar juma kunlari 'bolalarning ingliz tilidagi spektakllarini ko‘rish uchun' kelishgan.",
+      "ru": "Верно: родители приходили по пятницам «смотреть, как дети играют короткие пьесы на английском»."
+     }
+    },
+    {
+     "number": 29,
+     "task_type": "tfni",
+     "correct": "B",
+     "stem": "The writer left the village after one year, as she had planned.",
+     "explanation": {
+      "en": "False: she stayed 'for three years, longer than I had planned'.",
+      "uz": "Noto‘g‘ri: u 'rejalashtirganimdan uzoqroq, uch yil' qoldi.",
+      "ru": "Неверно: она осталась «на три года, дольше, чем планировала»."
+     }
+    }
+   ]
+  },
+  {
+   "slug": "r5-music-and-memory",
+   "exam_part": "R5",
+   "level": "C1",
+   "title": "Music and memory",
+   "instructions": {
+    "en": "Read the following text for questions 30–35."
+   },
+   "stimulus": {
+    "title": "Music and memory",
+    "passage": "Most people have had the experience of hearing a few notes of an old song and suddenly remembering not only every word, but also where they were and how they felt the first time they heard it. Psychologists have long been interested in this phenomenon, and recent research suggests that the connection between music and memory is unusually strong and surprisingly durable.\n\nOne reason appears to be that music activates many different areas of the brain at the same time. Listening to a familiar tune involves regions that process sound, movement, emotion and language, so a single song is stored in several places rather than one. When one of these routes is damaged, others may remain open. This may explain a striking observation from care homes: patients with advanced dementia, who are often unable to recognise their own relatives, can sometimes sing the songs of their youth from beginning to end.\n\nEmotion plays a central role. Events that make us feel strongly are remembered better than neutral ones, and music is one of the most reliable ways of producing emotion. Studies of so-called 'reminiscence bumps' show that the songs adults remember most vividly are usually those they heard between the ages of about 10 and 30, a period when people form their identity and experience many emotional 'firsts'.\n\nThese findings have practical applications. Some hospitals now create personal playlists for elderly patients, which nurses report can reduce anxiety and make patients more willing to communicate. In education, setting information to a melody – the way children learn the alphabet – can help learners remember lists of facts, although researchers warn that it works better for memorising than for understanding.\n\nNone of this means that music is a magic key to memory. The effects vary greatly from person to person, and a song that brings back happy memories for one listener may trigger painful ones for another. Nevertheless, the evidence suggests that the songs we love are more than entertainment: they are part of the way we remember who we are.",
+    "sections": [
+     {
+      "from": 30,
+      "to": 33,
+      "instructions": "For questions 30–33, fill in the missing information in the numbered spaces. Write no more than ONE WORD and/or A NUMBER for each question."
+     },
+     {
+      "from": 34,
+      "to": 35,
+      "instructions": "For questions 34–35, choose the correct answer A, B, C or D."
+     }
+    ]
+   },
+   "items": [
+    {
+     "number": 30,
+     "task_type": "gap_fill_open",
+     "accepted": [
+      "areas",
+      "regions"
+     ],
+     "rule": "ONE WORD and/or A NUMBER",
+     "stem": "A familiar song uses several different (30) ________ of the brain, so it is stored in more than one place.",
+     "explanation": {
+      "en": "'Music activates many different areas of the brain' (also called 'regions').",
+      "uz": "'Musiqa miyaning ko‘plab turli areas qismlarini faollashtiradi' (regions ham deyilgan).",
+      "ru": "«Музыка активирует много разных areas мозга» (также regions)."
+     }
+    },
+    {
+     "number": 31,
+     "task_type": "gap_fill_open",
+     "accepted": [
+      "dementia"
+     ],
+     "rule": "ONE WORD and/or A NUMBER",
+     "stem": "Some people with serious (31) ________ can still sing songs from when they were young.",
+     "explanation": {
+      "en": "'Patients with advanced dementia… can sometimes sing the songs of their youth'.",
+      "uz": "'Og‘ir dementia bilan og‘rigan bemorlar… yoshlik qo‘shiqlarini kuylay olishadi'.",
+      "ru": "«Пациенты с тяжёлой dementia… иногда могут петь песни своей юности»."
+     }
+    },
+    {
+     "number": 32,
+     "task_type": "gap_fill_open",
+     "accepted": [
+      "30",
+      "thirty"
+     ],
+     "rule": "ONE WORD and/or A NUMBER",
+     "stem": "Adults remember best the songs they heard between the ages of about 10 and (32) ________.",
+     "explanation": {
+      "en": "'Between the ages of about 10 and 30'.",
+      "uz": "'Taxminan 10 va 30 yosh oralig‘ida'.",
+      "ru": "«В возрасте примерно от 10 до 30 лет»."
+     }
+    },
+    {
+     "number": 33,
+     "task_type": "gap_fill_open",
+     "accepted": [
+      "anxiety"
+     ],
+     "rule": "ONE WORD and/or A NUMBER",
+     "stem": "Personal playlists can help elderly patients to feel less (33) ________.",
+     "explanation": {
+      "en": "Nurses report playlists 'can reduce anxiety'.",
+      "uz": "Hamshiralar pleylistlar 'anxiety ni kamaytirishi mumkin'ligini aytishadi.",
+      "ru": "Медсёстры отмечают, что плейлисты «могут уменьшить anxiety»."
+     }
+    },
+    {
+     "number": 34,
+     "task_type": "mcq",
+     "correct": "C",
+     "stem": "What do researchers say about learning facts with a melody?",
+     "options": [
+      {
+       "key": "A",
+       "text": "It is the best way to understand new ideas."
+      },
+      {
+       "key": "B",
+       "text": "It only works for young children."
+      },
+      {
+       "key": "C",
+       "text": "It helps memory more than understanding."
+      },
+      {
+       "key": "D",
+       "text": "It should replace normal teaching."
+      }
+     ],
+     "explanation": {
+      "en": "It 'works better for memorising than for understanding'.",
+      "uz": "U 'tushunishdan ko‘ra yodlash uchun yaxshiroq ishlaydi'.",
+      "ru": "Это «лучше работает для запоминания, чем для понимания»."
+     }
+    },
+    {
+     "number": 35,
+     "task_type": "mcq",
+     "correct": "B",
+     "stem": "What is the writer's main purpose in the final paragraph?",
+     "options": [
+      {
+       "key": "A",
+       "text": "to warn people not to listen to sad songs"
+      },
+      {
+       "key": "B",
+       "text": "to give a balanced conclusion about music and memory"
+      },
+      {
+       "key": "C",
+       "text": "to argue that music can cure memory problems"
+      },
+      {
+       "key": "D",
+       "text": "to describe the writer's favourite songs"
+      }
+     ],
+     "explanation": {
+      "en": "It admits limits ('not… a magic key', effects vary) but concludes songs are part of how we remember who we are: a balanced conclusion.",
+      "uz": "Cheklovlarni tan oladi ('sehrli kalit emas'), lekin qo‘shiqlar xotiramizning bir qismi degan xulosaga keladi: muvozanatli xulosa.",
+      "ru": "Признаёт ограничения («не волшебный ключ»), но заключает, что песни – часть нашей памяти: взвешенный вывод."
+     }
+    }
+   ]
+  }
+ ]
+}

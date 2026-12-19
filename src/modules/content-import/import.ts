@@ -5,15 +5,17 @@ import { validateSpeakingSet, validateWritingSet, type SpeakingSetFile, type Wri
 import { createAdminClient } from "@/lib/supabase/admin";
 import { saveDoc, setStatus, stableId } from "@/modules/library/store";
 import { validateVocabList, type VocabListFile } from "@/modules/library/types";
-import { GRAMMAR_FILES, SPEAKING_FILES, VOCAB_FILES, WRITING_FILES } from "./bundle";
+import { GRAMMAR_FILES, MOCKS_FILES, READING_FILES, SPEAKING_FILES, VOCAB_FILES, WRITING_FILES } from "./bundle";
+import { importGroupFiles, importMocks } from "./groups-import";
+import type { GroupFile, MockFile } from "./mock-validate";
 
 export { stableId };
 
-export type ImportReport = { topics: number; exercises: number; words: number; writingSets: number; speakingSets: number; skipped: string[] };
+export type ImportReport = { topics: number; exercises: number; words: number; writingSets: number; speakingSets: number; readingSets: number; questions: number; mocks: number; skipped: string[] };
 
 /** Loads (or updates) every bundled content file as published content. Re-running is safe. */
 export async function importLearningContent(authorId: string): Promise<ImportReport> {
-  const report: ImportReport = { topics: 0, exercises: 0, words: 0, writingSets: 0, speakingSets: 0, skipped: [] };
+  const report: ImportReport = { topics: 0, exercises: 0, words: 0, writingSets: 0, speakingSets: 0, readingSets: 0, questions: 0, mocks: 0, skipped: [] };
   const opts = { status: "published" as const, authorId, fromFile: true };
 
   for (const t of GRAMMAR_FILES as unknown as GrammarTopicFile[]) {
@@ -62,6 +64,12 @@ export async function importLearningContent(authorId: string): Promise<ImportRep
     if ("error" in r) report.skipped.push(`${s.slug}: ${r.error}`);
     else report.speakingSets++;
   }
+  // Reading sets, then the mocks made from them (writing/speaking sets above must exist first).
+  const groupFiles = READING_FILES as unknown as GroupFile[];
+  const r = await importGroupFiles(groupFiles, authorId, report.skipped);
+  report.readingSets = r.sets;
+  report.questions = r.questions;
+  report.mocks = await importMocks(MOCKS_FILES as unknown as MockFile[], groupFiles, authorId, report.skipped);
   await createAdminClient().from("audit_log").insert({ actor_id: authorId, action: "content.import", entity: "learning_content", details: report });
   return report;
 }
