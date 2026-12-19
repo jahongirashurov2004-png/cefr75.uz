@@ -25,6 +25,11 @@
             "en": "The text contrasts 'rest for the body' with work for another part of us; the next sentence says 'the brain sorts the information'.",
             "uz": "Matnda 'tana uchun dam olish' boshqa a’zo uchun ish bilan solishtiriladi; keyingi gapda 'the brain sorts the information' deyilgan.",
             "ru": "В тексте «отдых для тела» противопоставлен работе для другого органа; следующее предложение говорит: «the brain sorts the information»."
+          },
+          "hint": {
+            "en": "Paragraph 1. You need a noun – which part of us 'sorts the information' while we sleep? Read the next sentence.",
+            "uz": "1-xatboshi. Ot kerak – uxlayotganimizda ma’lumotni qaysi a’zomiz saralaydi? Keyingi gapni o‘qing.",
+            "ru": "Абзац 1. Нужно существительное: какая часть нас «сортирует информацию» во сне? Прочитайте следующее предложение."
           }
         },
         {
@@ -38,6 +43,11 @@
             "en": "The gap is compared with 'adults' and followed by 'young people', so the word is 'teenagers' (used in the first paragraph).",
             "uz": "Bo‘shliq 'adults' (kattalar) bilan solishtirilgan va 'young people' bilan davom etadi, demak so‘z – 'teenagers' (birinchi xatboshida bor).",
             "ru": "Пропуск сравнивается со словом «adults», а затем идёт «young people», значит нужно «teenagers» (оно есть в первом абзаце)."
+          },
+          "hint": {
+            "en": "Paragraph 2. Who needs more sleep than adults? Look back at the last sentence of paragraph 1 for this group of people.",
+            "uz": "2-xatboshi. Kattalardan ko‘ra kim ko‘proq uxlashi kerak? 1-xatboshining oxirgi gapida shu guruh tilga olingan.",
+            "ru": "Абзац 2. Кому нужно больше сна, чем взрослым? Эта группа людей названа в последнем предложении абзаца 1."
           }
         },
         {
@@ -51,6 +61,11 @@
             "en": "'This ___' refers back to 'the light from phones' in the previous sentence.",
             "uz": "'This ___' oldingi gapdagi 'the light from phones' ga ishora qiladi.",
             "ru": "«This ___» отсылает к «the light from phones» из предыдущего предложения."
+          },
+          "hint": {
+            "en": "Paragraph 2. 'This ______' refers back to something in the sentence just before it. What comes from phones?",
+            "uz": "2-xatboshi. 'This ______' oldingi gapdagi narsaga ishora qiladi. Telefonlardan nima chiqadi?",
+            "ru": "Абзац 2. «This ______» отсылает к предыдущему предложению. Что исходит от телефонов?"
           }
         },
         {
@@ -64,6 +79,11 @@
             "en": "We remember 'information'; the word appears in paragraph 1 ('the information it has collected').",
             "uz": "Biz 'information' (ma’lumot)ni eslab qolamiz; bu so‘z 1-xatboshida bor.",
             "ru": "Запоминаем «information» (информацию); это слово есть в 1-м абзаце."
+          },
+          "hint": {
+            "en": "Paragraph 3. You need a noun after 'remember new'. Paragraph 1 says what the brain sorts and keeps.",
+            "uz": "3-xatboshi. 'remember new' dan keyin ot kerak. 1-xatboshida miya nimani saralab saqlashi aytilgan.",
+            "ru": "Абзац 3. После «remember new» нужно существительное. В абзаце 1 сказано, что мозг сортирует и сохраняет."
           }
         },
         {
@@ -78,6 +98,11 @@
             "en": "Doctors advise putting the phones away, because their light keeps the brain awake (paragraph 2).",
             "uz": "Shifokorlar telefonlarni chetga qo‘yishni maslahat beradi, chunki ularning yorug‘ligi miyani uyg‘otib turadi (2-xatboshi).",
             "ru": "Врачи советуют убрать телефоны, потому что их свет не даёт мозгу уснуть (2-й абзац)."
+          },
+          "hint": {
+            "en": "Paragraph 4. What should we put away before bed? Paragraph 2 explains which object makes it hard to fall asleep.",
+            "uz": "4-xatboshi. Uxlashdan oldin nimani chetga qo‘yish kerak? 2-xatboshida uxlashga xalaqit beradigan narsa aytilgan.",
+            "ru": "Абзац 4. Что нужно убрать перед сном? В абзаце 2 сказано, какой предмет мешает заснуть."
           }
         },
         {
@@ -91,6 +116,11 @@
             "en": "Paragraph 3 says tired people find it difficult to 'remember'; after sleeping well they can remember facts more easily.",
             "uz": "3-xatboshida charchagan odamlar 'remember' qilishda qiynalishi aytilgan; yaxshi uxlagach, faktlarni osonroq eslab qolishadi.",
             "ru": "В 3-м абзаце сказано, что уставшим трудно «remember»; выспавшись, люди легче запоминают факты."
+          },
+          "hint": {
+            "en": "Paragraph 4. After 'can' you need a verb. Paragraph 3 uses it: tired people find it difficult to … new things.",
+            "uz": "4-xatboshi. 'can' dan keyin fe’l kerak. 3-xatboshida ishlatilgan: charchagan odamlarga yangi narsalarni … qiyin.",
+            "ru": "Абзац 4. После «can» нужен глагол. Он есть в абзаце 3: уставшим людям трудно … новое."
           }
         }
       ]
@@ -200,6 +230,11 @@
             "en": "Photography walks through the old city: a hobby practised outdoors.",
             "uz": "Eski shahar bo‘ylab fotosuratga olish sayri – ochiq havoda shug‘ullaniladigan hobbi.",
             "ru": "Фотопрогулки по старому городу – хобби на открытом воздухе."
+          },
+          "hint": {
+            "en": "Text 7: where does the group meet and walk – inside or outside? Find a statement about the place of the activity.",
+            "uz": "7-matn: guruh qayerda yig‘ilib, sayr qiladi – ichkaridami yoki tashqaridami? Mashg‘ulot joyi haqidagi gapni toping.",
+            "ru": "Текст 7: где группа встречается и гуляет – в помещении или на улице? Найдите утверждение о месте занятия."
           }
         },
         {
@@ -211,6 +246,11 @@
             "en": "Swimming sessions from 6:00 to 8:30, 'before work' – sport early in the morning.",
             "uz": "Suzish mashg‘ulotlari 6:00 dan 8:30 gacha, 'ishdan oldin' – erta tongda sport.",
             "ru": "Плавание с 6:00 до 8:30, «перед работой» – спорт рано утром."
+          },
+          "hint": {
+            "en": "Text 8: look at the times – when do member sessions start and finish?",
+            "uz": "8-matn: vaqtlarga qarang – a’zolar uchun mashg‘ulot qachon boshlanib, qachon tugaydi?",
+            "ru": "Текст 8: посмотрите на время – когда начинаются и заканчиваются занятия для членов клуба?"
           }
         },
         {
@@ -222,6 +262,11 @@
             "en": "Children aged 3 to 5 are very young children. It is not A: there is no mention of native speakers or online lessons.",
             "uz": "3–5 yoshli bolalar – juda kichik bolalar. A emas: ona tili egalari yoki onlayn darslar haqida gap yo‘q.",
             "ru": "Дети 3–5 лет – очень маленькие дети. Не A: нет речи о носителях языка или онлайн-уроках."
+          },
+          "hint": {
+            "en": "Text 9: how old are the children in these groups?",
+            "uz": "9-matn: bu guruhlardagi bolalar necha yoshda?",
+            "ru": "Текст 9: сколько лет детям в этих группах?"
           }
         },
         {
@@ -233,6 +278,11 @@
             "en": "Students find clients and 'work from their own living rooms' – earning money from home. It is not H: the course is in Uzbek.",
             "uz": "O‘quvchilar mijoz topib, 'o‘z uylaridan' ishlaydi – uydan pul topish. H emas: kurs o‘zbek tilida.",
             "ru": "Ученики находят клиентов и работают «из своей гостиной» – заработок из дома. Не H: курс на узбекском."
+          },
+          "hint": {
+            "en": "Text 10: read the last part – where do many former students work now?",
+            "uz": "10-matn: oxirgi qismini o‘qing – ko‘plab sobiq o‘quvchilar hozir qayerda ishlaydi?",
+            "ru": "Текст 10: прочитайте конец – где сейчас работают многие бывшие ученики?"
           }
         },
         {
@@ -244,6 +294,11 @@
             "en": "'Entry costs nothing' = learning without paying.",
             "uz": "'Entry costs nothing' = pul to‘lamasdan o‘rganish.",
             "ru": "«Entry costs nothing» = учиться бесплатно."
+          },
+          "hint": {
+            "en": "Text 11: what does it say about the price of entry?",
+            "uz": "11-matn: kirish narxi haqida nima deyilgan?",
+            "ru": "Текст 11: что сказано о стоимости входа?"
           }
         },
         {
@@ -255,6 +310,11 @@
             "en": "Korean, Indian and Japanese dishes – cooking food from other countries.",
             "uz": "Koreya, Hindiston va Yaponiya taomlari – boshqa mamlakatlar taomlarini pishirish.",
             "ru": "Корейские, индийские и японские блюда – кухня других стран."
+          },
+          "hint": {
+            "en": "Text 12: kimchi, curry, sushi – what do these have in common, and what do you do with them on the course?",
+            "uz": "12-matn: kimchi, curry, sushi – ularning umumiy jihati nima va kursda ular bilan nima qilasiz?",
+            "ru": "Текст 12: кимчи, карри, суши – что у них общего и что вы с ними делаете на курсе?"
           }
         },
         {
@@ -266,6 +326,11 @@
             "en": "An 'official document that employers recognise' after the exam is a certificate.",
             "uz": "Imtihondan so‘ng beriladigan 'ish beruvchilar tan oladigan rasmiy hujjat' – bu sertifikat.",
             "ru": "«Официальный документ, который признают работодатели» после экзамена – это сертификат."
+          },
+          "hint": {
+            "en": "Text 13: what do successful students receive at the end of the course?",
+            "uz": "13-matn: kurs oxirida muvaffaqiyatli o‘quvchilar nima oladi?",
+            "ru": "Текст 13: что получают успешные ученики в конце курса?"
           }
         },
         {
@@ -277,6 +342,11 @@
             "en": "Open at weekends, with something for parents, teenagers and little ones – an activity for the whole family.",
             "uz": "Dam olish kunlari ochiq, ota-onalar, o‘smirlar va kichkintoylar uchun – butun oila uchun mashg‘ulot.",
             "ru": "Открыт по выходным, есть занятия для родителей, подростков и малышей – отдых для всей семьи."
+          },
+          "hint": {
+            "en": "Text 14: who is the park for, and on which days is it open?",
+            "uz": "14-matn: park kimlar uchun va qaysi kunlari ochiq?",
+            "ru": "Текст 14: для кого этот парк и в какие дни он открыт?"
           }
         }
       ]
@@ -363,6 +433,11 @@
             "en": "The paragraph describes how cycling changed from 'a hobby for a few enthusiasts' to 'an ordinary way to travel'.",
             "uz": "Xatboshi velosipedning 'bir necha ishqibozlar hobbisi'dan 'oddiy yurish usuli'ga aylanganini tasvirlaydi.",
             "ru": "Абзац описывает, как велосипед из «хобби немногих» стал «обычным способом передвижения»."
+          },
+          "hint": {
+            "en": "Paragraph I compares cycling ten years ago with today. How has it changed?",
+            "uz": "I xatboshi o‘n yil oldingi velosipedni bugungi bilan solishtiradi. U qanday o‘zgargan?",
+            "ru": "Абзац I сравнивает велосипед десять лет назад и сегодня. Как всё изменилось?"
           }
         },
         {
@@ -374,6 +449,11 @@
             "en": "Heart, lungs and weight (body) plus sleep and stress (mind).",
             "uz": "Yurak, o‘pka va vazn (tana), shuningdek uyqu va stress (ruhiyat).",
             "ru": "Сердце, лёгкие и вес (тело), а также сон и стресс (психика)."
+          },
+          "hint": {
+            "en": "Paragraph II: doctors talk about the heart and lungs – and then about sleep and stress. Find a heading that covers both.",
+            "uz": "II xatboshi: shifokorlar yurak va o‘pka, keyin esa uyqu va stress haqida gapiradi. Ikkalasini qamrab oluvchi sarlavhani toping.",
+            "ru": "Абзац II: врачи говорят о сердце и лёгких, а затем о сне и стрессе. Найдите заголовок, который охватывает и то, и другое."
           }
         },
         {
@@ -385,6 +465,11 @@
             "en": "The paragraph is about cost: cheaper than fuel, no parking fees, money saved by students.",
             "uz": "Xatboshi xarajat haqida: yoqilg‘idan arzon, to‘xtash joyi uchun to‘lov yo‘q, talabalar pul tejaydi.",
             "ru": "Абзац о стоимости: дешевле бензина, нет платы за парковку, студенты экономят."
+          },
+          "hint": {
+            "en": "Paragraph III: look at the words about fuel, parking fees and bus fares. What is the main idea?",
+            "uz": "III xatboshi: yoqilg‘i, to‘xtash joyi to‘lovi va avtobus chiptasi haqidagi so‘zlarga qarang. Asosiy fikr nima?",
+            "ru": "Абзац III: обратите внимание на слова о топливе, парковке и проезде в автобусе. Какая главная мысль?"
           }
         },
         {
@@ -396,6 +481,11 @@
             "en": "Cars passing too closely, opening doors, difficult junctions: dangers on the road.",
             "uz": "Juda yaqindan o‘tadigan mashinalar, ochiladigan eshiklar, qiyin chorrahalar – yo‘ldagi xavflar.",
             "ru": "Машины проезжают слишком близко, открываются двери, сложные перекрёстки – опасности на дороге."
+          },
+          "hint": {
+            "en": "Paragraph IV lists problems cyclists have with cars and junctions. What kind of problems are they?",
+            "uz": "IV xatboshida velosipedchilarning mashinalar va chorrahalar bilan muammolari sanab o‘tilgan. Bu qanday muammolar?",
+            "ru": "В абзаце IV перечислены проблемы велосипедистов с машинами и перекрёстками. Что это за проблемы?"
           }
         },
         {
@@ -407,6 +497,11 @@
             "en": "Copenhagen and Amsterdam are examples that other cities can learn from.",
             "uz": "Kopengagen va Amsterdam – boshqa shaharlar o‘rganishi mumkin bo‘lgan misollar.",
             "ru": "Копенгаген и Амстердам – примеры, у которых могут учиться другие города."
+          },
+          "hint": {
+            "en": "Paragraph V mentions Copenhagen and Amsterdam. Why does the writer talk about these places?",
+            "uz": "V xatboshida Kopengagen va Amsterdam tilga olinadi. Muallif nega bu joylar haqida gapiradi?",
+            "ru": "В абзаце V упоминаются Копенгаген и Амстердам. Зачем автор говорит об этих местах?"
           }
         },
         {
@@ -418,6 +513,11 @@
             "en": "Summer heat, winter weather and how cyclists adapt: living with the climate.",
             "uz": "Yozgi issiq, qishki ob-havo va velosipedchilar qanday moslashishi – iqlim bilan yashash.",
             "ru": "Летняя жара, зимняя погода и то, как велосипедисты приспосабливаются, – жизнь с климатом."
+          },
+          "hint": {
+            "en": "Paragraph VI talks about summer heat and mild winters. Which heading is about this?",
+            "uz": "VI xatboshida yozgi issiq va yumshoq qish haqida gap boradi. Qaysi sarlavha shu haqda?",
+            "ru": "Абзац VI о летней жаре и мягкой зиме. Какой заголовок об этом?"
           }
         }
       ]
@@ -474,6 +574,11 @@
             "en": "She could watch 'as long as I stayed silent, which, for a seven-year-old, was a kind of torture'.",
             "uz": "U 'jim o‘tirsam' kuzatishi mumkin edi va bu 'yetti yoshli bola uchun qiynoq' edi.",
             "ru": "Ей разрешали смотреть, «если я молчала», а для семилетней это была «настоящая пытка»."
+          },
+          "hint": {
+            "en": "Paragraph 1, last sentence: what was the condition for being allowed to watch, and why was it hard for a child?",
+            "uz": "1-xatboshi, oxirgi gap: kuzatishga ruxsat berilishi uchun qanday shart bor edi va bu bola uchun nega qiyin edi?",
+            "ru": "Абзац 1, последнее предложение: при каком условии разрешали смотреть и почему ребёнку это было трудно?"
           }
         },
         {
@@ -503,6 +608,11 @@
             "en": "She could describe each design 'as if it were a story', e.g. a red border meant protection. A is wrong: she never used a written pattern.",
             "uz": "U har bir naqshni 'xuddi hikoya kabi' tushuntira olardi: masalan, qizil hoshiya himoyani anglatardi. A noto‘g‘ri: u hech qachon yozma naqshdan foydalanmagan.",
             "ru": "Она описывала каждый узор «как историю»: например, красная кайма означала защиту. A неверно: она никогда не пользовалась записанными схемами."
+          },
+          "hint": {
+            "en": "Paragraph 2: read what the grandmother said about the red border and the small tree.",
+            "uz": "2-xatboshi: buvisi qizil hoshiya va kichik daraxt haqida nima deganini o‘qing.",
+            "ru": "Абзац 2: прочитайте, что бабушка говорила о красной кайме и маленьком дереве."
           }
         },
         {
@@ -532,6 +642,11 @@
             "en": "'A carpet without mistakes has no soul' – the mistakes were deliberate and gave the carpet character.",
             "uz": "'Xatosiz gilamning ruhi yo‘q' – xatolar ataylab qoldirilgan va gilamga o‘ziga xoslik bergan.",
             "ru": "«У ковра без ошибок нет души» – ошибки были намеренными и придавали ковру характер."
+          },
+          "hint": {
+            "en": "Paragraph 3: what did she say about a carpet without mistakes?",
+            "uz": "3-xatboshi: u xatosiz gilam haqida nima degan?",
+            "ru": "Абзац 3: что она сказала о ковре без ошибок?"
           }
         },
         {
@@ -561,6 +676,11 @@
             "en": "'My grandmother refused every offer.'",
             "uz": "'My grandmother refused every offer' – buvisi barcha takliflarni rad etgan.",
             "ru": "«My grandmother refused every offer» – бабушка отказала всем."
+          },
+          "hint": {
+            "en": "Paragraph 5, last sentence: what did she do every time a dealer made an offer?",
+            "uz": "5-xatboshi, oxirgi gap: har safar sotuvchi taklif qilganda u nima qilgan?",
+            "ru": "Абзац 5, последнее предложение: что она делала каждый раз, когда торговец что-то предлагал?"
           }
         },
         {
@@ -572,6 +692,11 @@
             "en": "The text says the writer was seven, but it never says at what age the grandmother started weaving.",
             "uz": "Matnda muallif yetti yoshda bo‘lgani aytilgan, ammo buvisi necha yoshida to‘qishni boshlagani aytilmagan.",
             "ru": "В тексте сказано, что семь лет было автору, но не сказано, в каком возрасте начала ткать бабушка."
+          },
+          "hint": {
+            "en": "Paragraph 1 mentions the age of seven. Whose age is it – the grandmother's or the writer's? Does the text say when the grandmother started?",
+            "uz": "1-xatboshida yetti yosh tilga olinadi. Bu kimning yoshi – buvisinikimi yoki muallifnikimi? Buvisi qachon boshlagani aytilganmi?",
+            "ru": "В абзаце 1 упоминается возраст семь лет. Чей это возраст – бабушки или автора? Сказано ли, когда начала бабушка?"
           }
         },
         {
@@ -583,6 +708,11 @@
             "en": "False: it took her 'almost a year'.",
             "uz": "Noto‘g‘ri: bunga 'deyarli bir yil' ketgan.",
             "ru": "Неверно: на это уходил «почти год»."
+          },
+          "hint": {
+            "en": "Paragraph 3, first sentence: how long did a medium-sized carpet take? Compare it with the statement.",
+            "uz": "3-xatboshi, birinchi gap: o‘rtacha gilam qancha vaqt olgan? Buni gap bilan solishtiring.",
+            "ru": "Абзац 3, первое предложение: сколько времени занимал средний ковёр? Сравните с утверждением."
           }
         },
         {
@@ -594,6 +724,11 @@
             "en": "True: they were 'hung on walls in winter to keep rooms warm'.",
             "uz": "To‘g‘ri: ular 'qishda xonalarni issiq saqlash uchun devorga osilgan'.",
             "ru": "Верно: их «вешали на стены зимой, чтобы в комнатах было тепло»."
+          },
+          "hint": {
+            "en": "Paragraph 4 lists what the carpets were used for. Check each use.",
+            "uz": "4-xatboshida gilamlar nima uchun ishlatilgani sanab o‘tilgan. Har birini tekshiring.",
+            "ru": "В абзаце 4 перечислено, для чего использовались ковры. Проверьте каждый пункт."
           }
         },
         {
@@ -605,6 +740,11 @@
             "en": "No information: the text mentions tourists and a large offer, but not where that dealer came from.",
             "uz": "Ma’lumot yo‘q: matnda sayyohlar va katta taklif haqida aytilgan, lekin o‘sha sotuvchi qayerdan kelgani aytilmagan.",
             "ru": "Нет информации: упоминаются туристы и крупное предложение, но не сказано, откуда был этот торговец."
+          },
+          "hint": {
+            "en": "Paragraph 5: what does the text tell you about the dealer? Is anything said about where he came from?",
+            "uz": "5-xatboshi: matn sotuvchi haqida nima deydi? Uning qayerdan kelgani haqida biror narsa aytilganmi?",
+            "ru": "Абзац 5: что текст сообщает о торговце? Сказано ли что-нибудь о том, откуда он?"
           }
         },
         {
@@ -616,6 +756,11 @@
             "en": "False: her carpets 'take me even longer'.",
             "uz": "Noto‘g‘ri: uning gilamlari 'menga yanada ko‘proq vaqt oladi'.",
             "ru": "Неверно: её ковры «занимают у меня ещё больше времени»."
+          },
+          "hint": {
+            "en": "Last paragraph: compare how long the writer's carpets take with how long her grandmother's took.",
+            "uz": "Oxirgi xatboshi: muallifning gilamlari qancha vaqt olishini buvisiniki bilan solishtiring.",
+            "ru": "Последний абзац: сравните, сколько времени занимают ковры автора и сколько занимали ковры бабушки."
           }
         }
       ]
@@ -658,6 +803,11 @@
             "en": "'Linguists estimate that around seven thousand languages are spoken'. Write 7000 (a number).",
             "uz": "'Taxminan yetti ming til' – raqam bilan 7000 deb yozing.",
             "ru": "«Около семи тысяч языков» – запишите числом: 7000."
+          },
+          "hint": {
+            "en": "Paragraph 1, first sentence: the number is written in words. Write it as a number.",
+            "uz": "1-xatboshi, birinchi gap: son so‘z bilan yozilgan. Uni raqam bilan yozing.",
+            "ru": "Абзац 1, первое предложение: число написано словами. Запишите его цифрами."
           }
         },
         {
@@ -675,6 +825,11 @@
             "en": "'Languages rarely die because a community suddenly decides… More often, the process is gradual.'",
             "uz": "'Tillar kamdan-kam hollarda birdaniga yo‘qoladi… Ko‘pincha bu jarayon asta-sekin (gradual) kechadi.'",
             "ru": "«Языки редко исчезают внезапно… Чаще процесс постепенный (gradual).»"
+          },
+          "hint": {
+            "en": "Paragraph 2, first two sentences: the writer contrasts 'suddenly' with another word. You need an adjective.",
+            "uz": "2-xatboshi, dastlabki ikki gap: muallif 'suddenly' so‘zini boshqa so‘zga qarama-qarshi qo‘yadi. Sifat kerak.",
+            "ru": "Абзац 2, первые два предложения: автор противопоставляет «suddenly» другому слову. Нужно прилагательное."
           }
         },
         {
@@ -690,6 +845,11 @@
             "en": "'…their children will have better opportunities if they grow up speaking the dominant language'.",
             "uz": "'…agar farzandlari ustun tilda gapirib ulg‘aysa, ularda yaxshiroq imkoniyatlar (opportunities) bo‘ladi'.",
             "ru": "«…у их детей будет больше возможностей (opportunities), если они вырастут, говоря на доминирующем языке»."
+          },
+          "hint": {
+            "en": "Paragraph 2: what do parents believe their children will have if they speak the dominant language? You need a plural noun.",
+            "uz": "2-xatboshi: ota-onalar farzandlari hukmron tilda gapirsa, nimaga ega bo‘ladi deb o‘ylaydi? Ko‘plikdagi ot kerak.",
+            "ru": "Абзац 2: что, по мнению родителей, будет у детей, если они говорят на доминирующем языке? Нужно существительное во множественном числе."
           }
         },
         {
@@ -704,6 +864,11 @@
             "en": "'…the community loses part of its identity.'",
             "uz": "'…jamiyat o‘z o‘zligining (identity) bir qismini yo‘qotadi.'",
             "ru": "«…сообщество теряет часть своей идентичности (identity).»"
+          },
+          "hint": {
+            "en": "Paragraph 3, last sentence: there are two losses – one for scientists and one for the community.",
+            "uz": "3-xatboshi, oxirgi gap: ikki xil yo‘qotish bor – biri olimlar uchun, biri jamoa uchun.",
+            "ru": "Абзац 3, последнее предложение: две потери – одна для учёных, другая для общины."
           }
         },
         {
@@ -733,6 +898,11 @@
             "en": "Online dictionaries, recordings and social media groups are described as 'new tools' for small communities.",
             "uz": "Onlayn lug‘atlar, yozuvlar va ijtimoiy tarmoq guruhlari kichik jamoalar uchun 'yangi vositalar' sifatida tasvirlangan.",
             "ru": "Онлайн-словари, записи и группы в соцсетях описаны как «новые инструменты» для малых сообществ."
+          },
+          "hint": {
+            "en": "Paragraph 4: what new tools has technology given small communities, and what are they used for?",
+            "uz": "4-xatboshi: texnologiya kichik jamoalarga qanday yangi vositalar bergan va ular nima uchun ishlatiladi?",
+            "ru": "Абзац 4: какие новые инструменты технология дала небольшим общинам и для чего они используются?"
           }
         },
         {
@@ -762,6 +932,11 @@
             "en": "The passage describes how languages are lost, why the loss matters and what can be done – not only one of these details.",
             "uz": "Matn tillar qanday yo‘qolishi, bu nima uchun muhimligi va nima qilish mumkinligini tushuntiradi – faqat bitta tafsilotni emas.",
             "ru": "Текст объясняет, как исчезают языки, почему это важно и что можно сделать, – а не одну деталь."
+          },
+          "hint": {
+            "en": "Think about the whole text: paragraph 2 explains a process and paragraph 3 asks why it matters. Which option covers both?",
+            "uz": "Butun matn haqida o‘ylang: 2-xatboshi jarayonni tushuntiradi, 3-xatboshi esa bu nega muhimligini so‘raydi. Qaysi variant ikkalasini qamraydi?",
+            "ru": "Подумайте о тексте целиком: абзац 2 объясняет процесс, абзац 3 спрашивает, почему это важно. Какой вариант охватывает оба?"
           }
         }
       ]

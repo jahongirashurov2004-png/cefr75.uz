@@ -81,3 +81,30 @@ describe.each(groups.map((g) => [g.slug, g] as const))("%s", (_slug, g) => {
     });
   }
 });
+
+describe("hints", () => {
+  const byFile = files.map((f) => ({ f, d: JSON.parse(readFileSync(f, "utf8")) as { purpose?: string; groups: ContentGroup[] } }));
+  it("every practice question has a hint in uz, ru and en; mock papers have none", () => {
+    for (const { f, d } of byFile) {
+      for (const g of d.groups)
+        for (const it of g.items) {
+          if (d.purpose === "mock") expect(it.hint, `${path.basename(f)} ${g.slug} Q${it.number}`).toBeUndefined();
+          else for (const l of ["uz", "ru", "en"] as const) expect(it.hint?.[l]?.trim(), `${g.slug} Q${it.number} ${l}`).toBeTruthy();
+        }
+    }
+  });
+  it("are short", () => {
+    for (const g of groups) for (const it of g.items) for (const v of Object.values(it.hint ?? {})) expect((v as string).length, `${g.slug} Q${it.number}`).toBeLessThanOrEqual(400);
+  });
+  it("the validator rejects a hint that contains the answer", () => {
+    const g = structuredClone(groups.find((x) => x.slug === "r1-why-we-yawn")!);
+    g.items[0].hint = { en: "The answer is oxygen.", uz: "x", ru: "x" };
+    expect(validateSet(g).some((p) => p.code === "hintGivesAnswer" && p.q === 1)).toBe(true);
+    const m = structuredClone(groups.find((x) => x.slug === "r2-weekend-jobs")!);
+    m.items[0].hint = { en: "Look for: you want a job with free food.", uz: "x", ru: "x" };
+    expect(validateSet(m).some((p) => p.code === "hintGivesAnswer" && p.q === 7)).toBe(true);
+    const h = structuredClone(groups.find((x) => x.slug === "r1-why-we-yawn")!);
+    h.items[0].hint = { en: "Paragraph 2.", uz: "", ru: "" };
+    expect(validateSet(h).some((p) => p.code === "hintIncomplete")).toBe(true);
+  });
+});

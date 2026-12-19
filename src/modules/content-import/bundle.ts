@@ -24,6 +24,7 @@ import reading0 from "../../../content/reading/r1-r5-mock-02.json";
 import reading1 from "../../../content/reading/r1-r5-mock-03.json";
 import reading2 from "../../../content/reading/r1-r5-set-01.json";
 import reading3 from "../../../content/reading/r1-r5-set-02.json";
+import listening0 from "../../../content/listening/l1-l6-set-01.json";
 import mocks0 from "../../../content/mocks/mock-02.json";
 import mocks1 from "../../../content/mocks/mock-03.json";
 
@@ -32,5 +33,6 @@ export const VOCAB_FILES = [vocab0, vocab1, vocab2, vocab3, vocab4, vocab5, voca
 export const WRITING_FILES = [writing0, writing1, writing2];
 export const SPEAKING_FILES = [speaking0, speaking1];
 export const READING_FILES = [reading0, reading1, reading2, reading3];
+export const LISTENING_FILES = [listening0];
 export const MOCKS_FILES = [mocks0, mocks1];
-export const BUNDLED = {grammar: ["01-present-perfect-past-simple.json", "02-narrative-tenses.json", "03-future-forms.json", "04-conditionals-0-1-2.json", "05-third-mixed-conditionals.json", "06-passive-voice.json", "07-relative-clauses.json", "08-reported-speech.json"], vocab: ["city.json", "education.json", "environment.json", "health.json", "media.json", "technology.json", "travel.json", "work.json"], writing: ["practice-01-park.json", "practice-02-trip.json", "practice-03-course.json"], speaking: ["practice-01-free-time.json", "practice-02-cities.json"], reading: ["r1-r5-mock-02.json", "r1-r5-mock-03.json", "r1-r5-set-01.json", "r1-r5-set-02.json"], mocks: ["mock-02.json", "mock-03.json"]};
+export const BUNDLED = {grammar: ["01-present-perfect-past-simple.json", "02-narrative-tenses.json", "03-future-forms.json", "04-conditionals-0-1-2.json", "05-third-mixed-conditionals.json", "06-passive-voice.json", "07-relative-clauses.json", "08-reported-speech.json"], vocab: ["city.json", "education.json", "environment.json", "health.json", "media.json", "technology.json", "travel.json", "work.json"], writing: ["practice-01-park.json", "practice-02-trip.json", "practice-03-course.json"], speaking: ["practice-01-free-time.json", "practice-02-cities.json"], reading: ["r1-r5-mock-02.json", "r1-r5-mock-03.json", "r1-r5-set-01.json", "r1-r5-set-02.json"], listening: ["l1-l6-set-01.json"], mocks: ["mock-02.json", "mock-03.json"]};

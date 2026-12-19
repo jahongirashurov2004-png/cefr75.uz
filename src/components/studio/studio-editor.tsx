@@ -329,6 +329,18 @@ export function StudioEditor({
                     ))}
                   </div>
                 </details>
+                <details className="rounded-xl bg-surface p-3">
+                  <summary className="cursor-pointer text-sm font-medium">💡 {e.hints}</summary>
+                  <p className="mt-1 text-xs text-muted">{e.hintsHelp}</p>
+                  <div className="mt-2 grid gap-2">
+                    {([["uz", e.explUz], ["ru", e.explRu], ["en", e.explEn]] as const).map(([l, label]) => (
+                      <label key={l} className="block">
+                        <span className="mb-0.5 block text-xs font-medium text-muted">{label}</span>
+                        <textarea className={inputCls} rows={2} maxLength={400} value={item.hint?.[l] ?? ""} onChange={(ev) => updItem(item.number, (i) => { i.hint = { ...i.hint, [l]: ev.target.value }; })} />
+                      </label>
+                    ))}
+                  </div>
+                </details>
               </div>
             );
           })}

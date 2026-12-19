@@ -47,6 +47,7 @@ const setSchema = z.object({
         accepted: z.array(z.string().max(100)).max(10).optional(),
         rule: z.string().max(60).optional(),
         explanation: multi.optional(),
+        hint: multi.optional(),
       }),
     )
     .max(12),
@@ -95,6 +96,7 @@ async function writeSet(id: string, set: StudioSet) {
       stem: item.stem?.trim() || null,
       options: item.options ?? null,
       explanation: item.explanation ?? null,
+      hint: item.hint && Object.values(item.hint).some((v) => v?.trim()) ? item.hint : null,
     };
     let itemId = idByNumber.get(item.number);
     if (itemId) {

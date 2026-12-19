@@ -26,6 +26,8 @@ export type ProblemCode =
   | "keySelfCheck"
   | "matchingReuse"
   | "explanationMissing"
+  | "hintIncomplete"
+  | "hintGivesAnswer"
   | "wordNotInText"
   | "audioMissing"
   | "imageMissing"
@@ -115,6 +117,26 @@ export function validateSet(g: Pick<ContentGroup, "exam_part" | "title" | "stimu
 
     const missing = (["uz", "ru", "en"] as const).filter((l) => blank(item.explanation?.[l]));
     if (missing.length) out.push({ code: "explanationMissing", q, detail: missing.join(", ") });
+
+    // Hints are optional, but a hint is in all three languages and never contains the answer.
+    const hintLangs = (["uz", "ru", "en"] as const).filter((l) => !blank(item.hint?.[l]));
+    if (hintLangs.length && hintLangs.length < 3) {
+      out.push({ code: "hintIncomplete", q, detail: (["uz", "ru", "en"] as const).filter((l) => !hintLangs.includes(l)).join(", ") });
+    }
+    if (hintLangs.length) {
+      const all = hintLangs.map((l) => item.hint![l]!.toLowerCase()).join(" \n ");
+      const giveaways = isGap
+        ? (item.accepted ?? []).filter((a) => !blank(a))
+        : (() => {
+            const opts = SHARED_TYPES.has(item.task_type) ? (g.stimulus as { options?: { key: string; text: string }[] }).options : item.options;
+            const text = opts?.find((o) => o.key === item.correct)?.text?.trim();
+            return text && text !== item.correct ? [text] : [];
+          })();
+      for (const a of giveaways) {
+        const w = a.toLowerCase().replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+        if (new RegExp(`(^|[^\\p{L}\\p{N}])${w}($|[^\\p{L}\\p{N}])`, "u").test(all)) out.push({ code: "hintGivesAnswer", q, detail: a });
+      }
+    }
   }
 
   // Each matching option at most once

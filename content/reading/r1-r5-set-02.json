@@ -26,6 +26,11 @@
       "en": "The old idea was about breathing: experiments tested people who breathe air 'with extra oxygen'.",
       "uz": "Eski fikr nafas olish haqida edi: tajribalarda 'qo‘shimcha oxygen bor' havo bilan nafas olgan odamlar tekshirilgan.",
       "ru": "Старая идея касалась дыхания: в опытах проверяли людей, дышавших воздухом «с дополнительным oxygen»."
+     },
+     "hint": {
+      "en": "Paragraph 2: the old idea was about breathing. What gas do we breathe in? The word appears again later in the paragraph.",
+      "uz": "2-xatboshi: eski fikr nafas olish haqida edi. Biz qanday gazni nafas bilan olamiz? Bu so‘z xatboshida yana uchraydi.",
+      "ru": "Абзац 2: старая идея касалась дыхания. Какой газ мы вдыхаем? Это слово встречается дальше в абзаце."
      }
     },
     {
@@ -39,6 +44,11 @@
       "en": "The next sentences say the blood going to the brain becomes cooler and 'a cool brain works better'.",
       "uz": "Keyingi gaplarda miyaga boradigan qon sovishi va 'sovuq brain yaxshiroq ishlashi' aytilgan.",
       "ru": "Далее сказано, что кровь, идущая к мозгу, охлаждается, и «холодный brain работает лучше»."
+     },
+     "hint": {
+      "en": "Paragraph 3: read the next two sentences – which part of the body does the cooler blood go to?",
+      "uz": "3-xatboshi: keyingi ikki gapni o‘qing – sovigan qon tananing qaysi qismiga boradi?",
+      "ru": "Абзац 3: прочитайте следующие два предложения – к какой части тела идёт охлаждённая кровь?"
      }
     },
     {
@@ -52,6 +62,11 @@
       "en": "We need a verb that goes with 'on': 'focus on'. Paragraph 1 uses it: scientists 'focus on the brain'.",
       "uz": "'on' bilan keladigan fe’l kerak: focus on. 1-xatboshida: olimlar 'focus on the brain'.",
       "ru": "Нужен глагол с «on»: focus on. В 1-м абзаце: учёные «focus on the brain»."
+     },
+     "hint": {
+      "en": "Paragraph 3: you need a verb that goes with 'on'. The same verb is used in paragraph 1 about scientists.",
+      "uz": "3-xatboshi: 'on' bilan keladigan fe’l kerak. Xuddi shu fe’l 1-xatboshida olimlar haqida ishlatilgan.",
+      "ru": "Абзац 3: нужен глагол, который сочетается с «on». Этот же глагол есть в абзаце 1 об учёных."
      }
     },
     {
@@ -65,6 +80,11 @@
       "en": "Yawning is catching: if you see someone yawn, you will probably yawn too.",
       "uz": "Esnash yuqumli: kimdir esnaganini ko‘rsangiz, siz ham yawn qilasiz.",
       "ru": "Зевота заразна: увидев, как кто-то зевает, вы тоже, скорее всего, yawn."
+     },
+     "hint": {
+      "en": "Paragraph 4: yawning is 'catching'. If you see someone do it, what will you probably do too?",
+      "uz": "4-xatboshi: esnash 'yuqumli'. Kimdir buni qilayotganini ko‘rsangiz, ehtimol siz ham nima qilasiz?",
+      "ru": "Абзац 4: зевота «заразна». Если вы видите, как кто-то это делает, что вы, скорее всего, тоже сделаете?"
      }
     },
     {
@@ -78,6 +98,11 @@
       "en": "The contrast is a friend or family member vs someone we don't know. The next sentence uses the word: 'rarely from a stranger'.",
       "uz": "Do‘st yoki oila a’zosi va notanish odam o‘rtasidagi qarama-qarshilik. Keyingi gapda: 'rarely from a stranger'.",
       "ru": "Противопоставление: друг или родственник и незнакомец. В следующем предложении: «rarely from a stranger»."
+     },
+     "hint": {
+      "en": "Paragraph 4: the contrast is with a friend or family member. Read the next sentence about dogs.",
+      "uz": "4-xatboshi: do‘st yoki oila a’zosiga qarama-qarshi qo‘yilgan. Itlar haqidagi keyingi gapni o‘qing.",
+      "ru": "Абзац 4: противопоставление другу или родственнику. Прочитайте следующее предложение о собаках."
      }
     },
     {
@@ -91,6 +116,11 @@
       "en": "Paragraph 3 says a yawn may help us 'to stay awake'.",
       "uz": "3-xatboshida esnash 'stay awake' ga yordam berishi aytilgan.",
       "ru": "В 3-м абзаце: зевок помогает «stay awake»."
+     },
+     "hint": {
+      "en": "Last paragraph: you need an adjective after 'stay cool and'. Paragraph 3 says what a yawn may help us to do.",
+      "uz": "Oxirgi xatboshi: 'stay cool and' dan keyin sifat kerak. 3-xatboshida esnash nimaga yordam berishi aytilgan.",
+      "ru": "Последний абзац: после «stay cool and» нужно прилагательное. В абзаце 3 сказано, чему может помочь зевок."
      }
     }
    ]
@@ -200,6 +230,11 @@
       "en": "The café gives 'free lunch on every shift'.",
       "uz": "Kafe 'har smenada bepul tushlik' beradi.",
       "ru": "Кафе даёт «бесплатный обед в каждую смену»."
+     },
+     "hint": {
+      "en": "Text 7: read the last sentence – what do you get on every shift?",
+      "uz": "7-matn: oxirgi gapni o‘qing – har smenada nima olasiz?",
+      "ru": "Текст 7: прочитайте последнее предложение – что вы получаете в каждую смену?"
      }
     },
     {
@@ -211,6 +246,11 @@
       "en": "You need top marks in maths and you help primary-school children.",
       "uz": "Matematikadan a’lo baho kerak va boshlang‘ich sinf bolalariga yordam berasiz.",
       "ru": "Нужны отличные оценки по математике, вы помогаете младшим школьникам."
+     },
+     "hint": {
+      "en": "Text 8: what must you be good at, and who do you help?",
+      "uz": "8-matn: nimada yaxshi bo‘lishingiz kerak va kimga yordam berasiz?",
+      "ru": "Текст 8: в чём вы должны быть сильны и кому вы помогаете?"
      }
     },
     {
@@ -222,6 +262,11 @@
       "en": "Work starts at 5 am but 'finishes at noon, so you have the rest of the day free'.",
       "uz": "Ish soat 5 da boshlanadi, lekin 'tushda tugaydi, kunning qolgan qismi bo‘sh'.",
       "ru": "Работа с 5 утра, но «заканчивается в полдень, остаток дня свободен»."
+     },
+     "hint": {
+      "en": "Text 9: look at the times – the work starts very early, but when does it finish?",
+      "uz": "9-matn: vaqtlarga qarang – ish juda erta boshlanadi, lekin qachon tugaydi?",
+      "ru": "Текст 9: посмотрите на время – работа начинается очень рано, но когда заканчивается?"
      }
     },
     {
@@ -233,6 +278,11 @@
       "en": "They pay for a coaching course and 'you receive an official certificate'.",
       "uz": "Murabbiylik kursi to‘lanadi va 'rasmiy sertifikat olasiz'.",
       "ru": "Оплачивают курс тренера, и «вы получаете официальный сертификат»."
+     },
+     "hint": {
+      "en": "Text 10: what does the club pay for, and what do you receive after it?",
+      "uz": "10-matn: klub nima uchun to‘laydi va undan keyin nima olasiz?",
+      "ru": "Текст 10: за что платит клуб и что вы получаете после этого?"
      }
     },
     {
@@ -244,6 +294,11 @@
       "en": "'Work from home': taking photos and posting them online.",
       "uz": "'Uydan ishlash': fotosurat olish va internetga joylash.",
       "ru": "«Работа из дома»: фото товаров и публикации в сети."
+     },
+     "hint": {
+      "en": "Text 11: where do you do this work?",
+      "uz": "11-matn: bu ishni qayerda bajarasiz?",
+      "ru": "Текст 11: где вы выполняете эту работу?"
      }
     },
     {
@@ -255,6 +310,11 @@
       "en": "Guides must speak English or Russian, and 'the job is unpaid'.",
       "uz": "Gidlar ingliz yoki rus tilida gapirishi kerak, 'ish haq to‘lanmaydi'.",
       "ru": "Гиды должны говорить по-английски или по-русски, «работа не оплачивается»."
+     },
+     "hint": {
+      "en": "Text 12: which skills do guides need, and is the job paid?",
+      "uz": "12-matn: gidlarga qanday ko‘nikmalar kerak va ish haqi to‘lanadimi?",
+      "ru": "Текст 12: какие навыки нужны гидам и оплачивается ли работа?"
      }
     },
     {
@@ -266,6 +326,11 @@
       "en": "Walking dogs outside 'in any weather' – you must love animals.",
       "uz": "Itlarni 'har qanday ob-havoda' sayr qildirish – hayvonlarni sevish kerak.",
       "ru": "Выгуливать собак «в любую погоду» – нужно любить животных."
+     },
+     "hint": {
+      "en": "Text 13: who do you spend time with in this job, and where?",
+      "uz": "13-matn: bu ishda kim bilan va qayerda vaqt o‘tkazasiz?",
+      "ru": "Текст 13: с кем и где вы проводите время на этой работе?"
      }
     },
     {
@@ -277,6 +342,11 @@
       "en": "'Work often finishes after midnight.'",
       "uz": "'Ish ko‘pincha yarim tundan keyin tugaydi.'",
       "ru": "«Работа часто заканчивается после полуночи»."
+     },
+     "hint": {
+      "en": "Text 14: read the last sentence – what time does the work often finish?",
+      "uz": "14-matn: oxirgi gapni o‘qing – ish ko‘pincha soat nechada tugaydi?",
+      "ru": "Текст 14: прочитайте последнее предложение – когда часто заканчивается работа?"
      }
     }
    ]
@@ -363,6 +433,11 @@
       "en": "Board games were thought to belong 'in the past', but now cafés are opening and sales are growing: an unexpected comeback.",
       "uz": "Stol o‘yinlari 'o‘tmishga tegishli' deb hisoblangan, endi esa kafelar ochilmoqda: kutilmagan qaytish.",
       "ru": "Настольные игры считали «делом прошлого», а теперь открываются кафе и растут продажи: неожиданное возвращение."
+     },
+     "hint": {
+      "en": "Paragraph I: what did people think ten years ago, and what is happening now?",
+      "uz": "I xatboshi: o‘n yil oldin odamlar nima deb o‘ylashgan va hozir nima bo‘lyapti?",
+      "ru": "Абзац I: что люди думали десять лет назад и что происходит сейчас?"
      }
     },
     {
@@ -374,6 +449,11 @@
       "en": "People are tired of screens and want an activity 'that does not need a battery'.",
       "uz": "Odamlar ekrandan charchagan va 'batareya kerak bo‘lmagan' mashg‘ulot xohlaydi.",
       "ru": "Люди устали от экранов и хотят занятие, «которому не нужна батарейка»."
+     },
+     "hint": {
+      "en": "Paragraph II: what are people tired of, and what kind of activity do they want instead?",
+      "uz": "II xatboshi: odamlar nimadan charchagan va o‘rniga qanday mashg‘ulot xohlaydi?",
+      "ru": "Абзац II: от чего устали люди и какое занятие они хотят вместо этого?"
      }
     },
     {
@@ -385,6 +465,11 @@
       "en": "Face to face: talking and arguing with the person opposite, making new friends.",
       "uz": "Yuzma-yuz: qarshingizdagi odam bilan gaplashish, yangi do‘stlar orttirish.",
       "ru": "Лицом к лицу: разговоры с человеком напротив, новые друзья."
+     },
+     "hint": {
+      "en": "Paragraph III: who do you play with, and how is that different from playing online?",
+      "uz": "III xatboshi: kim bilan o‘ynaysiz va bu onlayn o‘ynashdan nimasi bilan farq qiladi?",
+      "ru": "Абзац III: с кем вы играете и чем это отличается от игры онлайн?"
      }
     },
     {
@@ -396,6 +481,11 @@
       "en": "Modern games are 'very different' from older ones: building cities, trading, complicated rules.",
       "uz": "Zamonaviy o‘yinlar eskilaridan 'juda farq qiladi': shahar qurish, savdo, murakkab qoidalar.",
       "ru": "Современные игры «сильно отличаются»: строительство городов, торговля, сложные правила."
+     },
+     "hint": {
+      "en": "Paragraph IV compares modern games with older ones. What is the main idea?",
+      "uz": "IV xatboshi zamonaviy o‘yinlarni eskilari bilan solishtiradi. Asosiy fikr nima?",
+      "ru": "Абзац IV сравнивает современные игры со старыми. Какая главная мысль?"
      }
     },
     {
@@ -407,6 +497,11 @@
       "en": "Schools use games and children learn 'without realising' it.",
       "uz": "Maktablar o‘yinlardan foydalanadi, bolalar 'sezmasdan' o‘rganadi.",
       "ru": "Школы используют игры, дети учатся, «не замечая этого»."
+     },
+     "hint": {
+      "en": "Paragraph V: read the teacher's words at the end – do the children know they are learning?",
+      "uz": "V xatboshi: oxiridagi o‘qituvchi so‘zlarini o‘qing – bolalar o‘rganayotganini bilishadimi?",
+      "ru": "Абзац V: прочитайте слова учителя в конце – знают ли дети, что учатся?"
      }
     },
     {
@@ -418,6 +513,11 @@
       "en": "'Not everyone is convinced that the boom will last.'",
       "uz": "'Bu shov-shuv davom etishiga hamma ham ishonmaydi.'",
       "ru": "«Не все уверены, что бум продлится»."
+     },
+     "hint": {
+      "en": "Paragraph VI, first sentence: what are some people not sure about?",
+      "uz": "VI xatboshi, birinchi gap: ba’zi odamlar nimaga ishonchi komil emas?",
+      "ru": "Абзац VI, первое предложение: в чём некоторые люди не уверены?"
      }
     }
    ]
@@ -474,6 +574,11 @@
       "en": "She chose it 'mostly because the head teacher had written me a long, warm letter'.",
       "uz": "U asosan 'direktor uzun, samimiy xat yozgani' uchun tanlagan.",
       "ru": "Она выбрала её «в основном потому, что директор написал длинное тёплое письмо»."
+     },
+     "hint": {
+      "en": "Paragraph 1: compare what the two schools sent her. Which one did she prefer, and why?",
+      "uz": "1-xatboshi: ikki maktab unga nima yuborganini solishtiring. U qaysi birini va nega afzal ko‘rgan?",
+      "ru": "Абзац 1: сравните, что ей прислали две школы. Какую она выбрала и почему?"
      }
     },
     {
@@ -503,6 +608,11 @@
       "en": "Her lessons used videos and online games and 'none of them were possible'.",
       "uz": "Darslari video va onlayn o‘yinlarga asoslangan edi va 'ularning hech biri imkonsiz edi'.",
       "ru": "Её уроки были с видео и онлайн-играми, и «ничего из этого не было возможно»."
+     },
+     "hint": {
+      "en": "Paragraph 2: what had she prepared before she arrived, and could she use it?",
+      "uz": "2-xatboshi: u kelishidan oldin nimani tayyorlagan edi va undan foydalana oldimi?",
+      "ru": "Абзац 2: что она подготовила до приезда и смогла ли этим воспользоваться?"
      }
     },
     {
@@ -532,6 +642,11 @@
       "en": "He had copied words 'from the labels of products in his father's shop'.",
       "uz": "U so‘zlarni 'otasining do‘konidagi mahsulot yorliqlaridan' ko‘chirgan.",
       "ru": "Он переписал слова «с этикеток товаров в магазине отца»."
+     },
+     "hint": {
+      "en": "Paragraph 3: where had Sardor copied the words from?",
+      "uz": "3-xatboshi: Sardor so‘zlarni qayerdan ko‘chirgan edi?",
+      "ru": "Абзац 3: откуда Сардор переписал слова?"
      }
     },
     {
@@ -561,6 +676,11 @@
       "en": "A language 'is all around us, even on a bottle of oil'.",
       "uz": "Til 'atrofimizda, hatto yog‘ shishasida ham bor'.",
       "ru": "Язык «повсюду, даже на бутылке масла»."
+     },
+     "hint": {
+      "en": "Last paragraph, last sentence: what does she want her students to understand about a language?",
+      "uz": "Oxirgi xatboshi, oxirgi gap: u o‘quvchilariga til haqida nimani tushuntirmoqchi?",
+      "ru": "Последний абзац, последнее предложение: что она хочет, чтобы ученики поняли о языке?"
      }
     },
     {
@@ -572,6 +692,11 @@
       "en": "False: 'Everyone told me to choose the capital.'",
       "uz": "Noto‘g‘ri: 'Hamma menga poytaxtni tanlashni aytdi.'",
       "ru": "Неверно: «Все советовали мне выбрать столицу»."
+     },
+     "hint": {
+      "en": "Paragraph 1, second sentence: what did everyone tell her to choose?",
+      "uz": "1-xatboshi, ikkinchi gap: hamma unga nimani tanlashni maslahat bergan?",
+      "ru": "Абзац 1, второе предложение: что все советовали ей выбрать?"
      }
     },
     {
@@ -583,6 +708,11 @@
       "en": "True: it 'only worked when it was not raining'.",
       "uz": "To‘g‘ri: u 'faqat yomg‘ir yog‘maganda ishlardi'.",
       "ru": "Верно: он «работал, только когда не было дождя»."
+     },
+     "hint": {
+      "en": "Paragraph 2: read the sentence about the school's computer – when did it work?",
+      "uz": "2-xatboshi: maktab kompyuteri haqidagi gapni o‘qing – u qachon ishlagan?",
+      "ru": "Абзац 2: прочитайте предложение о школьном компьютере – когда он работал?"
      }
     },
     {
@@ -594,6 +724,11 @@
       "en": "No information: the text only says his father had a shop.",
       "uz": "Ma’lumot yo‘q: matnda faqat otasining do‘koni borligi aytilgan.",
       "ru": "Нет информации: сказано только, что у отца был магазин."
+     },
+     "hint": {
+      "en": "Paragraph 3 mentions Sardor's father. What does the text say about him – and what does it not say?",
+      "uz": "3-xatboshida Sardorning otasi tilga olinadi. Matn u haqida nima deydi – va nimani demaydi?",
+      "ru": "В абзаце 3 упоминается отец Сардора. Что текст говорит о нём – и чего не говорит?"
      }
     },
     {
@@ -605,6 +740,11 @@
       "en": "True: parents came on Fridays 'to watch the children perform short plays in English'.",
       "uz": "To‘g‘ri: ota-onalar juma kunlari 'bolalarning ingliz tilidagi spektakllarini ko‘rish uchun' kelishgan.",
       "ru": "Верно: родители приходили по пятницам «смотреть, как дети играют короткие пьесы на английском»."
+     },
+     "hint": {
+      "en": "Paragraph 4: why did parents come to the school on Fridays?",
+      "uz": "4-xatboshi: ota-onalar juma kunlari maktabga nima uchun kelishgan?",
+      "ru": "Абзац 4: зачем родители приходили в школу по пятницам?"
      }
     },
     {
@@ -616,6 +756,11 @@
       "en": "False: she stayed 'for three years, longer than I had planned'.",
       "uz": "Noto‘g‘ri: u 'rejalashtirganimdan uzoqroq, uch yil' qoldi.",
       "ru": "Неверно: она осталась «на три года, дольше, чем планировала»."
+     },
+     "hint": {
+      "en": "Last paragraph, first sentence: how long did she stay, and was that what she had planned?",
+      "uz": "Oxirgi xatboshi, birinchi gap: u qancha qoldi va bu rejalashtirganidekmi?",
+      "ru": "Последний абзац, первое предложение: сколько она пробыла и так ли она планировала?"
      }
     }
    ]
@@ -658,6 +803,11 @@
       "en": "'Music activates many different areas of the brain' (also called 'regions').",
       "uz": "'Musiqa miyaning ko‘plab turli areas qismlarini faollashtiradi' (regions ham deyilgan).",
       "ru": "«Музыка активирует много разных areas мозга» (также regions)."
+     },
+     "hint": {
+      "en": "Paragraph 2, first two sentences: music is stored 'in several places'. What word describes these parts of the brain?",
+      "uz": "2-xatboshi, dastlabki ikki gap: musiqa 'bir necha joyda' saqlanadi. Miyaning bu qismlari qaysi so‘z bilan atalgan?",
+      "ru": "Абзац 2, первые два предложения: музыка хранится «в нескольких местах». Каким словом названы эти части мозга?"
      }
     },
     {
@@ -672,6 +822,11 @@
       "en": "'Patients with advanced dementia… can sometimes sing the songs of their youth'.",
       "uz": "'Og‘ir dementia bilan og‘rigan bemorlar… yoshlik qo‘shiqlarini kuylay olishadi'.",
       "ru": "«Пациенты с тяжёлой dementia… иногда могут петь песни своей юности»."
+     },
+     "hint": {
+      "en": "Paragraph 2, last sentence: which patients cannot recognise their relatives but can still sing?",
+      "uz": "2-xatboshi, oxirgi gap: qaysi bemorlar qarindoshlarini tanimaydi, lekin hali ham qo‘shiq ayta oladi?",
+      "ru": "Абзац 2, последнее предложение: какие пациенты не узнают родственников, но всё ещё могут петь?"
      }
     },
     {
@@ -687,6 +842,11 @@
       "en": "'Between the ages of about 10 and 30'.",
       "uz": "'Taxminan 10 va 30 yosh oralig‘ida'.",
       "ru": "«В возрасте примерно от 10 до 30 лет»."
+     },
+     "hint": {
+      "en": "Paragraph 3: find 'reminiscence bumps' and read the ages that follow.",
+      "uz": "3-xatboshi: 'reminiscence bumps' so‘zini toping va undan keyingi yoshlarni o‘qing.",
+      "ru": "Абзац 3: найдите «reminiscence bumps» и прочитайте возраст, указанный дальше."
      }
     },
     {
@@ -701,6 +861,11 @@
       "en": "Nurses report playlists 'can reduce anxiety'.",
       "uz": "Hamshiralar pleylistlar 'anxiety ni kamaytirishi mumkin'ligini aytishadi.",
       "ru": "Медсёстры отмечают, что плейлисты «могут уменьшить anxiety»."
+     },
+     "hint": {
+      "en": "Paragraph 4: what do nurses say the playlists can reduce?",
+      "uz": "4-xatboshi: hamshiralar pleylistlar nimani kamaytirishi mumkin deydi?",
+      "ru": "Абзац 4: что, по словам медсестёр, могут уменьшать плейлисты?"
      }
     },
     {
@@ -730,6 +895,11 @@
       "en": "It 'works better for memorising than for understanding'.",
       "uz": "U 'tushunishdan ko‘ra yodlash uchun yaxshiroq ishlaydi'.",
       "ru": "Это «лучше работает для запоминания, чем для понимания»."
+     },
+     "hint": {
+      "en": "Paragraph 4, last sentence: researchers give a warning about learning with a melody. Read it carefully.",
+      "uz": "4-xatboshi, oxirgi gap: tadqiqotchilar kuy bilan o‘rganish haqida ogohlantiradi. Uni diqqat bilan o‘qing.",
+      "ru": "Абзац 4, последнее предложение: исследователи предупреждают об учёбе с мелодией. Прочитайте внимательно."
      }
     },
     {
@@ -759,6 +929,11 @@
       "en": "It admits limits ('not… a magic key', effects vary) but concludes songs are part of how we remember who we are: a balanced conclusion.",
       "uz": "Cheklovlarni tan oladi ('sehrli kalit emas'), lekin qo‘shiqlar xotiramizning bir qismi degan xulosaga keladi: muvozanatli xulosa.",
       "ru": "Признаёт ограничения («не волшебный ключ»), но заключает, что песни – часть нашей памяти: взвешенный вывод."
+     },
+     "hint": {
+      "en": "Last paragraph: the writer first admits limits ('None of this means…'), then gives a final view. What does that tell you about the purpose?",
+      "uz": "Oxirgi xatboshi: muallif avval cheklovlarni tan oladi ('None of this means…'), keyin yakuniy fikrini beradi. Bu maqsad haqida nima deydi?",
+      "ru": "Последний абзац: автор сначала признаёт ограничения («None of this means…»), затем даёт итоговый вывод. Что это говорит о цели?"
      }
     }
    ]

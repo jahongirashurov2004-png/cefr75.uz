@@ -26,6 +26,8 @@ export type PracticeItem = {
   task_type: TaskType;
   stem: string | null;
   options: OptionDef[] | null;
+  /** Practice only: where to look or listen (never the answer). */
+  hint?: Multi | null;
 };
 
 export type PracticeGroup = {

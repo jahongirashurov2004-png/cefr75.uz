@@ -5,7 +5,7 @@ import { validateSpeakingSet, validateWritingSet, type SpeakingSetFile, type Wri
 import { createAdminClient } from "@/lib/supabase/admin";
 import { saveDoc, setStatus, stableId } from "@/modules/library/store";
 import { validateVocabList, type VocabListFile } from "@/modules/library/types";
-import { GRAMMAR_FILES, MOCKS_FILES, READING_FILES, SPEAKING_FILES, VOCAB_FILES, WRITING_FILES } from "./bundle";
+import { GRAMMAR_FILES, LISTENING_FILES, MOCKS_FILES, READING_FILES, SPEAKING_FILES, VOCAB_FILES, WRITING_FILES } from "./bundle";
 import { importGroupFiles, importMocks } from "./groups-import";
 import type { GroupFile, MockFile } from "./mock-validate";
 
@@ -65,7 +65,7 @@ export async function importLearningContent(authorId: string): Promise<ImportRep
     else report.speakingSets++;
   }
   // Reading sets, then the mocks made from them (writing/speaking sets above must exist first).
-  const groupFiles = READING_FILES as unknown as GroupFile[];
+  const groupFiles = [...READING_FILES, ...LISTENING_FILES] as unknown as GroupFile[];
   const r = await importGroupFiles(groupFiles, authorId, report.skipped);
   report.readingSets = r.sets;
   report.questions = r.questions;

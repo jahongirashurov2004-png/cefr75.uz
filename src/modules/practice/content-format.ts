@@ -37,6 +37,8 @@ export type ContentItem = {
   accepted?: string[];
   rule?: string;
   explanation?: { en?: string; uz?: string; ru?: string };
+  /** Practice only: where to look or listen, never the answer (shown under a wrong question on attempts 1–2). */
+  hint?: { en?: string; uz?: string; ru?: string };
 };
 
 export type ContentGroup = {

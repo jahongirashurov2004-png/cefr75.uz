@@ -8,16 +8,17 @@ describe("content bundle", () => {
     expect(BUNDLED.vocab).toEqual(readdirSync("content/vocab").filter((f) => f.endsWith(".json")).sort());
     expect(BUNDLED.writing).toEqual(readdirSync("content/writing").filter((f) => f.endsWith(".json")).sort());
     expect(BUNDLED.reading).toEqual(readdirSync("content/reading").filter((f) => f.endsWith(".json")).sort());
+    expect(BUNDLED.listening).toEqual(readdirSync("content/listening").filter((f) => f.endsWith(".json")).sort());
     expect(BUNDLED.mocks).toEqual(readdirSync("content/mocks").filter((f) => f.endsWith(".json")).sort());
     expect(BUNDLED.speaking).toEqual(readdirSync("content/speaking").filter((f) => f.endsWith(".json")).sort());
   });
 });
 
 import { validateMock, type GroupFile, type MockFile } from "./mock-validate";
-import { MOCKS_FILES, READING_FILES } from "./bundle";
+import { LISTENING_FILES, MOCKS_FILES, READING_FILES } from "./bundle";
 
 describe("mock definitions", () => {
-  const files = READING_FILES as unknown as GroupFile[];
+  const files = [...READING_FILES, ...LISTENING_FILES] as unknown as GroupFile[];
   it.each((MOCKS_FILES as unknown as MockFile[]).map((m) => [m.slug, m] as const))("%s points at bundled mock-only sets", (_s, m) => {
     expect(validateMock(m, files)).toEqual([]);
   });

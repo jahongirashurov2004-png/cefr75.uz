@@ -14,13 +14,24 @@ export const contentId = (name: string) => stableId(`content/${name}`);
 /**
  * Reading content files → item_groups/items/item_keys, published. Items are updated in place (students' answers point at them).
  * A file's "purpose" is applied only when the file states it, so a set an admin hid for a mock stays hidden.
- * Listening files carry audio and are still loaded with scripts/content-to-sql.mjs.
+ * Listening files carry audio and are still loaded with scripts/content-to-sql.mjs; here only their hints are updated.
  */
 export async function importGroupFiles(files: GroupFile[], authorId: string, skipped: string[]): Promise<{ sets: number; questions: number }> {
   const admin = createAdminClient();
   let sets = 0, questions = 0;
   for (const file of files) {
     for (const g of file.groups as unknown as ContentGroup[]) {
+      if (g.exam_part.startsWith("L")) {
+        // Listening: update the hints of questions that already exist (audio, keys and texts stay as loaded).
+        for (const it of g.items) {
+          const { error } = await admin.from("items").update({ hint: it.hint ?? null }).eq("id", contentId(`${g.slug}#${it.number}`));
+          if (error) {
+            skipped.push(`${g.slug}: ${error.message}`);
+            break;
+          }
+        }
+        continue;
+      }
       if (!g.exam_part.startsWith("R")) continue;
       const problems = validateSet(g);
       if (problems.length) {
@@ -40,7 +51,7 @@ export async function importGroupFiles(files: GroupFile[], authorId: string, ski
         skipped.push(`${g.slug}: ${error.message}`);
         continue;
       }
-      const items = g.items.map((it) => ({ id: contentId(`${g.slug}#${it.number}`), group_id: gid, number: it.number, task_type: it.task_type, level: g.level, stem: it.stem ?? null, options: it.options ?? null, explanation: it.explanation ?? null }));
+      const items = g.items.map((it) => ({ id: contentId(`${g.slug}#${it.number}`), group_id: gid, number: it.number, task_type: it.task_type, level: g.level, stem: it.stem ?? null, options: it.options ?? null, explanation: it.explanation ?? null, hint: it.hint ?? null }));
       const keep = items.map((i) => i.id);
       // drop questions no longer in the file (ones already answered by students stay, as their history needs them)
       const { data: old } = await admin.from("items").select("id").eq("group_id", gid);

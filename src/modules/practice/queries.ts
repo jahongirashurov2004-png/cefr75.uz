@@ -21,7 +21,7 @@ export async function getPracticeGroup(id: string): Promise<PracticeGroup | null
   const supabase = await createClient(); // RLS decides visibility
   const { data: g, error } = await supabase
     .from("item_groups")
-    .select("id, skill, exam_part, level, title, instructions, stimulus, audio_asset_id, image_asset_id, play_count, purpose, items(id, number, task_type, stem, options)")
+    .select("id, skill, exam_part, level, title, instructions, stimulus, audio_asset_id, image_asset_id, play_count, purpose, items(id, number, task_type, stem, options, hint)")
     .eq("id", id)
     .maybeSingle();
   if (error) console.error("getPracticeGroup failed:", error.message);

@@ -16,7 +16,10 @@ def opts(*xs): return [{"key": "ABCDEFGHIJ"[i], "text": t} for i, t in enumerate
 def write(name, note, purpose, groups):
     root = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
     out = {"_note": note, "purpose": purpose, "groups": groups}
-    json.dump(out, open(os.path.join(root, "content/reading", name), "w"), ensure_ascii=False, indent=1)
+    path = os.path.join(root, "content/reading", name)
+    json.dump(out, open(path, "w"), ensure_ascii=False, indent=1)
+    from hints import apply  # practice sets get their hints back after regeneration
+    apply(path)
     print(name, sum(len(g["items"]) for g in groups), "questions")
 
 def mq(n, correct, stem, options, why):

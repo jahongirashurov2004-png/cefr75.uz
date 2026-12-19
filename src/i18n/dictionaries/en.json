@@ -250,8 +250,10 @@
     "tabQuestions": "Questions",
     "showExplanation": "Show explanation",
     "hideExplanation": "Hide explanation",
-    "explanationLater": "The explanation for this question opens after attempt 3. Look at the text again and try once more.",
-    "modeLocked": "You have started listening in exam mode, so practice mode opens after you check your answers."
+    "explanationLater": "The full explanation opens after attempt 3.",
+    "modeLocked": "You have started listening in exam mode, so practice mode opens after you check your answers.",
+    "showHint": "Show hint",
+    "hideHint": "Hide hint"
   },
   "studio": {
     "title": "Content studio",
@@ -344,7 +346,9 @@
       "previewBanner": "Preview: this is how students see the set. Answers are marked here with your keys, and nothing is saved.",
       "backToEditor": "Back to editor",
       "current": "Current file",
-      "none": "No file yet"
+      "none": "No file yet",
+      "hints": "Hint (optional, practice only)",
+      "hintsHelp": "Shown under a wrong answer on attempts 1–2. Say where to look or listen (paragraph, text, part of the recording) – never the answer itself."
     },
     "uploadErrors": {
       "type": "this file type is not accepted",
@@ -375,7 +379,9 @@
       "wordNotInText": "Question {q}: “{detail}” must appear somewhere else in the text.",
       "audioMissing": "Upload the recording.",
       "imageMissing": "Upload the map image.",
-      "transcriptMissing": "Add the transcript."
+      "transcriptMissing": "Add the transcript.",
+      "hintIncomplete": "Question {q}: the hint is missing in {detail}.",
+      "hintGivesAnswer": "Question {q}: the hint contains the answer (“{detail}”). Point to where to look instead."
     },
     "importTitle": "Grammar and vocabulary content",
     "importHelp": "Loads the reviewed grammar topics and word lists from the project files into the platform. Safe to press again after corrections: students' progress is kept.",

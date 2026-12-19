@@ -188,6 +188,7 @@ do $$ begin
   end;
 end $$;
 select tests.ok((select count(*) from public.items where stem is not null or stem is null) >= 1, 'S1 can still read question stems');
+select tests.ok((select count(*) from public.items where hint is null or hint is not null) >= 1, 'S1 can read practice hints (they never contain the answer)');
 commit;
 -- ======================= Stage 4.5: content studio =======================
 -- T1 writes a draft set with a question and a key

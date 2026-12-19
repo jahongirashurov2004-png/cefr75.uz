@@ -2,15 +2,42 @@
   "media_dir": "/media/listening/set-01",
   "_note": "CEFR75.uz original practice material. Listening set 01 (one set per official part L1–L6). Format verified against the official UZBMB sample (Stage 1 spec, A3). Audio generated with ElevenLabs; each recording is played twice in exam mode.",
   "voices": {
-    "NAR": { "id": "Xb7hH8MSUJpSbSDYk0k2", "name": "Alice (British, narrator)" },
-    "ROGER": { "id": "CwhRBWXzGAHq8TQ4Fs17", "name": "Roger (American)" },
-    "SARAH": { "id": "EXAVITQu4vr4xnSDxMaL", "name": "Sarah (American)" },
-    "CHARLIE": { "id": "IKne3meq5aSn9XLyUdCD", "name": "Charlie (Australian)" },
-    "LILY": { "id": "pFZP5JQG7iQjIQuC4Bku", "name": "Lily (British)" },
-    "ERIC": { "id": "cjVigY5qzO86Huf0OWal", "name": "Eric (American)" },
-    "MATILDA": { "id": "XrExE9yKIg1WjnnlVkGX", "name": "Matilda (American)" },
-    "WILL": { "id": "bIHbv24MWmeRgasZH58o", "name": "Will (American)" },
-    "JESSICA": { "id": "cgSgspJ2msm6clMCkdW9", "name": "Jessica (American)" }
+    "NAR": {
+      "id": "Xb7hH8MSUJpSbSDYk0k2",
+      "name": "Alice (British, narrator)"
+    },
+    "ROGER": {
+      "id": "CwhRBWXzGAHq8TQ4Fs17",
+      "name": "Roger (American)"
+    },
+    "SARAH": {
+      "id": "EXAVITQu4vr4xnSDxMaL",
+      "name": "Sarah (American)"
+    },
+    "CHARLIE": {
+      "id": "IKne3meq5aSn9XLyUdCD",
+      "name": "Charlie (Australian)"
+    },
+    "LILY": {
+      "id": "pFZP5JQG7iQjIQuC4Bku",
+      "name": "Lily (British)"
+    },
+    "ERIC": {
+      "id": "cjVigY5qzO86Huf0OWal",
+      "name": "Eric (American)"
+    },
+    "MATILDA": {
+      "id": "XrExE9yKIg1WjnnlVkGX",
+      "name": "Matilda (American)"
+    },
+    "WILL": {
+      "id": "bIHbv24MWmeRgasZH58o",
+      "name": "Will (American)"
+    },
+    "JESSICA": {
+      "id": "cgSgspJ2msm6clMCkdW9",
+      "name": "Jessica (American)"
+    }
   },
   "groups": [
     {
@@ -18,43 +45,309 @@
       "exam_part": "L1",
       "level": "B1",
       "title": "Everyday replies",
-      "instructions": { "en": "You will hear some sentences. You will hear each sentence twice. Choose the correct reply to each sentence (A, B or C)." },
+      "instructions": {
+        "en": "You will hear some sentences. You will hear each sentence twice. Choose the correct reply to each sentence (A, B or C)."
+      },
       "stimulus": {},
       "audio": [
-        ["NAR", "Question one."], ["ROGER", "Would you mind if I opened the window?"],
-        ["NAR", "Question two."], ["SARAH", "How long have you been learning English?"],
-        ["NAR", "Question three."], ["CHARLIE", "Shall we get a taxi or take the metro?"],
-        ["NAR", "Question four."], ["LILY", "I'm afraid I've lost the tickets."],
-        ["NAR", "Question five."], ["ERIC", "Could you tell me where the library is?"],
-        ["NAR", "Question six."], ["MATILDA", "Congratulations on passing your exam!"],
-        ["NAR", "Question seven."], ["WILL", "Do you fancy coming to the cinema tonight?"],
-        ["NAR", "Question eight."], ["JESSICA", "What's the weather going to be like tomorrow?"]
+        [
+          "NAR",
+          "Question one."
+        ],
+        [
+          "ROGER",
+          "Would you mind if I opened the window?"
+        ],
+        [
+          "NAR",
+          "Question two."
+        ],
+        [
+          "SARAH",
+          "How long have you been learning English?"
+        ],
+        [
+          "NAR",
+          "Question three."
+        ],
+        [
+          "CHARLIE",
+          "Shall we get a taxi or take the metro?"
+        ],
+        [
+          "NAR",
+          "Question four."
+        ],
+        [
+          "LILY",
+          "I'm afraid I've lost the tickets."
+        ],
+        [
+          "NAR",
+          "Question five."
+        ],
+        [
+          "ERIC",
+          "Could you tell me where the library is?"
+        ],
+        [
+          "NAR",
+          "Question six."
+        ],
+        [
+          "MATILDA",
+          "Congratulations on passing your exam!"
+        ],
+        [
+          "NAR",
+          "Question seven."
+        ],
+        [
+          "WILL",
+          "Do you fancy coming to the cinema tonight?"
+        ],
+        [
+          "NAR",
+          "Question eight."
+        ],
+        [
+          "JESSICA",
+          "What's the weather going to be like tomorrow?"
+        ]
       ],
       "items": [
-        { "number": 1, "task_type": "choose_reply", "correct": "B",
-          "options": [ { "key": "A", "text": "It's a bit cold outside." }, { "key": "B", "text": "Not at all, go ahead." }, { "key": "C", "text": "Yes, I opened it." } ],
-          "explanation": { "en": "'Would you mind if…?' asks for permission. 'Not at all' means 'No, I don't mind', so you agree.", "uz": "'Would you mind if…?' – ruxsat so‘rash. 'Not at all' – 'yo‘q, qarshi emasman', ya’ni rozilik.", "ru": "«Would you mind if…?» – просьба о разрешении. «Not at all» значит «нет, не возражаю», то есть согласие." } },
-        { "number": 2, "task_type": "choose_reply", "correct": "A",
-          "options": [ { "key": "A", "text": "Since I was twelve." }, { "key": "B", "text": "In the evenings." }, { "key": "C", "text": "It's quite long." } ],
-          "explanation": { "en": "'How long have you been…?' asks about duration from a point in the past: 'Since I was twelve.'", "uz": "'How long have you been…?' – o‘tmishdagi nuqtadan beri davomiylik haqida savol: 'Since I was twelve.'", "ru": "«How long have you been…?» – вопрос о длительности с момента в прошлом: «Since I was twelve»." } },
-        { "number": 3, "task_type": "choose_reply", "correct": "C",
-          "options": [ { "key": "A", "text": "It took forty minutes." }, { "key": "B", "text": "I've never been there." }, { "key": "C", "text": "The metro's quicker at this time." } ],
-          "explanation": { "en": "The speaker offers a choice (taxi or metro); the reply chooses one and gives a reason.", "uz": "So‘zlovchi tanlov taklif qiladi (taksi yoki metro); javob bittasini tanlab, sababini aytadi.", "ru": "Говорящий предлагает выбор (такси или метро); ответ выбирает одно и объясняет почему." } },
-        { "number": 4, "task_type": "choose_reply", "correct": "A",
-          "options": [ { "key": "A", "text": "Oh no! Have you checked your bag?" }, { "key": "B", "text": "That's a great idea." }, { "key": "C", "text": "Yes, I've got two." } ],
-          "explanation": { "en": "Bad news ('I've lost the tickets') needs a reaction of concern and help.", "uz": "Yomon xabarga ('chiptalarni yo‘qotdim') xavotir va yordam bilan javob beriladi.", "ru": "На плохую новость («я потерял билеты») реагируют сочувствием и предложением помочь." } },
-        { "number": 5, "task_type": "choose_reply", "correct": "B",
-          "options": [ { "key": "A", "text": "I read a lot of books." }, { "key": "B", "text": "It's next to the bank, on the left." }, { "key": "C", "text": "It opens at nine." } ],
-          "explanation": { "en": "'Where is…?' asks for a place, not a time (C).", "uz": "'Where is…?' joy haqida so‘raydi, vaqt (C) haqida emas.", "ru": "«Where is…?» – вопрос о месте, а не о времени (C)." } },
-        { "number": 6, "task_type": "choose_reply", "correct": "C",
-          "options": [ { "key": "A", "text": "Don't worry about it." }, { "key": "B", "text": "Good luck next time." }, { "key": "C", "text": "Thanks, I worked really hard." } ],
-          "explanation": { "en": "We answer congratulations with thanks.", "uz": "Tabrikka minnatdorchilik bilan javob beriladi.", "ru": "На поздравление отвечают благодарностью." } },
-        { "number": 7, "task_type": "choose_reply", "correct": "A",
-          "options": [ { "key": "A", "text": "I'd love to, but I have to work." }, { "key": "B", "text": "I watched it at home." }, { "key": "C", "text": "It's on Navoi Street." } ],
-          "explanation": { "en": "'Do you fancy…?' is an invitation; 'I'd love to, but…' is a polite refusal.", "uz": "'Do you fancy…?' – taklif; 'I'd love to, but…' – xushmuomala rad javobi.", "ru": "«Do you fancy…?» – приглашение; «I'd love to, but…» – вежливый отказ." } },
-        { "number": 8, "task_type": "choose_reply", "correct": "B",
-          "options": [ { "key": "A", "text": "It was sunny yesterday." }, { "key": "B", "text": "It's supposed to rain in the afternoon." }, { "key": "C", "text": "I like the summer." } ],
-          "explanation": { "en": "The question is about tomorrow, so the reply must be about the future, not yesterday (A).", "uz": "Savol ertangi kun haqida, shuning uchun javob kecha (A) emas, kelajak haqida bo‘lishi kerak.", "ru": "Вопрос о завтрашнем дне, поэтому ответ должен быть о будущем, а не о вчерашнем дне (A)." } }
+        {
+          "number": 1,
+          "task_type": "choose_reply",
+          "correct": "B",
+          "options": [
+            {
+              "key": "A",
+              "text": "It's a bit cold outside."
+            },
+            {
+              "key": "B",
+              "text": "Not at all, go ahead."
+            },
+            {
+              "key": "C",
+              "text": "Yes, I opened it."
+            }
+          ],
+          "explanation": {
+            "en": "'Would you mind if…?' asks for permission. 'Not at all' means 'No, I don't mind', so you agree.",
+            "uz": "'Would you mind if…?' – ruxsat so‘rash. 'Not at all' – 'yo‘q, qarshi emasman', ya’ni rozilik.",
+            "ru": "«Would you mind if…?» – просьба о разрешении. «Not at all» значит «нет, не возражаю», то есть согласие."
+          },
+          "hint": {
+            "en": "The speaker asks for permission. Which reply gives or refuses permission?",
+            "uz": "So‘zlovchi ruxsat so‘rayapti. Qaysi javob ruxsat beradi yoki rad etadi?",
+            "ru": "Говорящий просит разрешения. Какой ответ разрешает или отказывает?"
+          }
+        },
+        {
+          "number": 2,
+          "task_type": "choose_reply",
+          "correct": "A",
+          "options": [
+            {
+              "key": "A",
+              "text": "Since I was twelve."
+            },
+            {
+              "key": "B",
+              "text": "In the evenings."
+            },
+            {
+              "key": "C",
+              "text": "It's quite long."
+            }
+          ],
+          "explanation": {
+            "en": "'How long have you been…?' asks about duration from a point in the past: 'Since I was twelve.'",
+            "uz": "'How long have you been…?' – o‘tmishdagi nuqtadan beri davomiylik haqida savol: 'Since I was twelve.'",
+            "ru": "«How long have you been…?» – вопрос о длительности с момента в прошлом: «Since I was twelve»."
+          },
+          "hint": {
+            "en": "'How long have you been…?' asks about a length of time up to now. Which reply says when it started?",
+            "uz": "'How long have you been…?' hozirgacha davom etgan vaqt haqida so‘raydi. Qaysi javob qachon boshlanganini aytadi?",
+            "ru": "«How long have you been…?» спрашивает о периоде до настоящего момента. Какой ответ говорит, когда это началось?"
+          }
+        },
+        {
+          "number": 3,
+          "task_type": "choose_reply",
+          "correct": "C",
+          "options": [
+            {
+              "key": "A",
+              "text": "It took forty minutes."
+            },
+            {
+              "key": "B",
+              "text": "I've never been there."
+            },
+            {
+              "key": "C",
+              "text": "The metro's quicker at this time."
+            }
+          ],
+          "explanation": {
+            "en": "The speaker offers a choice (taxi or metro); the reply chooses one and gives a reason.",
+            "uz": "So‘zlovchi tanlov taklif qiladi (taksi yoki metro); javob bittasini tanlab, sababini aytadi.",
+            "ru": "Говорящий предлагает выбор (такси или метро); ответ выбирает одно и объясняет почему."
+          },
+          "hint": {
+            "en": "The speaker asks you to choose between two ways to travel. Which reply makes a choice?",
+            "uz": "So‘zlovchi ikki xil yo‘l bilan borish orasida tanlashni so‘rayapti. Qaysi javob tanlov qiladi?",
+            "ru": "Говорящий просит выбрать один из двух способов поездки. Какой ответ делает выбор?"
+          }
+        },
+        {
+          "number": 4,
+          "task_type": "choose_reply",
+          "correct": "A",
+          "options": [
+            {
+              "key": "A",
+              "text": "Oh no! Have you checked your bag?"
+            },
+            {
+              "key": "B",
+              "text": "That's a great idea."
+            },
+            {
+              "key": "C",
+              "text": "Yes, I've got two."
+            }
+          ],
+          "explanation": {
+            "en": "Bad news ('I've lost the tickets') needs a reaction of concern and help.",
+            "uz": "Yomon xabarga ('chiptalarni yo‘qotdim') xavotir va yordam bilan javob beriladi.",
+            "ru": "На плохую новость («я потерял билеты») реагируют сочувствием и предложением помочь."
+          },
+          "hint": {
+            "en": "The speaker has a problem. Which reply reacts to bad news and tries to help?",
+            "uz": "So‘zlovchida muammo bor. Qaysi javob yomon xabarga munosabat bildirib, yordam berishga harakat qiladi?",
+            "ru": "У говорящего проблема. Какой ответ реагирует на плохую новость и пытается помочь?"
+          }
+        },
+        {
+          "number": 5,
+          "task_type": "choose_reply",
+          "correct": "B",
+          "options": [
+            {
+              "key": "A",
+              "text": "I read a lot of books."
+            },
+            {
+              "key": "B",
+              "text": "It's next to the bank, on the left."
+            },
+            {
+              "key": "C",
+              "text": "It opens at nine."
+            }
+          ],
+          "explanation": {
+            "en": "'Where is…?' asks for a place, not a time (C).",
+            "uz": "'Where is…?' joy haqida so‘raydi, vaqt (C) haqida emas.",
+            "ru": "«Where is…?» – вопрос о месте, а не о времени (C)."
+          },
+          "hint": {
+            "en": "The speaker asks 'where'. Which reply gives a place?",
+            "uz": "So‘zlovchi 'where' deb so‘rayapti. Qaysi javob joyni aytadi?",
+            "ru": "Говорящий спрашивает «where». Какой ответ называет место?"
+          }
+        },
+        {
+          "number": 6,
+          "task_type": "choose_reply",
+          "correct": "C",
+          "options": [
+            {
+              "key": "A",
+              "text": "Don't worry about it."
+            },
+            {
+              "key": "B",
+              "text": "Good luck next time."
+            },
+            {
+              "key": "C",
+              "text": "Thanks, I worked really hard."
+            }
+          ],
+          "explanation": {
+            "en": "We answer congratulations with thanks.",
+            "uz": "Tabrikka minnatdorchilik bilan javob beriladi.",
+            "ru": "На поздравление отвечают благодарностью."
+          },
+          "hint": {
+            "en": "Someone congratulates you. What do people usually say back?",
+            "uz": "Kimdir sizni tabriklayapti. Odatda odamlar nima deb javob beradi?",
+            "ru": "Вас поздравляют. Что обычно отвечают?"
+          }
+        },
+        {
+          "number": 7,
+          "task_type": "choose_reply",
+          "correct": "A",
+          "options": [
+            {
+              "key": "A",
+              "text": "I'd love to, but I have to work."
+            },
+            {
+              "key": "B",
+              "text": "I watched it at home."
+            },
+            {
+              "key": "C",
+              "text": "It's on Navoi Street."
+            }
+          ],
+          "explanation": {
+            "en": "'Do you fancy…?' is an invitation; 'I'd love to, but…' is a polite refusal.",
+            "uz": "'Do you fancy…?' – taklif; 'I'd love to, but…' – xushmuomala rad javobi.",
+            "ru": "«Do you fancy…?» – приглашение; «I'd love to, but…» – вежливый отказ."
+          },
+          "hint": {
+            "en": "'Do you fancy…?' is an invitation. Which reply accepts or politely refuses it?",
+            "uz": "'Do you fancy…?' – bu taklif. Qaysi javob uni qabul qiladi yoki xushmuomalalik bilan rad etadi?",
+            "ru": "«Do you fancy…?» – это приглашение. Какой ответ принимает его или вежливо отказывается?"
+          }
+        },
+        {
+          "number": 8,
+          "task_type": "choose_reply",
+          "correct": "B",
+          "options": [
+            {
+              "key": "A",
+              "text": "It was sunny yesterday."
+            },
+            {
+              "key": "B",
+              "text": "It's supposed to rain in the afternoon."
+            },
+            {
+              "key": "C",
+              "text": "I like the summer."
+            }
+          ],
+          "explanation": {
+            "en": "The question is about tomorrow, so the reply must be about the future, not yesterday (A).",
+            "uz": "Savol ertangi kun haqida, shuning uchun javob kecha (A) emas, kelajak haqida bo‘lishi kerak.",
+            "ru": "Вопрос о завтрашнем дне, поэтому ответ должен быть о будущем, а не о вчерашнем дне (A)."
+          },
+          "hint": {
+            "en": "The question is about tomorrow. Which reply talks about the future?",
+            "uz": "Savol ertangi kun haqida. Qaysi javob kelajak haqida gapiradi?",
+            "ru": "Вопрос о завтрашнем дне. Какой ответ говорит о будущем?"
+          }
+        }
       ]
     },
     {
@@ -62,27 +355,136 @@
       "exam_part": "L2",
       "level": "B1",
       "title": "Silk Road Summer Camp",
-      "instructions": { "en": "You will hear someone giving a talk. For each question, fill in the missing information in the numbered space. Write ONE WORD and/or A NUMBER for each answer." },
+      "instructions": {
+        "en": "You will hear someone giving a talk. For each question, fill in the missing information in the numbered space. Write ONE WORD and/or A NUMBER for each answer."
+      },
       "stimulus": {
         "title": "Silk Road Summer Camp",
         "passage": "Location: in the mountains near Chimgan\nLength of the camp: (9) ________ days\nAccommodation: wooden cabins, (10) ________ people in each\nWednesday evenings: a (11) ________ show\nAfternoon activities: hiking, photography or (12) ________\nThe price includes all meals and (13) ________\nThe one thing you really need to bring: a good pair of (14) ________"
       },
       "audio": [
-        ["LILY", "Good morning, everyone, and welcome to the information session for the Silk Road Summer Camp. I'm Diana, and I'm the camp coordinator. Let me give you the key details. The camp takes place in the mountains near Chimgan, and it lasts for twelve days, from the third to the fourteenth of July. Students sleep in wooden cabins, with six people in each cabin. Every morning there are English classes from nine until half past twelve. On Wednesday evenings we have a talent show, which is always very popular – last year a group of students performed a whole play in English! In the afternoons you can choose an activity: hiking, photography or volleyball. The price is three million two hundred thousand sum, and that includes all meals and transport from Tashkent. Please don't bring expensive electronics. Honestly, the only thing you really need is a good pair of boots. To book a place, fill in the form on our website and pay a deposit by the thirtieth of May. Right, are there any questions?"]
+        [
+          "LILY",
+          "Good morning, everyone, and welcome to the information session for the Silk Road Summer Camp. I'm Diana, and I'm the camp coordinator. Let me give you the key details. The camp takes place in the mountains near Chimgan, and it lasts for twelve days, from the third to the fourteenth of July. Students sleep in wooden cabins, with six people in each cabin. Every morning there are English classes from nine until half past twelve. On Wednesday evenings we have a talent show, which is always very popular – last year a group of students performed a whole play in English! In the afternoons you can choose an activity: hiking, photography or volleyball. The price is three million two hundred thousand sum, and that includes all meals and transport from Tashkent. Please don't bring expensive electronics. Honestly, the only thing you really need is a good pair of boots. To book a place, fill in the form on our website and pay a deposit by the thirtieth of May. Right, are there any questions?"
+        ]
       ],
       "items": [
-        { "number": 9, "task_type": "gap_fill_open", "accepted": ["twelve", "12"], "rule": "ONE WORD and/or A NUMBER", "stem": "Length of the camp: (9) ________ days",
-          "explanation": { "en": "'It lasts for twelve days, from the third to the fourteenth of July.' Don't write 14 – that is the date it ends.", "uz": "'It lasts for twelve days…' – 14 emas, bu tugash sanasi.", "ru": "«It lasts for twelve days…» – не 14, это дата окончания." } },
-        { "number": 10, "task_type": "gap_fill_open", "accepted": ["six", "6"], "rule": "ONE WORD and/or A NUMBER", "stem": "Accommodation: wooden cabins, (10) ________ people in each",
-          "explanation": { "en": "'…with six people in each cabin.'", "uz": "'…with six people in each cabin' – har bir uychada olti kishi.", "ru": "«…with six people in each cabin» – по шесть человек в домике." } },
-        { "number": 11, "task_type": "gap_fill_open", "accepted": ["talent"], "rule": "ONE WORD and/or A NUMBER", "stem": "Wednesday evenings: a (11) ________ show",
-          "explanation": { "en": "'On Wednesday evenings we have a talent show.'", "uz": "'On Wednesday evenings we have a talent show' – iste’dodlar shousi.", "ru": "«On Wednesday evenings we have a talent show» – конкурс талантов." } },
-        { "number": 12, "task_type": "gap_fill_open", "accepted": ["volleyball"], "rule": "ONE WORD and/or A NUMBER", "stem": "Afternoon activities: hiking, photography or (12) ________",
-          "explanation": { "en": "'…hiking, photography or volleyball.' Check the spelling: volleyball.", "uz": "'…hiking, photography or volleyball.' Imloga e’tibor bering: volleyball.", "ru": "«…hiking, photography or volleyball». Проверьте написание: volleyball." } },
-        { "number": 13, "task_type": "gap_fill_open", "accepted": ["transport"], "rule": "ONE WORD and/or A NUMBER", "stem": "The price includes all meals and (13) ________",
-          "explanation": { "en": "'…that includes all meals and transport from Tashkent.'", "uz": "'…barcha ovqat va Toshkentdan transport narxga kiradi.'", "ru": "«…включает всё питание и транспорт из Ташкента»." } },
-        { "number": 14, "task_type": "gap_fill_open", "accepted": ["boots"], "rule": "ONE WORD and/or A NUMBER", "stem": "The one thing you really need to bring: a good pair of (14) ________",
-          "explanation": { "en": "'The only thing you really need is a good pair of boots.' 'Electronics' is what you should NOT bring.", "uz": "'…sizga kerak bo‘lgan yagona narsa – yaxshi botinka (boots).' Elektronika olib kelmaslik kerak.", "ru": "«…единственное, что нужно, – хорошие ботинки (boots)». Электронику брать НЕ нужно." } }
+        {
+          "number": 9,
+          "task_type": "gap_fill_open",
+          "accepted": [
+            "twelve",
+            "12"
+          ],
+          "rule": "ONE WORD and/or A NUMBER",
+          "stem": "Length of the camp: (9) ________ days",
+          "explanation": {
+            "en": "'It lasts for twelve days, from the third to the fourteenth of July.' Don't write 14 – that is the date it ends.",
+            "uz": "'It lasts for twelve days…' – 14 emas, bu tugash sanasi.",
+            "ru": "«It lasts for twelve days…» – не 14, это дата окончания."
+          },
+          "hint": {
+            "en": "Listen near the beginning, after the camp's location. The dates from the third to the fourteenth of July will help you check.",
+            "uz": "Boshida, lager joyidan keyin tinglang. 3-iyuldan 14-iyulgacha bo‘lgan sanalar tekshirishga yordam beradi.",
+            "ru": "Слушайте в начале, после места лагеря. Даты с третьего по четырнадцатое июля помогут проверить."
+          }
+        },
+        {
+          "number": 10,
+          "task_type": "gap_fill_open",
+          "accepted": [
+            "six",
+            "6"
+          ],
+          "rule": "ONE WORD and/or A NUMBER",
+          "stem": "Accommodation: wooden cabins, (10) ________ people in each",
+          "explanation": {
+            "en": "'…with six people in each cabin.'",
+            "uz": "'…with six people in each cabin' – har bir uychada olti kishi.",
+            "ru": "«…with six people in each cabin» – по шесть человек в домике."
+          },
+          "hint": {
+            "en": "Listen for the sentence about where students sleep.",
+            "uz": "O‘quvchilar qayerda uxlashi haqidagi gapni tinglang.",
+            "ru": "Слушайте предложение о том, где спят ученики."
+          }
+        },
+        {
+          "number": 11,
+          "task_type": "gap_fill_open",
+          "accepted": [
+            "talent"
+          ],
+          "rule": "ONE WORD and/or A NUMBER",
+          "stem": "Wednesday evenings: a (11) ________ show",
+          "explanation": {
+            "en": "'On Wednesday evenings we have a talent show.'",
+            "uz": "'On Wednesday evenings we have a talent show' – iste’dodlar shousi.",
+            "ru": "«On Wednesday evenings we have a talent show» – конкурс талантов."
+          },
+          "hint": {
+            "en": "Listen for 'Wednesday evenings'. Last year students performed a play at it.",
+            "uz": "'Wednesday evenings' so‘zlarini tinglang. O‘tgan yili o‘quvchilar unda spektakl qo‘yishgan.",
+            "ru": "Слушайте «Wednesday evenings». В прошлом году ученики показали там спектакль."
+          }
+        },
+        {
+          "number": 12,
+          "task_type": "gap_fill_open",
+          "accepted": [
+            "volleyball"
+          ],
+          "rule": "ONE WORD and/or A NUMBER",
+          "stem": "Afternoon activities: hiking, photography or (12) ________",
+          "explanation": {
+            "en": "'…hiking, photography or volleyball.' Check the spelling: volleyball.",
+            "uz": "'…hiking, photography or volleyball.' Imloga e’tibor bering: volleyball.",
+            "ru": "«…hiking, photography or volleyball». Проверьте написание: volleyball."
+          },
+          "hint": {
+            "en": "Listen for the list of afternoon activities – you need the last one.",
+            "uz": "Tushdan keyingi mashg‘ulotlar ro‘yxatini tinglang – sizga oxirgisi kerak.",
+            "ru": "Слушайте список занятий после обеда – вам нужно последнее."
+          }
+        },
+        {
+          "number": 13,
+          "task_type": "gap_fill_open",
+          "accepted": [
+            "transport"
+          ],
+          "rule": "ONE WORD and/or A NUMBER",
+          "stem": "The price includes all meals and (13) ________",
+          "explanation": {
+            "en": "'…that includes all meals and transport from Tashkent.'",
+            "uz": "'…barcha ovqat va Toshkentdan transport narxga kiradi.'",
+            "ru": "«…включает всё питание и транспорт из Ташкента»."
+          },
+          "hint": {
+            "en": "Listen for the price. After it, the speaker says what it includes besides meals – and from which city.",
+            "uz": "Narxni tinglang. Undan keyin so‘zlovchi ovqatdan tashqari nima kirishini aytadi – va qaysi shahardan.",
+            "ru": "Слушайте цену. После неё говорящий называет, что ещё входит, кроме еды, – и из какого города."
+          }
+        },
+        {
+          "number": 14,
+          "task_type": "gap_fill_open",
+          "accepted": [
+            "boots"
+          ],
+          "rule": "ONE WORD and/or A NUMBER",
+          "stem": "The one thing you really need to bring: a good pair of (14) ________",
+          "explanation": {
+            "en": "'The only thing you really need is a good pair of boots.' 'Electronics' is what you should NOT bring.",
+            "uz": "'…sizga kerak bo‘lgan yagona narsa – yaxshi botinka (boots).' Elektronika olib kelmaslik kerak.",
+            "ru": "«…единственное, что нужно, – хорошие ботинки (boots)». Электронику брать НЕ нужно."
+          },
+          "hint": {
+            "en": "Listen after 'Please don't bring expensive electronics'. What is the only thing you really need?",
+            "uz": "'Please don't bring expensive electronics' dan keyin tinglang. Sizga haqiqatan kerak bo‘lgan yagona narsa nima?",
+            "ru": "Слушайте после «Please don't bring expensive electronics». Что единственное вам действительно нужно?"
+          }
+        }
       ]
     },
     {
@@ -90,33 +492,137 @@
       "exam_part": "L3",
       "level": "B1",
       "title": "Where are they?",
-      "instructions": { "en": "You will hear people speaking in different situations. Match each speaker (15–18) to the place where the speaker is (A–F). There are TWO EXTRA places which you do not need to use." },
+      "instructions": {
+        "en": "You will hear people speaking in different situations. Match each speaker (15–18) to the place where the speaker is (A–F). There are TWO EXTRA places which you do not need to use."
+      },
       "stimulus": {
         "optionsTitle": "Places",
         "options": [
-          { "key": "A", "text": "at a train station" },
-          { "key": "B", "text": "in a hospital" },
-          { "key": "C", "text": "at an airport" },
-          { "key": "D", "text": "in a library" },
-          { "key": "E", "text": "at a sports stadium" },
-          { "key": "F", "text": "in a bookshop" }
+          {
+            "key": "A",
+            "text": "at a train station"
+          },
+          {
+            "key": "B",
+            "text": "in a hospital"
+          },
+          {
+            "key": "C",
+            "text": "at an airport"
+          },
+          {
+            "key": "D",
+            "text": "in a library"
+          },
+          {
+            "key": "E",
+            "text": "at a sports stadium"
+          },
+          {
+            "key": "F",
+            "text": "in a bookshop"
+          }
         ]
       },
       "audio": [
-        ["NAR", "Speaker one."], ["CHARLIE", "Right, I've checked in my suitcase, but they say the gate won't open for another forty minutes. Apparently there's fog at the other end, so we might not take off on time. I'll grab a coffee and keep an eye on the screens."],
-        ["NAR", "Speaker two."], ["SARAH", "The nurse said I should wait here until my name is called. They want to check my blood pressure again before I see the doctor, so it might be a while. Could you pick up the kids from school if I'm late?"],
-        ["NAR", "Speaker three."], ["ERIC", "Excuse me, could you keep your voice down? I'm trying to finish this essay. And by the way, you can't take those reference books home – they have to stay on this floor. You could photocopy the pages you need, though."],
-        ["NAR", "Speaker four."], ["MATILDA", "Can you believe it? Twenty thousand people, and we've ended up right behind the goal! If our team scores in this half, we'll have the best view in the place. Pass me the scarf, would you? It's getting cold."]
+        [
+          "NAR",
+          "Speaker one."
+        ],
+        [
+          "CHARLIE",
+          "Right, I've checked in my suitcase, but they say the gate won't open for another forty minutes. Apparently there's fog at the other end, so we might not take off on time. I'll grab a coffee and keep an eye on the screens."
+        ],
+        [
+          "NAR",
+          "Speaker two."
+        ],
+        [
+          "SARAH",
+          "The nurse said I should wait here until my name is called. They want to check my blood pressure again before I see the doctor, so it might be a while. Could you pick up the kids from school if I'm late?"
+        ],
+        [
+          "NAR",
+          "Speaker three."
+        ],
+        [
+          "ERIC",
+          "Excuse me, could you keep your voice down? I'm trying to finish this essay. And by the way, you can't take those reference books home – they have to stay on this floor. You could photocopy the pages you need, though."
+        ],
+        [
+          "NAR",
+          "Speaker four."
+        ],
+        [
+          "MATILDA",
+          "Can you believe it? Twenty thousand people, and we've ended up right behind the goal! If our team scores in this half, we'll have the best view in the place. Pass me the scarf, would you? It's getting cold."
+        ]
       ],
       "items": [
-        { "number": 15, "task_type": "matching_with_extras", "correct": "C", "stem": "Speaker 1",
-          "explanation": { "en": "'Checked in my suitcase', 'gate', 'take off' – these are airport words. A train does not 'take off'.", "uz": "'Checked in my suitcase', 'gate', 'take off' – aeroport so‘zlari. Poyezd 'take off' qilmaydi.", "ru": "«Checked in my suitcase», «gate», «take off» – слова аэропорта. Поезд не «взлетает»." } },
-        { "number": 16, "task_type": "matching_with_extras", "correct": "B", "stem": "Speaker 2",
-          "explanation": { "en": "A nurse, blood pressure and a doctor: the speaker is in a hospital.", "uz": "Hamshira, qon bosimi va shifokor – so‘zlovchi shifoxonada.", "ru": "Медсестра, давление и врач – говорящий в больнице." } },
-        { "number": 17, "task_type": "matching_with_extras", "correct": "D", "stem": "Speaker 3",
-          "explanation": { "en": "Quiet, reference books that cannot be taken home, photocopying – a library. In a bookshop you buy books and take them home.", "uz": "Jimlik, uyga olib ketib bo‘lmaydigan ma’lumotnomalar, nusxa ko‘chirish – kutubxona. Kitob do‘konida kitobni sotib olib uyga olib ketasiz.", "ru": "Тишина, справочники, которые нельзя унести домой, ксерокопии – библиотека. В книжном магазине книги покупают и уносят." } },
-        { "number": 18, "task_type": "matching_with_extras", "correct": "E", "stem": "Speaker 4",
-          "explanation": { "en": "Twenty thousand people, the goal, 'our team scores' – a sports stadium.", "uz": "Yigirma ming kishi, darvoza, 'jamoamiz gol ursa' – sport stadioni.", "ru": "Двадцать тысяч человек, ворота, «наша команда забьёт» – стадион." } }
+        {
+          "number": 15,
+          "task_type": "matching_with_extras",
+          "correct": "C",
+          "stem": "Speaker 1",
+          "explanation": {
+            "en": "'Checked in my suitcase', 'gate', 'take off' – these are airport words. A train does not 'take off'.",
+            "uz": "'Checked in my suitcase', 'gate', 'take off' – aeroport so‘zlari. Poyezd 'take off' qilmaydi.",
+            "ru": "«Checked in my suitcase», «gate», «take off» – слова аэропорта. Поезд не «взлетает»."
+          },
+          "hint": {
+            "en": "Speaker 1 talks about a suitcase, a gate and fog. Where do you hear these things?",
+            "uz": "1-so‘zlovchi chamadon, gate (chiqish joyi) va tuman haqida gapiradi. Bular qayerda eshitiladi?",
+            "ru": "Говорящий 1 говорит о чемодане, выходе на посадку и тумане. Где это можно услышать?"
+          }
+        },
+        {
+          "number": 16,
+          "task_type": "matching_with_extras",
+          "correct": "B",
+          "stem": "Speaker 2",
+          "explanation": {
+            "en": "A nurse, blood pressure and a doctor: the speaker is in a hospital.",
+            "uz": "Hamshira, qon bosimi va shifokor – so‘zlovchi shifoxonada.",
+            "ru": "Медсестра, давление и врач – говорящий в больнице."
+          },
+          "hint": {
+            "en": "Speaker 2 mentions a nurse, blood pressure and a doctor.",
+            "uz": "2-so‘zlovchi hamshira, qon bosimi va shifokorni tilga oladi.",
+            "ru": "Говорящий 2 упоминает медсестру, давление и врача."
+          }
+        },
+        {
+          "number": 17,
+          "task_type": "matching_with_extras",
+          "correct": "D",
+          "stem": "Speaker 3",
+          "explanation": {
+            "en": "Quiet, reference books that cannot be taken home, photocopying – a library. In a bookshop you buy books and take them home.",
+            "uz": "Jimlik, uyga olib ketib bo‘lmaydigan ma’lumotnomalar, nusxa ko‘chirish – kutubxona. Kitob do‘konida kitobni sotib olib uyga olib ketasiz.",
+            "ru": "Тишина, справочники, которые нельзя унести домой, ксерокопии – библиотека. В книжном магазине книги покупают и уносят."
+          },
+          "hint": {
+            "en": "Speaker 3 asks someone to be quiet and talks about reference books that can't be taken home. Can you buy books there?",
+            "uz": "3-so‘zlovchi jim bo‘lishni so‘raydi va uyga olib ketib bo‘lmaydigan ma’lumotnoma kitoblar haqida gapiradi. U yerda kitob sotib olsa bo‘ladimi?",
+            "ru": "Говорящий 3 просит не шуметь и говорит о справочниках, которые нельзя брать домой. Можно ли там купить книги?"
+          }
+        },
+        {
+          "number": 18,
+          "task_type": "matching_with_extras",
+          "correct": "E",
+          "stem": "Speaker 4",
+          "explanation": {
+            "en": "Twenty thousand people, the goal, 'our team scores' – a sports stadium.",
+            "uz": "Yigirma ming kishi, darvoza, 'jamoamiz gol ursa' – sport stadioni.",
+            "ru": "Двадцать тысяч человек, ворота, «наша команда забьёт» – стадион."
+          },
+          "hint": {
+            "en": "Speaker 4: twenty thousand people, a goal and a team.",
+            "uz": "4-so‘zlovchi: yigirma ming kishi, darvoza va jamoa.",
+            "ru": "Говорящий 4: двадцать тысяч человек, ворота и команда."
+          }
+        }
       ]
     },
     {
@@ -124,30 +630,135 @@
       "exam_part": "L4",
       "level": "B1",
       "title": "Navruz Park",
-      "instructions": { "en": "You will hear someone giving a talk. Label the places (19–23) on the map (A–H). There are THREE extra options which you do not need to use." },
+      "instructions": {
+        "en": "You will hear someone giving a talk. Label the places (19–23) on the map (A–H). There are THREE extra options which you do not need to use."
+      },
       "image": "map.png",
       "stimulus": {
         "title": "Navruz Park",
         "optionsTitle": "Letters on the map",
         "options": [
-          { "key": "A", "text": "A" }, { "key": "B", "text": "B" }, { "key": "C", "text": "C" }, { "key": "D", "text": "D" },
-          { "key": "E", "text": "E" }, { "key": "F", "text": "F" }, { "key": "G", "text": "G" }, { "key": "H", "text": "H" }
+          {
+            "key": "A",
+            "text": "A"
+          },
+          {
+            "key": "B",
+            "text": "B"
+          },
+          {
+            "key": "C",
+            "text": "C"
+          },
+          {
+            "key": "D",
+            "text": "D"
+          },
+          {
+            "key": "E",
+            "text": "E"
+          },
+          {
+            "key": "F",
+            "text": "F"
+          },
+          {
+            "key": "G",
+            "text": "G"
+          },
+          {
+            "key": "H",
+            "text": "H"
+          }
         ]
       },
       "audio": [
-        ["ROGER", "Welcome to Navruz Park. Let me explain where everything is. You're standing at the main entrance, at the bottom of the map. Immediately on your right as you come in is the bicycle hire, so if you'd like to explore the park on two wheels, that's the place to start. Now, follow the main path north, towards the lake. About halfway along, on the left-hand side, you'll see the children's playground. It's next to the big oak tree. Opposite the playground, on the other side of the path, there's a small building that used to be the toilets, but it's only a storage room now. The new toilets are further on. When you reach the lake, turn left. The café is on the western side of the lake, so you can sit outside and watch the water. If you keep walking round the lake to the far side, the northern shore, you'll find the open-air theatre, where we have concerts every Saturday. And the new toilets? They're on the eastern side of the lake, directly opposite the café."]
+        [
+          "ROGER",
+          "Welcome to Navruz Park. Let me explain where everything is. You're standing at the main entrance, at the bottom of the map. Immediately on your right as you come in is the bicycle hire, so if you'd like to explore the park on two wheels, that's the place to start. Now, follow the main path north, towards the lake. About halfway along, on the left-hand side, you'll see the children's playground. It's next to the big oak tree. Opposite the playground, on the other side of the path, there's a small building that used to be the toilets, but it's only a storage room now. The new toilets are further on. When you reach the lake, turn left. The café is on the western side of the lake, so you can sit outside and watch the water. If you keep walking round the lake to the far side, the northern shore, you'll find the open-air theatre, where we have concerts every Saturday. And the new toilets? They're on the eastern side of the lake, directly opposite the café."
+        ]
       ],
       "items": [
-        { "number": 19, "task_type": "map_labelling", "correct": "E", "stem": "Café",
-          "explanation": { "en": "'When you reach the lake, turn left. The café is on the western side of the lake.'", "uz": "'Ko‘lga yetganda chapga buriling. Kafe ko‘lning g‘arbiy tomonida.'", "ru": "«Дойдя до озера, поверните налево. Кафе на западной стороне озера»." } },
-        { "number": 20, "task_type": "map_labelling", "correct": "C", "stem": "Children's playground",
-          "explanation": { "en": "'About halfway along, on the left-hand side… next to the big oak tree.'", "uz": "'Yo‘lning taxminan yarmida, chap tomonda… katta eman daraxti yonida.'", "ru": "«Примерно на полпути, слева… рядом с большим дубом»." } },
-        { "number": 21, "task_type": "map_labelling", "correct": "B", "stem": "Bicycle hire",
-          "explanation": { "en": "'Immediately on your right as you come in' – next to the entrance, on the right.", "uz": "'Kirishingiz bilan darhol o‘ng tomonda' – kirish yonida, o‘ngda.", "ru": "«Сразу справа, как войдёте» – у входа, справа." } },
-        { "number": 22, "task_type": "map_labelling", "correct": "F", "stem": "Toilets",
-          "explanation": { "en": "Careful: D used to be the toilets but is now storage. The new toilets are 'on the eastern side of the lake, directly opposite the café'.", "uz": "Diqqat: D avval hojatxona bo‘lgan, endi omborxona. Yangi hojatxona 'ko‘lning sharqiy tomonida, kafening qarshisida'.", "ru": "Внимание: D раньше был туалетом, теперь это склад. Новые туалеты – «на восточной стороне озера, напротив кафе»." } },
-        { "number": 23, "task_type": "map_labelling", "correct": "G", "stem": "Open-air theatre",
-          "explanation": { "en": "'…round the lake to the far side, the northern shore.'", "uz": "'…ko‘l atrofidan narigi tomonga, shimoliy sohilga.'", "ru": "«…вокруг озера на дальнюю сторону, северный берег»." } }
+        {
+          "number": 19,
+          "task_type": "map_labelling",
+          "correct": "E",
+          "stem": "Café",
+          "explanation": {
+            "en": "'When you reach the lake, turn left. The café is on the western side of the lake.'",
+            "uz": "'Ko‘lga yetganda chapga buriling. Kafe ko‘lning g‘arbiy tomonida.'",
+            "ru": "«Дойдя до озера, поверните налево. Кафе на западной стороне озера»."
+          },
+          "hint": {
+            "en": "Listen for 'When you reach the lake, turn left'. On which side of the lake is it?",
+            "uz": "'When you reach the lake, turn left' gapini tinglang. U ko‘lning qaysi tomonida?",
+            "ru": "Слушайте «When you reach the lake, turn left». С какой стороны озера это находится?"
+          }
+        },
+        {
+          "number": 20,
+          "task_type": "map_labelling",
+          "correct": "C",
+          "stem": "Children's playground",
+          "explanation": {
+            "en": "'About halfway along, on the left-hand side… next to the big oak tree.'",
+            "uz": "'Yo‘lning taxminan yarmida, chap tomonda… katta eman daraxti yonida.'",
+            "ru": "«Примерно на полпути, слева… рядом с большим дубом»."
+          },
+          "hint": {
+            "en": "Follow the main path north. It is about halfway along, on the left, next to a big tree.",
+            "uz": "Asosiy yo‘ldan shimolga yuring. U taxminan yo‘lning yarmida, chap tomonda, katta daraxt yonida.",
+            "ru": "Идите по главной дорожке на север. Это примерно на середине пути, слева, рядом с большим деревом."
+          }
+        },
+        {
+          "number": 21,
+          "task_type": "map_labelling",
+          "correct": "B",
+          "stem": "Bicycle hire",
+          "explanation": {
+            "en": "'Immediately on your right as you come in' – next to the entrance, on the right.",
+            "uz": "'Kirishingiz bilan darhol o‘ng tomonda' – kirish yonida, o‘ngda.",
+            "ru": "«Сразу справа, как войдёте» – у входа, справа."
+          },
+          "hint": {
+            "en": "Start at the main entrance at the bottom of the map. What is immediately on your right?",
+            "uz": "Xaritaning pastidagi asosiy kirishdan boshlang. Darhol o‘ng tomoningizda nima bor?",
+            "ru": "Начните от главного входа внизу карты. Что находится сразу справа?"
+          }
+        },
+        {
+          "number": 22,
+          "task_type": "map_labelling",
+          "correct": "F",
+          "stem": "Toilets",
+          "explanation": {
+            "en": "Careful: D used to be the toilets but is now storage. The new toilets are 'on the eastern side of the lake, directly opposite the café'.",
+            "uz": "Diqqat: D avval hojatxona bo‘lgan, endi omborxona. Yangi hojatxona 'ko‘lning sharqiy tomonida, kafening qarshisida'.",
+            "ru": "Внимание: D раньше был туалетом, теперь это склад. Новые туалеты – «на восточной стороне озера, напротив кафе»."
+          },
+          "hint": {
+            "en": "Careful – the old building opposite the playground is not used for this any more. Listen to the last sentence.",
+            "uz": "Ehtiyot bo‘ling – o‘yin maydonchasi qarshisidagi eski bino endi bunga ishlatilmaydi. Oxirgi gapni tinglang.",
+            "ru": "Внимание: старое здание напротив площадки больше для этого не используется. Слушайте последнее предложение."
+          }
+        },
+        {
+          "number": 23,
+          "task_type": "map_labelling",
+          "correct": "G",
+          "stem": "Open-air theatre",
+          "explanation": {
+            "en": "'…round the lake to the far side, the northern shore.'",
+            "uz": "'…ko‘l atrofidan narigi tomonga, shimoliy sohilga.'",
+            "ru": "«…вокруг озера на дальнюю сторону, северный берег»."
+          },
+          "hint": {
+            "en": "Keep walking round the lake to the far side. Which shore is it on?",
+            "uz": "Ko‘l atrofida narigi tomonga yurishda davom eting. U qaysi qirg‘oqda?",
+            "ru": "Обойдите озеро до дальней стороны. На каком берегу это находится?"
+          }
+        }
       ]
     },
     {
@@ -155,53 +766,286 @@
       "exam_part": "L5",
       "level": "B2",
       "title": "Three conversations",
-      "instructions": { "en": "You will hear three extracts. Choose the correct answer (A, B or C) for each question (24–29). There are TWO questions for each extract." },
+      "instructions": {
+        "en": "You will hear three extracts. Choose the correct answer (A, B or C) for each question (24–29). There are TWO questions for each extract."
+      },
       "stimulus": {
         "sections": [
-          { "from": 24, "to": 25, "title": "Extract One", "instructions": "Two students are talking about a presentation." },
-          { "from": 26, "to": 27, "title": "Extract Two", "instructions": "A radio presenter is interviewing a beekeeper." },
-          { "from": 28, "to": 29, "title": "Extract Three", "instructions": "A teacher is talking to a parent." }
+          {
+            "from": 24,
+            "to": 25,
+            "title": "Extract One",
+            "instructions": "Two students are talking about a presentation."
+          },
+          {
+            "from": 26,
+            "to": 27,
+            "title": "Extract Two",
+            "instructions": "A radio presenter is interviewing a beekeeper."
+          },
+          {
+            "from": 28,
+            "to": 29,
+            "title": "Extract Three",
+            "instructions": "A teacher is talking to a parent."
+          }
         ]
       },
       "audio": [
-        ["NAR", "Extract one."],
-        ["JESSICA", "Have you finished your part of the presentation, Tom?"],
-        ["WILL", "Almost. I've done the slides on the history of the Silk Road, but I'm still not happy with the ending."],
-        ["JESSICA", "What's wrong with it?"],
-        ["WILL", "It just stops. I think we need a question for the audience at the end – something to make them think."],
-        ["JESSICA", "Good idea. But remember, Professor Karimova said we only have ten minutes. Last time our group went over the time and lost marks."],
-        ["WILL", "True. I'll cut the two slides about trade routes, then. They repeat what Aziz says anyway."],
-        ["NAR", "Extract two."],
-        ["CHARLIE", "Today I'm talking to Nodira, who keeps bees in the Fergana Valley. Nodira, how did you start?"],
-        ["MATILDA", "Actually, it was an accident. My neighbour was moving to the city and couldn't take his hives with him. He asked me to look after them for one summer – and I never gave them back!"],
-        ["CHARLIE", "Is it difficult work?"],
-        ["MATILDA", "Physically, not really. The hardest part is the weather. If spring is too cold, the flowers come late and the bees have nothing to eat. Last year I had to feed them sugar water for almost a month."],
-        ["NAR", "Extract three."],
-        ["SARAH", "Thanks for coming in, Mr Rahimov. I wanted to talk to you about Jasur's reading."],
-        ["ROGER", "Is there a problem? He reads every evening."],
-        ["SARAH", "That's exactly it. He reads a lot, but always the same kind of thing – football magazines. His vocabulary is good, but in exams he struggles with longer, more academic texts."],
-        ["ROGER", "So what do you suggest?"],
-        ["SARAH", "I'm not asking him to stop reading about football. But perhaps once a week he could read a newspaper article about science or history, and tell you about it at dinner."]
+        [
+          "NAR",
+          "Extract one."
+        ],
+        [
+          "JESSICA",
+          "Have you finished your part of the presentation, Tom?"
+        ],
+        [
+          "WILL",
+          "Almost. I've done the slides on the history of the Silk Road, but I'm still not happy with the ending."
+        ],
+        [
+          "JESSICA",
+          "What's wrong with it?"
+        ],
+        [
+          "WILL",
+          "It just stops. I think we need a question for the audience at the end – something to make them think."
+        ],
+        [
+          "JESSICA",
+          "Good idea. But remember, Professor Karimova said we only have ten minutes. Last time our group went over the time and lost marks."
+        ],
+        [
+          "WILL",
+          "True. I'll cut the two slides about trade routes, then. They repeat what Aziz says anyway."
+        ],
+        [
+          "NAR",
+          "Extract two."
+        ],
+        [
+          "CHARLIE",
+          "Today I'm talking to Nodira, who keeps bees in the Fergana Valley. Nodira, how did you start?"
+        ],
+        [
+          "MATILDA",
+          "Actually, it was an accident. My neighbour was moving to the city and couldn't take his hives with him. He asked me to look after them for one summer – and I never gave them back!"
+        ],
+        [
+          "CHARLIE",
+          "Is it difficult work?"
+        ],
+        [
+          "MATILDA",
+          "Physically, not really. The hardest part is the weather. If spring is too cold, the flowers come late and the bees have nothing to eat. Last year I had to feed them sugar water for almost a month."
+        ],
+        [
+          "NAR",
+          "Extract three."
+        ],
+        [
+          "SARAH",
+          "Thanks for coming in, Mr Rahimov. I wanted to talk to you about Jasur's reading."
+        ],
+        [
+          "ROGER",
+          "Is there a problem? He reads every evening."
+        ],
+        [
+          "SARAH",
+          "That's exactly it. He reads a lot, but always the same kind of thing – football magazines. His vocabulary is good, but in exams he struggles with longer, more academic texts."
+        ],
+        [
+          "ROGER",
+          "So what do you suggest?"
+        ],
+        [
+          "SARAH",
+          "I'm not asking him to stop reading about football. But perhaps once a week he could read a newspaper article about science or history, and tell you about it at dinner."
+        ]
       ],
       "items": [
-        { "number": 24, "task_type": "mcq", "correct": "A", "stem": "What does Tom want to add to the presentation?",
-          "options": [ { "key": "A", "text": "a question for the audience" }, { "key": "B", "text": "more slides about trade routes" }, { "key": "C", "text": "a short video" } ],
-          "explanation": { "en": "'I think we need a question for the audience at the end.' He actually removes the trade-route slides (B).", "uz": "'Oxirida tinglovchilarga savol kerak deb o‘ylayman.' Savdo yo‘llari haqidagi slaydlarni (B) esa olib tashlaydi.", "ru": "«Думаю, в конце нужен вопрос к аудитории». А слайды о торговых путях (B) он как раз убирает." } },
-        { "number": 25, "task_type": "mcq", "correct": "C", "stem": "Why does Tom decide to remove two slides?",
-          "options": [ { "key": "A", "text": "They contain mistakes." }, { "key": "B", "text": "The professor did not like them." }, { "key": "C", "text": "The talk must be short, and they repeat another speaker." } ],
-          "explanation": { "en": "There is a ten-minute limit, and the slides 'repeat what Aziz says anyway'. Nobody says they contain mistakes.", "uz": "O‘n daqiqalik cheklov bor va slaydlar 'baribir Aziz aytganini takrorlaydi'. Xato borligi aytilmagan.", "ru": "Есть лимит в десять минут, и слайды «всё равно повторяют то, что говорит Азиз». Об ошибках не сказано." } },
-        { "number": 26, "task_type": "mcq", "correct": "B", "stem": "How did Nodira start keeping bees?",
-          "options": [ { "key": "A", "text": "She studied beekeeping at college." }, { "key": "B", "text": "She took over a neighbour's hives." }, { "key": "C", "text": "She bought hives in the city." } ],
-          "explanation": { "en": "Her neighbour asked her to look after his hives 'and I never gave them back'.", "uz": "Qo‘shnisi undan uyalarga qarab turishni so‘ragan va u 'ularni hech qachon qaytarmagan'.", "ru": "Сосед попросил присмотреть за ульями, «а я их так и не вернула»." } },
-        { "number": 27, "task_type": "mcq", "correct": "C", "stem": "What does Nodira find most difficult?",
-          "options": [ { "key": "A", "text": "selling the honey" }, { "key": "B", "text": "the physical work" }, { "key": "C", "text": "the effects of the weather" } ],
-          "explanation": { "en": "'Physically, not really. The hardest part is the weather.'", "uz": "'Jismonan unchalik emas. Eng qiyini – ob-havo.'", "ru": "«Физически – не очень. Самое трудное – погода»." } },
-        { "number": 28, "task_type": "mcq", "correct": "B", "stem": "What is the teacher's concern about Jasur?",
-          "options": [ { "key": "A", "text": "He does not read enough." }, { "key": "B", "text": "He reads only one type of text." }, { "key": "C", "text": "His vocabulary is weak." } ],
-          "explanation": { "en": "'He reads a lot, but always the same kind of thing.' His vocabulary is good (not C).", "uz": "'U ko‘p o‘qiydi, lekin doim bir xil narsani.' Lug‘ati yaxshi (C emas).", "ru": "«Он много читает, но всегда одно и то же». Словарный запас хороший (не C)." } },
-        { "number": 29, "task_type": "mcq", "correct": "C", "stem": "The teacher suggests that Jasur should …",
-          "options": [ { "key": "A", "text": "join a science club." }, { "key": "B", "text": "stop reading football magazines." }, { "key": "C", "text": "read an article and talk about it at home." } ],
-          "explanation": { "en": "'Once a week he could read a newspaper article… and tell you about it at dinner.' She says she is NOT asking him to stop reading about football.", "uz": "'Haftada bir marta gazeta maqolasini o‘qib, kechki ovqatda gapirib berishi mumkin.' Futbol haqida o‘qishni to‘xtatishni so‘ramaydi.", "ru": "«Раз в неделю он мог бы прочитать статью… и рассказать вам за ужином». Бросать читать о футболе она НЕ просит." } }
+        {
+          "number": 24,
+          "task_type": "mcq",
+          "correct": "A",
+          "stem": "What does Tom want to add to the presentation?",
+          "options": [
+            {
+              "key": "A",
+              "text": "a question for the audience"
+            },
+            {
+              "key": "B",
+              "text": "more slides about trade routes"
+            },
+            {
+              "key": "C",
+              "text": "a short video"
+            }
+          ],
+          "explanation": {
+            "en": "'I think we need a question for the audience at the end.' He actually removes the trade-route slides (B).",
+            "uz": "'Oxirida tinglovchilarga savol kerak deb o‘ylayman.' Savdo yo‘llari haqidagi slaydlarni (B) esa olib tashlaydi.",
+            "ru": "«Думаю, в конце нужен вопрос к аудитории». А слайды о торговых путях (B) он как раз убирает."
+          },
+          "hint": {
+            "en": "Extract 1: Tom is not happy with the ending. What does he think the talk needs at the end?",
+            "uz": "1-parcha: Tom yakunidan norozi. Uning fikricha, nutq oxirida nima kerak?",
+            "ru": "Отрывок 1: Тому не нравится концовка. Что, по его мнению, нужно в конце?"
+          }
+        },
+        {
+          "number": 25,
+          "task_type": "mcq",
+          "correct": "C",
+          "stem": "Why does Tom decide to remove two slides?",
+          "options": [
+            {
+              "key": "A",
+              "text": "They contain mistakes."
+            },
+            {
+              "key": "B",
+              "text": "The professor did not like them."
+            },
+            {
+              "key": "C",
+              "text": "The talk must be short, and they repeat another speaker."
+            }
+          ],
+          "explanation": {
+            "en": "There is a ten-minute limit, and the slides 'repeat what Aziz says anyway'. Nobody says they contain mistakes.",
+            "uz": "O‘n daqiqalik cheklov bor va slaydlar 'baribir Aziz aytganini takrorlaydi'. Xato borligi aytilmagan.",
+            "ru": "Есть лимит в десять минут, и слайды «всё равно повторяют то, что говорит Азиз». Об ошибках не сказано."
+          },
+          "hint": {
+            "en": "Extract 1: listen to what Jessica says about time, and Tom's reply about what Aziz says.",
+            "uz": "1-parcha: Jessica vaqt haqida nima deganini va Tomning Aziz haqidagi javobini tinglang.",
+            "ru": "Отрывок 1: слушайте, что Джессика говорит о времени, и ответ Тома про Азиза."
+          }
+        },
+        {
+          "number": 26,
+          "task_type": "mcq",
+          "correct": "B",
+          "stem": "How did Nodira start keeping bees?",
+          "options": [
+            {
+              "key": "A",
+              "text": "She studied beekeeping at college."
+            },
+            {
+              "key": "B",
+              "text": "She took over a neighbour's hives."
+            },
+            {
+              "key": "C",
+              "text": "She bought hives in the city."
+            }
+          ],
+          "explanation": {
+            "en": "Her neighbour asked her to look after his hives 'and I never gave them back'.",
+            "uz": "Qo‘shnisi undan uyalarga qarab turishni so‘ragan va u 'ularni hech qachon qaytarmagan'.",
+            "ru": "Сосед попросил присмотреть за ульями, «а я их так и не вернула»."
+          },
+          "hint": {
+            "en": "Extract 2: Nodira says it was 'an accident'. What did her neighbour ask her to do?",
+            "uz": "2-parcha: Nodira bu 'tasodif' bo‘lganini aytadi. Qo‘shnisi undan nima qilishni so‘ragan?",
+            "ru": "Отрывок 2: Нодира говорит, что это была «случайность». О чём её попросил сосед?"
+          }
+        },
+        {
+          "number": 27,
+          "task_type": "mcq",
+          "correct": "C",
+          "stem": "What does Nodira find most difficult?",
+          "options": [
+            {
+              "key": "A",
+              "text": "selling the honey"
+            },
+            {
+              "key": "B",
+              "text": "the physical work"
+            },
+            {
+              "key": "C",
+              "text": "the effects of the weather"
+            }
+          ],
+          "explanation": {
+            "en": "'Physically, not really. The hardest part is the weather.'",
+            "uz": "'Jismonan unchalik emas. Eng qiyini – ob-havo.'",
+            "ru": "«Физически – не очень. Самое трудное – погода»."
+          },
+          "hint": {
+            "en": "Extract 2: she says the work is not physically hard. Listen for 'The hardest part is…'.",
+            "uz": "2-parcha: u ish jismonan qiyin emasligini aytadi. 'The hardest part is…' ni tinglang.",
+            "ru": "Отрывок 2: она говорит, что физически работа не тяжёлая. Слушайте «The hardest part is…»."
+          }
+        },
+        {
+          "number": 28,
+          "task_type": "mcq",
+          "correct": "B",
+          "stem": "What is the teacher's concern about Jasur?",
+          "options": [
+            {
+              "key": "A",
+              "text": "He does not read enough."
+            },
+            {
+              "key": "B",
+              "text": "He reads only one type of text."
+            },
+            {
+              "key": "C",
+              "text": "His vocabulary is weak."
+            }
+          ],
+          "explanation": {
+            "en": "'He reads a lot, but always the same kind of thing.' His vocabulary is good (not C).",
+            "uz": "'U ko‘p o‘qiydi, lekin doim bir xil narsani.' Lug‘ati yaxshi (C emas).",
+            "ru": "«Он много читает, но всегда одно и то же». Словарный запас хороший (не C)."
+          },
+          "hint": {
+            "en": "Extract 3: Jasur reads every evening – so what exactly is the problem? Listen to the word 'always'.",
+            "uz": "3-parcha: Jasur har oqshom o‘qiydi – unda muammo nimada? 'always' so‘zini tinglang.",
+            "ru": "Отрывок 3: Жасур читает каждый вечер – так в чём же проблема? Слушайте слово «always»."
+          }
+        },
+        {
+          "number": 29,
+          "task_type": "mcq",
+          "correct": "C",
+          "stem": "The teacher suggests that Jasur should …",
+          "options": [
+            {
+              "key": "A",
+              "text": "join a science club."
+            },
+            {
+              "key": "B",
+              "text": "stop reading football magazines."
+            },
+            {
+              "key": "C",
+              "text": "read an article and talk about it at home."
+            }
+          ],
+          "explanation": {
+            "en": "'Once a week he could read a newspaper article… and tell you about it at dinner.' She says she is NOT asking him to stop reading about football.",
+            "uz": "'Haftada bir marta gazeta maqolasini o‘qib, kechki ovqatda gapirib berishi mumkin.' Futbol haqida o‘qishni to‘xtatishni so‘ramaydi.",
+            "ru": "«Раз в неделю он мог бы прочитать статью… и рассказать вам за ужином». Бросать читать о футболе она НЕ просит."
+          },
+          "hint": {
+            "en": "Extract 3: listen to the teacher's last suggestion – what should Jasur read, and when should he talk about it?",
+            "uz": "3-parcha: o‘qituvchining oxirgi taklifini tinglang – Jasur nimani o‘qishi va qachon bu haqda gapirishi kerak?",
+            "ru": "Отрывок 3: слушайте последнее предложение учителя – что Жасуру читать и когда об этом рассказывать?"
+          }
+        }
       ]
     },
     {
@@ -209,27 +1053,137 @@
       "exam_part": "L6",
       "level": "B2",
       "title": "The history of paper",
-      "instructions": { "en": "You will hear a part of a lecture. For each question, fill in the missing information in the numbered space. Write no more than ONE WORD for each answer." },
+      "instructions": {
+        "en": "You will hear a part of a lecture. For each question, fill in the missing information in the numbered space. Write no more than ONE WORD for each answer."
+      },
       "stimulus": {
         "title": "THE HISTORY OF PAPER",
         "passage": "Paper was first made in (30) ________, around two thousand years ago.\nEarly paper was made from tree bark, old fishing (31) ________ and pieces of cloth.\nFor several centuries the method was kept (32) ________.\nIn the eighth century, (33) ________ became famous for high-quality paper.\nIn Europe, parchment was made from animal (34) ________.\nThe great advantage of paper was that it was (35) ________."
       },
       "audio": [
-        ["ERIC", "Good afternoon. Today's lecture is about one of the most important inventions in history: paper. Most historians agree that paper was first made in China, around two thousand years ago. Early Chinese paper was made from the bark of trees, old fishing nets and pieces of cloth, which were soaked in water and beaten into a pulp. For several centuries, the technique was kept secret. It reached Central Asia in the eighth century, and Samarkand soon became famous for producing paper of very high quality. Samarkand paper was smooth and strong, and it was valued by scholars across the Islamic world. From there, papermaking spread to Baghdad, and later to Europe. In Europe, paper was at first considered less durable than parchment, which was made from animal skin. But paper had one great advantage: it was much cheaper. So when printing was invented in the fifteenth century, books became available to far more people than ever before."]
+        [
+          "ERIC",
+          "Good afternoon. Today's lecture is about one of the most important inventions in history: paper. Most historians agree that paper was first made in China, around two thousand years ago. Early Chinese paper was made from the bark of trees, old fishing nets and pieces of cloth, which were soaked in water and beaten into a pulp. For several centuries, the technique was kept secret. It reached Central Asia in the eighth century, and Samarkand soon became famous for producing paper of very high quality. Samarkand paper was smooth and strong, and it was valued by scholars across the Islamic world. From there, papermaking spread to Baghdad, and later to Europe. In Europe, paper was at first considered less durable than parchment, which was made from animal skin. But paper had one great advantage: it was much cheaper. So when printing was invented in the fifteenth century, books became available to far more people than ever before."
+        ]
       ],
       "items": [
-        { "number": 30, "task_type": "gap_fill_open", "accepted": ["China"], "rule": "ONE WORD", "stem": "Paper was first made in (30) ________",
-          "explanation": { "en": "'Paper was first made in China, around two thousand years ago.'", "uz": "'Qog‘oz birinchi marta Xitoyda (China) yasalgan.'", "ru": "«Бумагу впервые сделали в Китае (China)»." } },
-        { "number": 31, "task_type": "gap_fill_open", "accepted": ["nets"], "rule": "ONE WORD", "stem": "old fishing (31) ________",
-          "explanation": { "en": "'…the bark of trees, old fishing nets and pieces of cloth.'", "uz": "'…daraxt po‘stlog‘i, eski baliq to‘rlari (nets) va mato bo‘laklari.'", "ru": "«…кора деревьев, старые рыболовные сети (nets) и куски ткани»." } },
-        { "number": 32, "task_type": "gap_fill_open", "accepted": ["secret"], "rule": "ONE WORD", "stem": "the method was kept (32) ________",
-          "explanation": { "en": "'For several centuries, the technique was kept secret.'", "uz": "'Bir necha asr davomida bu usul sir (secret) saqlangan.'", "ru": "«Несколько веков технология держалась в секрете (secret)»." } },
-        { "number": 33, "task_type": "gap_fill_open", "accepted": ["Samarkand", "Samarqand"], "rule": "ONE WORD", "stem": "(33) ________ became famous for high-quality paper",
-          "explanation": { "en": "'…Samarkand soon became famous for producing paper of very high quality.'", "uz": "'…Samarqand tez orada juda sifatli qog‘ozi bilan mashhur bo‘ldi.'", "ru": "«…Самарканд вскоре прославился бумагой очень высокого качества»." } },
-        { "number": 34, "task_type": "gap_fill_open", "accepted": ["skin", "skins"], "rule": "ONE WORD", "stem": "parchment was made from animal (34) ________",
-          "explanation": { "en": "'…parchment, which was made from animal skin.'", "uz": "'…pergament hayvon terisidan (skin) tayyorlangan.'", "ru": "«…пергамент, который делали из кожи (skin) животных»." } },
-        { "number": 35, "task_type": "gap_fill_open", "accepted": ["cheaper", "cheap"], "rule": "ONE WORD", "stem": "it was (35) ________",
-          "explanation": { "en": "'…paper had one great advantage: it was much cheaper.'", "uz": "'…qog‘ozning bitta katta afzalligi bor edi: u ancha arzon (cheaper) edi.'", "ru": "«…у бумаги было одно большое преимущество: она была намного дешевле (cheaper)»." } }
+        {
+          "number": 30,
+          "task_type": "gap_fill_open",
+          "accepted": [
+            "China"
+          ],
+          "rule": "ONE WORD",
+          "stem": "Paper was first made in (30) ________",
+          "explanation": {
+            "en": "'Paper was first made in China, around two thousand years ago.'",
+            "uz": "'Qog‘oz birinchi marta Xitoyda (China) yasalgan.'",
+            "ru": "«Бумагу впервые сделали в Китае (China)»."
+          },
+          "hint": {
+            "en": "Listen near the beginning: 'Most historians agree that paper was first made in…'. You need a country.",
+            "uz": "Boshida tinglang: 'Most historians agree that paper was first made in…'. Mamlakat nomi kerak.",
+            "ru": "Слушайте в начале: «Most historians agree that paper was first made in…». Нужна страна."
+          }
+        },
+        {
+          "number": 31,
+          "task_type": "gap_fill_open",
+          "accepted": [
+            "nets"
+          ],
+          "rule": "ONE WORD",
+          "stem": "old fishing (31) ________",
+          "explanation": {
+            "en": "'…the bark of trees, old fishing nets and pieces of cloth.'",
+            "uz": "'…daraxt po‘stlog‘i, eski baliq to‘rlari (nets) va mato bo‘laklari.'",
+            "ru": "«…кора деревьев, старые рыболовные сети (nets) и куски ткани»."
+          },
+          "hint": {
+            "en": "Listen for the list of materials: tree bark, old fishing … and pieces of cloth.",
+            "uz": "Materiallar ro‘yxatini tinglang: daraxt po‘stlog‘i, eski baliq tutadigan … va mato bo‘laklari.",
+            "ru": "Слушайте список материалов: кора деревьев, старые рыболовные … и куски ткани."
+          }
+        },
+        {
+          "number": 32,
+          "task_type": "gap_fill_open",
+          "accepted": [
+            "secret"
+          ],
+          "rule": "ONE WORD",
+          "stem": "the method was kept (32) ________",
+          "explanation": {
+            "en": "'For several centuries, the technique was kept secret.'",
+            "uz": "'Bir necha asr davomida bu usul sir (secret) saqlangan.'",
+            "ru": "«Несколько веков технология держалась в секрете (secret)»."
+          },
+          "hint": {
+            "en": "Listen for 'For several centuries, the technique was kept…'. You need an adjective.",
+            "uz": "'For several centuries, the technique was kept…' ni tinglang. Sifat kerak.",
+            "ru": "Слушайте «For several centuries, the technique was kept…». Нужно прилагательное."
+          }
+        },
+        {
+          "number": 33,
+          "task_type": "gap_fill_open",
+          "accepted": [
+            "Samarkand",
+            "Samarqand"
+          ],
+          "rule": "ONE WORD",
+          "stem": "(33) ________ became famous for high-quality paper",
+          "explanation": {
+            "en": "'…Samarkand soon became famous for producing paper of very high quality.'",
+            "uz": "'…Samarqand tez orada juda sifatli qog‘ozi bilan mashhur bo‘ldi.'",
+            "ru": "«…Самарканд вскоре прославился бумагой очень высокого качества»."
+          },
+          "hint": {
+            "en": "Listen after 'It reached Central Asia in the eighth century'. You need the name of a city.",
+            "uz": "'It reached Central Asia in the eighth century' dan keyin tinglang. Shahar nomi kerak.",
+            "ru": "Слушайте после «It reached Central Asia in the eighth century». Нужно название города."
+          }
+        },
+        {
+          "number": 34,
+          "task_type": "gap_fill_open",
+          "accepted": [
+            "skin",
+            "skins"
+          ],
+          "rule": "ONE WORD",
+          "stem": "parchment was made from animal (34) ________",
+          "explanation": {
+            "en": "'…parchment, which was made from animal skin.'",
+            "uz": "'…pergament hayvon terisidan (skin) tayyorlangan.'",
+            "ru": "«…пергамент, который делали из кожи (skin) животных»."
+          },
+          "hint": {
+            "en": "Listen to the part about Europe and parchment – what was parchment made from?",
+            "uz": "Yevropa va pergament haqidagi qismni tinglang – pergament nimadan tayyorlangan?",
+            "ru": "Слушайте часть про Европу и пергамент – из чего делали пергамент?"
+          }
+        },
+        {
+          "number": 35,
+          "task_type": "gap_fill_open",
+          "accepted": [
+            "cheaper",
+            "cheap"
+          ],
+          "rule": "ONE WORD",
+          "stem": "it was (35) ________",
+          "explanation": {
+            "en": "'…paper had one great advantage: it was much cheaper.'",
+            "uz": "'…qog‘ozning bitta katta afzalligi bor edi: u ancha arzon (cheaper) edi.'",
+            "ru": "«…у бумаги было одно большое преимущество: она была намного дешевле (cheaper)»."
+          },
+          "hint": {
+            "en": "Listen for 'paper had one great advantage'. Compare paper with parchment.",
+            "uz": "'paper had one great advantage' ni tinglang. Qog‘ozni pergament bilan solishtiring.",
+            "ru": "Слушайте «paper had one great advantage». Сравните бумагу с пергаментом."
+          }
+        }
       ]
     }
   ]

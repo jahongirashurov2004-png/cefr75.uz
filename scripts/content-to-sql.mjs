@@ -69,8 +69,8 @@ on conflict (id) do update set exam_part = excluded.exam_part, level = excluded.
   out.push(`delete from public.items where group_id = ${q(gid)};`);
   for (const it of g.items) {
     const iid = uuid(`${g.slug}#${it.number}`);
-    out.push(`insert into public.items (id, group_id, number, task_type, level, stem, options, explanation)
-values (${q(iid)}, ${q(gid)}, ${it.number}, '${it.task_type}', ${q(g.level)}, ${q(it.stem)}, ${j(it.options)}, ${j(it.explanation)});`);
+    out.push(`insert into public.items (id, group_id, number, task_type, level, stem, options, explanation, hint)
+values (${q(iid)}, ${q(gid)}, ${it.number}, '${it.task_type}', ${q(g.level)}, ${q(it.stem)}, ${j(it.options)}, ${j(it.explanation)}, ${j(it.hint)});`);
     out.push(`insert into public.item_keys (item_id, correct_option, accepted_answers, word_limit_rule)
 values (${q(iid)}, ${q(it.correct)}, ${arr(it.accepted)}, ${q(it.rule)});`);
   }

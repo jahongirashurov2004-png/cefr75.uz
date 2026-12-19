@@ -35,6 +35,8 @@ export type RunnerText = {
   showExplanation: string;
   hideExplanation: string;
   explanationLater: string;
+  showHint: string;
+  hideHint: string;
   modeLocked: string;
 };
 
@@ -375,6 +377,8 @@ export function Question({
 }) {
   const ok = feedback ? feedback.correct : mark;
   const [showWhy, setShowWhy] = useState(false);
+  const [showHint, setShowHint] = useState(false);
+  const hint = item.hint ? pick(item.hint, el) : "";
   const why = feedback?.explanation ? pick(feedback.explanation, el) : "";
   const border = ok === true ? "border-mint-600 bg-mint-50/40" : ok === false ? "border-danger-600 bg-danger-50/40" : "border-line bg-white";
   const options =
@@ -443,8 +447,22 @@ export function Question({
             />
           )}
 
-          {feedback && feedback.correctAnswer === null && !feedback.correct && (
-            <p className="text-xs text-muted">💡 {tt.explanationLater}</p>
+          {/* Attempts 1–2: a wrong question gets its hint (where to look or listen), never the answer. */}
+          {((feedback && feedback.correctAnswer === null && !feedback.correct) || (!feedback && mark === false)) && (
+            <div className="space-y-1.5 border-t border-line pt-2">
+              {hint && (
+                <button
+                  type="button"
+                  onClick={() => setShowHint((v) => !v)}
+                  aria-expanded={showHint}
+                  className="rounded-lg bg-violet-50 px-2.5 py-1 text-xs font-semibold text-violet-500 hover:bg-violet-100"
+                >
+                  💡 {showHint ? tt.hideHint : tt.showHint}
+                </button>
+              )}
+              {hint && showHint && <p className="rounded-lg bg-white/80 px-3 py-2 text-sm text-ink">{hint}</p>}
+              <p className="text-xs text-muted">{tt.explanationLater}</p>
+            </div>
           )}
           {feedback && feedback.correctAnswer === null && feedback.reason === "word_limit" && (
             <p className="text-xs text-danger-600">{tt.wordLimit}</p>

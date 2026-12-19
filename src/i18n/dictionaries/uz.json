@@ -250,8 +250,10 @@
     "tabQuestions": "Savollar",
     "showExplanation": "Izohni ko‘rsatish",
     "hideExplanation": "Izohni yashirish",
-    "explanationLater": "Bu savol izohi 3-urinishdan keyin ochiladi. Matnni yana ko‘rib chiqing va qayta urinib ko‘ring.",
-    "modeLocked": "Siz imtihon rejimida tinglashni boshladingiz, shuning uchun mashq rejimi javoblarni tekshirgandan keyin ochiladi."
+    "explanationLater": "To‘liq izoh 3-urinishdan keyin ochiladi.",
+    "modeLocked": "Siz imtihon rejimida tinglashni boshladingiz, shuning uchun mashq rejimi javoblarni tekshirgandan keyin ochiladi.",
+    "showHint": "Maslahatni ko‘rish",
+    "hideHint": "Maslahatni yashirish"
   },
   "studio": {
     "title": "Kontent studiyasi",
@@ -344,7 +346,9 @@
       "previewBanner": "Ko‘rib chiqish: o‘quvchilar to‘plamni shunday ko‘radi. Javoblar shu yerda sizning kalitlaringiz bilan tekshiriladi, hech narsa saqlanmaydi.",
       "backToEditor": "Muharrirga qaytish",
       "current": "Joriy fayl",
-      "none": "Hali fayl yo‘q"
+      "none": "Hali fayl yo‘q",
+      "hints": "Maslahat (ixtiyoriy, faqat mashq uchun)",
+      "hintsHelp": "1–2-urinishlarda noto‘g‘ri javob ostida ko‘rsatiladi. Qayerga qarash yoki nimani tinglashni ayting (xatboshi, matn, yozuvning qismi) – javobning o‘zini emas."
     },
     "uploadErrors": {
       "type": "bu fayl turi qabul qilinmaydi",
@@ -375,7 +379,9 @@
       "wordNotInText": "{q}-savol: “{detail}” so‘zi matnning boshqa joyida ham bo‘lishi kerak.",
       "audioMissing": "Audioyozuvni yuklang.",
       "imageMissing": "Xarita rasmini yuklang.",
-      "transcriptMissing": "Transkriptni qo‘shing."
+      "transcriptMissing": "Transkriptni qo‘shing.",
+      "hintIncomplete": "{q}-savol: maslahat {detail} tilida yo‘q.",
+      "hintGivesAnswer": "{q}-savol: maslahatda javob bor (“{detail}”). Uning o‘rniga qayerga qarash kerakligini ayting."
     },
     "importTitle": "Grammatika va lug‘at kontenti",
     "importHelp": "Tekshirilgan grammatika mavzulari va so‘z ro‘yxatlarini loyiha fayllaridan platformaga yuklaydi. Tuzatishlardan keyin qayta bosish xavfsiz: o‘quvchilarning natijalari saqlanadi.",

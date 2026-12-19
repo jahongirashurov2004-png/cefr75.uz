@@ -97,7 +97,7 @@ export async function getStudioSet(profile: Profile, id: string): Promise<Studio
     .single();
   const { data: items } = await admin
     .from("items")
-    .select("id, number, task_type, stem, options, explanation, item_keys(correct_option, accepted_answers, word_limit_rule)")
+    .select("id, number, task_type, stem, options, explanation, hint, item_keys(correct_option, accepted_answers, word_limit_rule)")
     .eq("group_id", id)
     .order("number");
 
@@ -116,6 +116,7 @@ export async function getStudioSet(profile: Profile, id: string): Promise<Studio
         number: i.number,
         task_type: i.task_type,
         explanation: (i.explanation ?? { uz: "", ru: "", en: "" }) as ContentItem["explanation"],
+        hint: (i.hint ?? undefined) as ContentItem["hint"],
       };
       if (i.stem !== null) item.stem = i.stem;
       if (i.options) item.options = i.options as ContentItem["options"];
