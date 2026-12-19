@@ -17,7 +17,7 @@ export default async function TeacherAssignments({ params }: PageProps<"/[lang]/
   const supabase = await createClient();
   const [{ data: groups }, { data: sets }, rows] = await Promise.all([
     supabase.from("groups").select("id, name").eq("teacher_id", profile.id).order("name"),
-    supabase.from("item_groups").select("id, skill, exam_part, title, level").eq("status", "published").in("skill", ["reading", "listening"]).order("exam_part"),
+    supabase.from("item_groups").select("id, skill, exam_part, title, level").eq("status", "published").eq("purpose", "practice").in("skill", ["reading", "listening"]).order("exam_part"),
     listTeacherAssignments(profile),
   ]);
   const date = new Intl.DateTimeFormat(lang === "uz" ? "uz-Latn" : lang, { dateStyle: "medium", timeZone: "Asia/Tashkent" });

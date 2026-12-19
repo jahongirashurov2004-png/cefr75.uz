@@ -29,7 +29,7 @@ export async function createAssignment(_: FormState, fd: FormData): Promise<Form
   const supabase = await createClient();
   const [{ data: group }, { data: set }] = await Promise.all([
     supabase.from("groups").select("id").eq("id", groupId).eq("teacher_id", profile.id).maybeSingle(),
-    supabase.from("item_groups").select("id, title, exam_part").eq("id", setId).eq("status", "published").maybeSingle(),
+    supabase.from("item_groups").select("id, title, exam_part").eq("id", setId).eq("status", "published").eq("purpose", "practice").maybeSingle(),
   ]);
   if (!group || !set) return { error: "generic" };
 

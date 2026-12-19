@@ -14,6 +14,7 @@ export default async function StudentLayout({ children, params }: LayoutProps<"/
         { href: `/${lang}/student`, label: dict.nav.overview },
         { href: `/${lang}/practice/reading`, label: dict.nav.reading },
         { href: `/${lang}/practice/listening`, label: dict.nav.listening },
+        { href: `/${lang}/mock`, label: dict.nav.mock },
       ]}>
       {children}
     </PanelShell>

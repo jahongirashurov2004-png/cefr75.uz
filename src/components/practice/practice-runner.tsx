@@ -39,7 +39,7 @@ function pick(m: Multi | null | undefined, lang: string): string {
   return (m as Record<string, string | undefined>)[lang] ?? m.en ?? m.uz ?? m.ru ?? "";
 }
 
-function Passage({ text }: { text: string }) {
+export function Passage({ text }: { text: string }) {
   return (
     <div className="space-y-3 text-[15px] leading-7 text-ink">
       {text.split(/\n\s*\n/).map((p, i) => (
@@ -312,7 +312,7 @@ export function PracticeRunner({
 
 }
 
-function Question({
+export function Question({
   done,
   item,
   sharedOptions,

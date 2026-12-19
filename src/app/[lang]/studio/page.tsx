@@ -63,6 +63,11 @@ export default async function StudioPage({ params, searchParams }: PageProps<"/[
   return (
     <div className="space-y-6">
       <PageTitle title={t.title} subtitle={t.intro} />
+      {admin && (
+        <Link href={`/${lang}/studio/mocks`} className="inline-block text-sm font-semibold text-brand-700 hover:underline">
+          {dict.mock.builderTitle} →
+        </Link>
+      )}
       {sp.error === "create" && <Alert tone="error">{t.createError}</Alert>}
 
       {admin && (

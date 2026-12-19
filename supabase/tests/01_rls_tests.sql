@@ -343,4 +343,44 @@ select tests.ok((select count(*) from public.announcements) = 1, 'Student outsid
 commit;
 select tests.ok((select read_at is null from public.notifications where id = '00000000-0000-0000-0000-0000000000b3'), 'Student could not mark another student''s notification as read');
 select tests.ok((select read_at is not null from public.notifications where id = '00000000-0000-0000-0000-0000000000b2'), 'Student can mark own notification as read');
+-- ======================= Stage 5: mock exams =======================
+insert into public.exam_forms (id, blueprint_id, title, scope, composition, status, created_by)
+  select '00000000-0000-0000-0000-0000000000d5', id, 'Mock 1', 'reading', '{"R1":"00000000-0000-0000-0000-0000000000c1"}', 'published', '00000000-0000-0000-0000-00000000000a' from public.exam_blueprints limit 1;
+insert into public.exam_forms (id, blueprint_id, title, scope, composition, status)
+  select '00000000-0000-0000-0000-0000000000d6', id, 'Draft mock', 'reading', '{}', 'draft' from public.exam_blueprints limit 1;
+insert into public.exam_attempts (id, student_id, form_id, mode) values
+  ('00000000-0000-0000-0000-0000000000d7', :S1, '00000000-0000-0000-0000-0000000000d5', 'exam'),
+  ('00000000-0000-0000-0000-0000000000d8', :S2, '00000000-0000-0000-0000-0000000000d5', 'exam');
+insert into public.exam_results (attempt_id, student_id, reading_score, average_score, estimated_level) values
+  ('00000000-0000-0000-0000-0000000000d7', :S1, 51, 51, 'B2'),
+  ('00000000-0000-0000-0000-0000000000d8', :S2, 38, 38, 'B1');
+begin;
+select set_config('request.jwt.claim.sub', :S1, true);
+set local role authenticated;
+select tests.ok((select count(*) from public.exam_forms) = 1, 'Student sees published mocks only');
+select tests.ok((select count(*) from public.exam_results) = 1, 'Student sees only own mock result');
+update public.exam_results set reading_score = 75;
+update public.exam_attempts set status = 'marked';
+do $$ begin
+  begin
+    insert into public.exam_attempts (student_id, form_id, mode) values ('00000000-0000-0000-0000-00000000000d', '00000000-0000-0000-0000-0000000000d5', 'exam');
+    raise exception 'FAIL: student created an attempt directly';
+  exception when insufficient_privilege then
+    raise notice 'PASS: Student CANNOT create exam attempts directly (server only)';
+  end;
+  begin
+    insert into public.attempt_responses (attempt_id, item_id, answer) values ('00000000-0000-0000-0000-0000000000d7', '00000000-0000-0000-0000-0000000000c2', 'x');
+    raise exception 'FAIL: student wrote an answer directly';
+  exception when insufficient_privilege then
+    raise notice 'PASS: Student CANNOT write answers directly (deadline is enforced by the server)';
+  end;
+end $$;
+commit;
+select tests.ok((select reading_score from public.exam_results where attempt_id = '00000000-0000-0000-0000-0000000000d7') = 51, 'Student could not change own mock score');
+select tests.ok((select status from public.exam_attempts where id = '00000000-0000-0000-0000-0000000000d7') = 'in_progress', 'Student could not close own attempt');
+begin;
+select set_config('request.jwt.claim.sub', :T1, true);
+set local role authenticated;
+select tests.ok((select count(*) from public.exam_results) = 1, 'Teacher sees mock results of own students only');
+commit;
 \echo ALL SECURITY TESTS PASSED

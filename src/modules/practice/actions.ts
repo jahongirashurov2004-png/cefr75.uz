@@ -28,8 +28,9 @@ export async function submitPractice(raw: unknown): Promise<PracticeResult | { e
 
   // 1. Visibility check AS THE USER (RLS): may this person see this set at all?
   const supabase = await createClient();
-  const { data: visible } = await supabase.from("item_groups").select("id").eq("id", groupId).maybeSingle();
-  if (!visible) return { error: "not_found" };
+  const { data: visible } = await supabase.from("item_groups").select("id, purpose").eq("id", groupId).maybeSingle();
+  // Sets reserved for mock exams cannot be practised: practice would reveal their answers.
+  if (!visible || visible.purpose === "mock") return { error: "not_found" };
 
   // 2. Only then read protected columns (transcript, keys, explanations) on the server.
   const admin = createAdminClient();
