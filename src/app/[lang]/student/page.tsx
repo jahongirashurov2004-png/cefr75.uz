@@ -11,7 +11,8 @@ export default async function StudentHome({ params }: PageProps<"/[lang]/student
   const { lang } = await params;
   if (!hasLocale(lang)) notFound();
   const dict = await getDictionary(lang);
-  const profile = (await getSessionProfile())!;
+  const profile = await getSessionProfile();
+  if (!profile) notFound(); // the layout redirects signed-out visitors; this page may render alongside it
   const supabase = await createClient();
 
   const [{ data: sp }, { data: memberships }, assignments] = await Promise.all([

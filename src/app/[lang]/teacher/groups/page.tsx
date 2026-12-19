@@ -11,7 +11,8 @@ export default async function TeacherGroups({ params }: PageProps<"/[lang]/teach
   const { lang } = await params;
   if (!hasLocale(lang)) notFound();
   const dict = await getDictionary(lang);
-  const profile = (await getSessionProfile())!;
+  const profile = await getSessionProfile();
+  if (!profile) notFound(); // the layout redirects signed-out visitors; this page may render alongside it
   const supabase = await createClient();
   const { data: groups } = await supabase
     .from("groups")

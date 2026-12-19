@@ -13,7 +13,8 @@ export default async function PracticeList({ params }: PageProps<"/[lang]/practi
   const { lang, skill } = await params;
   if (!hasLocale(lang) || (skill !== "reading" && skill !== "listening")) notFound();
   const dict = await getDictionary(lang);
-  const profile = (await getSessionProfile())!;
+  const profile = await getSessionProfile();
+  if (!profile) notFound(); // the layout redirects signed-out visitors; this page may render alongside it
   const [groups, best] = await Promise.all([listPracticeGroups(skill), myBestScores(profile.id)]);
   const p = dict.practice;
 

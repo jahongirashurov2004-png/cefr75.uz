@@ -10,7 +10,8 @@ export default async function AdminUsers({ params, searchParams }: PageProps<"/[
   const { lang } = await params;
   if (!hasLocale(lang)) notFound();
   const dict = await getDictionary(lang);
-  const me = (await getSessionProfile())!;
+  const me = await getSessionProfile();
+  if (!me) notFound();
   const q = String((await searchParams).q ?? "").trim().slice(0, 80);
 
   const supabase = await createClient();
