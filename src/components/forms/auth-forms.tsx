@@ -49,7 +49,7 @@ export function LoginForm({ lang, t, linkExpired }: { lang: string; t: AuthText;
   );
 }
 
-export function SignupForm({ lang, t }: { lang: string; t: AuthText }) {
+export function SignupForm({ lang, t, inviteRequired = false, invite = "" }: { lang: string; t: AuthText; inviteRequired?: boolean; invite?: string }) {
   const [state, action, pending] = useActionState<FormState, FormData>(signup, undefined);
   const [birthYear, setBirthYear] = useState("");
   const year = Number(birthYear);
@@ -96,9 +96,30 @@ export function SignupForm({ lang, t }: { lang: string; t: AuthText }) {
           <Input id="guardianEmail" name="guardianEmail" type="email" required />
         </Field>
       )}
+      {inviteRequired && (
+        <Field label={t.auth.inviteCode} htmlFor="inviteCode" hint={t.auth.inviteHint}>
+          <Input
+            id="inviteCode"
+            name="inviteCode"
+            required
+            defaultValue={invite}
+            autoCapitalize="characters"
+            autoComplete="off"
+            spellCheck={false}
+            maxLength={20}
+            className="uppercase tracking-widest"
+          />
+        </Field>
+      )}
       <label className="flex items-start gap-3 text-sm text-ink">
         <input type="checkbox" name="consent" required className="mt-1 h-4 w-4 rounded border-line accent-brand-600" />
-        <span>{t.auth.consent}</span>
+        <span>
+          {t.auth.consentStart}{" "}
+          <a href={`/${lang}/privacy`} target="_blank" className="font-medium text-brand-700 underline">{t.auth.privacyLink}</a>{" "}
+          {t.auth.consentAnd}{" "}
+          <a href={`/${lang}/terms`} target="_blank" className="font-medium text-brand-700 underline">{t.auth.termsLink}</a>
+          {t.auth.consentEnd}
+        </span>
       </label>
       <Button type="submit" disabled={pending} className="w-full">
         {pending ? "…" : t.common.signup}

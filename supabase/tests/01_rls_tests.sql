@@ -571,4 +571,48 @@ select set_config('request.jwt.claim.sub', :T1, true);
 set local role authenticated;
 select tests.ok((select count(*) from public.vocab_topics where slug = 'draft-list') = 1, 'Author sees own draft word list');
 commit;
+-- ======================= Beta: feedback, settings, invites =======================
+insert into public.invite_codes (code, max_uses) values ('BETA2026', 2);
+begin;
+select set_config('request.jwt.claim.sub', :S1, true);
+set local role authenticated;
+insert into public.feedback (user_id, category, message, page) values (:S1, 'content', 'Question 5 answer looks wrong', '/uz/practice');
+select tests.ok((select count(*) from public.feedback) = 1, 'Student sees own feedback');
+update public.feedback set status = 'resolved';
+do $$ begin
+  begin
+    insert into public.feedback (user_id, category, message) values ('00000000-0000-0000-0000-00000000000e', 'bug', 'pretending to be S2');
+    raise exception 'FAIL: student sent feedback as someone else';
+  exception when insufficient_privilege then
+    raise notice 'PASS: Student CANNOT send feedback in another user''s name';
+  end;
+  begin
+    perform public.reserve_invite('BETA2026');
+    raise exception 'FAIL: student used the invite function';
+  exception when insufficient_privilege then
+    raise notice 'PASS: Student CANNOT call the invite functions';
+  end;
+end $$;
+select tests.ok((select count(*) from public.invite_codes) = 0, 'Student cannot see invite codes');
+select tests.ok((select count(*) from public.app_settings) = 0, 'Student cannot see platform settings');
+commit;
+select tests.ok((select status from public.feedback limit 1) = 'new', 'Student could not change the status of feedback');
+begin;
+select set_config('request.jwt.claim.sub', :S2, true);
+set local role authenticated;
+select tests.ok((select count(*) from public.feedback) = 0, 'Another student cannot read someone else''s feedback');
+commit;
+begin;
+select set_config('request.jwt.claim.sub', :A, true);
+set local role authenticated;
+select tests.ok((select count(*) from public.feedback) = 1, 'Platform admin reads all feedback');
+update public.feedback set status = 'resolved', resolved_at = now();
+select tests.ok((select count(*) from public.invite_codes) = 1, 'Platform admin sees invite codes');
+commit;
+select tests.ok((select status from public.feedback limit 1) = 'resolved', 'Platform admin can resolve feedback');
+select tests.ok(public.reserve_invite('beta2026') and public.reserve_invite('BETA2026') and not public.reserve_invite('BETA2026'), 'An invite code cannot be used more times than allowed');
+select public.release_invite('BETA2026');
+select tests.ok((select used_count from public.invite_codes where code = 'BETA2026') = 1, 'A failed sign-up gives the invite use back');
+update public.invite_codes set expires_at = now() - interval '1 day';
+select tests.ok(not public.reserve_invite('BETA2026'), 'An expired invite code is refused');
 \echo ALL SECURITY TESTS PASSED

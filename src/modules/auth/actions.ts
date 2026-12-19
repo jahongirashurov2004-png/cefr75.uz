@@ -8,10 +8,11 @@ import { siteOrigin } from "@/lib/site-url";
 import { hasLocale, defaultLocale, type Locale } from "@/i18n/config";
 import { getSessionProfile, homeFor } from "./session";
 import { confirmGuardianToken, sendGuardianRequest } from "./guardian";
+import { POLICY_VERSION } from "@/modules/legal/content";
+import { inviteOnly, recordRedemption, releaseInvite, reserveInvite } from "@/modules/invites/server";
 
 export type FormState = { error?: string; ok?: boolean; info?: Record<string, string> } | undefined;
 
-const POLICY_VERSION = "2026-12-18";
 const langOf = (fd: FormData): Locale => {
   const l = String(fd.get("lang") ?? "");
   return hasLocale(l) ? l : defaultLocale;
@@ -84,6 +85,13 @@ export async function signup(_: FormState, fd: FormData): Promise<FormState> {
     if (v.guardianEmail === v.email) return { error: "guardianSameEmail" };
   }
 
+  // Beta: a valid invite code is needed. One use is taken now and given back if the account is not created.
+  let invite: string | null = null;
+  if (await inviteOnly()) {
+    invite = await reserveInvite(fd.get("inviteCode"));
+    if (!invite) return { error: "inviteInvalid" };
+  }
+
   const origin = await siteOrigin();
   const supabase = await createClient();
   const { data, error } = await supabase.auth.signUp({
@@ -94,11 +102,14 @@ export async function signup(_: FormState, fd: FormData): Promise<FormState> {
       emailRedirectTo: `${origin}/auth/callback?next=/${lang}/dashboard`,
     },
   });
-  if (error) return { error: authErrorKey(error.message) };
   // Supabase hides existing accounts by returning a user with no identities.
-  if (!data.user || data.user.identities?.length === 0) return { error: "userExists" };
+  if (error || !data.user || data.user.identities?.length === 0) {
+    if (invite) await releaseInvite(invite);
+    return { error: error ? authErrorKey(error.message) : "userExists" };
+  }
 
   const admin = createAdminClient();
+  if (invite) await recordRedemption(invite, data.user.id);
   await admin.from("consent_records").insert({
     user_id: data.user.id,
     policy_version: POLICY_VERSION,

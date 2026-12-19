@@ -3,6 +3,7 @@ import { notFound } from "next/navigation";
 import { hasLocale } from "@/i18n/config";
 import { getDictionary } from "@/i18n/get-dictionary";
 import { getSessionProfile } from "@/modules/auth/session";
+import { createAdminClient } from "@/lib/supabase/admin";
 import { createSet } from "@/modules/studio/actions";
 import { ImportContentButton } from "@/components/studio/import-content";
 import { isAdmin, listStudioSets, type ContentStatus, type StudioListRow } from "@/modules/studio/queries";
@@ -22,6 +23,7 @@ export default async function StudioPage({ params, searchParams }: PageProps<"/[
   const admin = isAdmin(profile);
   const rows = await listStudioSets(profile);
   const queue = admin ? rows.filter((r) => r.status === "in_review") : [];
+  const newFeedback = admin ? ((await createAdminClient().from("feedback").select("id", { count: "exact", head: true }).eq("status", "new")).count ?? 0) : 0;
   const date = new Intl.DateTimeFormat(lang === "uz" ? "uz-Latn" : lang, { dateStyle: "medium" });
 
   const table = (list: StudioListRow[], action: string) => (
@@ -65,9 +67,11 @@ export default async function StudioPage({ params, searchParams }: PageProps<"/[
     <div className="space-y-6">
       <PageTitle title={t.title} subtitle={t.intro} />
       {admin && (
-        <Link href={`/${lang}/studio/mocks`} className="inline-block text-sm font-semibold text-brand-700 hover:underline">
-          {dict.mock.builderTitle} →
-        </Link>
+        <div className="flex flex-wrap gap-x-6 gap-y-2 text-sm font-semibold text-brand-700">
+          <Link href={`/${lang}/studio/mocks`} className="hover:underline">{dict.mock.builderTitle} →</Link>
+          <Link href={`/${lang}/studio/feedback`} className="hover:underline">{dict.feedback.inboxTitle}{newFeedback ? ` (${newFeedback})` : ""} →</Link>
+          <Link href={`/${lang}/studio/invites`} className="hover:underline">{dict.invites.title} →</Link>
+        </div>
       )}
       <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
         {(["writing", "speaking", "grammar", "vocab"] as const).map((k) => (
