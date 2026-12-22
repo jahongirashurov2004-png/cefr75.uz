@@ -41,7 +41,7 @@ export function PracticeHome({ lang, skill, sets, mine, t, error, date, teachers
         {!sets.length && <p className="text-sm text-muted">{t.noSets}</p>}
         <div className="grid gap-4 md:grid-cols-2">
           {sets.map((s) => (
-            <form key={s.id} action={startPractice.bind(null, lang, skill, s.id)} className="rounded-card border border-line bg-white p-4 shadow-sm">
+            <form key={s.id} id={`set-${s.id}`} action={startPractice.bind(null, lang, skill, s.id)} className="scroll-mt-32 rounded-card border border-line bg-white p-4 shadow-sm target:border-brand-500 target:ring-4 target:ring-brand-100">
               <p className="font-semibold">{s.title}</p>
               {s.level && <p className="text-xs text-violet-500">{s.level}</p>}
               <fieldset className="mt-3 space-y-1 text-sm">

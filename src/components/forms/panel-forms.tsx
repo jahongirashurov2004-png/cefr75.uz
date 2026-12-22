@@ -127,6 +127,7 @@ export function CreateAssignmentForm({
   sets: { id: string; label: string; skill: string }[];
 }) {
   const [state, action, pending] = useActionState<FormState, FormData>(createAssignment, undefined);
+  const kinds = [...new Set(sets.map((x) => x.skill))];
   const today = new Date().toISOString().slice(0, 10);
   return (
     <form action={action} className="grid gap-3 sm:grid-cols-2">
@@ -139,10 +140,10 @@ export function CreateAssignmentForm({
           ))}
         </Select>
       </Field>
-      <Field label={str(m, "set")} htmlFor="setId">
-        <Select id="setId" name="setId" required defaultValue="">
+      <Field label={str(m, "set")} htmlFor="choice">
+        <Select id="choice" name="choice" required defaultValue="">
           <option value="" disabled>{str(m, "choose")}</option>
-          {["reading", "listening"].map((skill) => (
+          {kinds.map((skill) => (
             <optgroup key={skill} label={str(m, skill)}>
               {sets.filter((x) => x.skill === skill).map((x) => (
                 <option key={x.id} value={x.id}>{x.label}</option>

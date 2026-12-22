@@ -24,7 +24,7 @@ export default async function StudentHome({ params }: PageProps<"/[lang]/student
   const [{ data: sp }, { data: memberships }, assignments, announcements, progress, { data: markedNotes }, vocab] = await Promise.all([
     supabase.from("student_profiles").select("current_level, target_level").eq("user_id", profile.id).maybeSingle(),
     supabase.from("group_members").select("group:groups(id, name, level, teacher:profiles!groups_teacher_id_fkey(full_name))").eq("student_id", profile.id),
-    listStudentAssignments(profile),
+    listStudentAssignments(profile, lang),
     listMyAnnouncements(profile),
     getStudentProgress(profile.id),
     supabase.from("notifications").select("id, payload").eq("user_id", profile.id).in("kind", ["mock_marked", "practice_marked"]).is("read_at", null).order("created_at", { ascending: false }).limit(5),
@@ -42,7 +42,7 @@ export default async function StudentHome({ params }: PageProps<"/[lang]/student
     const r = (Array.isArray(m.result) ? m.result[0] : m.result) as { estimated_level: string | null } | null;
     return { id: m.id, title: f?.title ?? "", level: r?.estimated_level ? dict.mock.levels[r.estimated_level as keyof typeof dict.mock.levels] : "—" };
   });
-  const a = dict.assign;
+  const a = dict.assign as typeof dict.assign & Record<string, string>;
   const date = new Intl.DateTimeFormat(lang === "uz" ? "uz-Latn" : lang, { dateStyle: "medium", timeZone: "Asia/Tashkent" });
 
   type G = { id: string; name: string; level: string | null; teacher: { full_name: string | null } | { full_name: string | null }[] | null };
@@ -113,14 +113,19 @@ export default async function StudentHome({ params }: PageProps<"/[lang]/student
                     {x.instructions && <span className="mt-0.5 block text-xs text-muted">{x.instructions}</span>}
                   </span>
                   <span className="flex items-center gap-2">
+                    {x.kind && <Badge tone="violet">{a[`kind_${x.kind}`]}</Badge>}
                     {x.done ? (
-                      <Badge tone="mint">{fmt(a.doneScore, { score: x.done.score, max: x.done.max })}</Badge>
+                      <Badge tone="mint">
+                        {x.done.score === null
+                          ? x.done.marked ? a.doneMarked : a.doneSent
+                          : x.done.max === 100 ? fmt(a.donePercent, { pct: x.done.score }) : fmt(a.doneScore, { score: x.done.score, max: x.done.max ?? 0 })}
+                      </Badge>
                     ) : (
                       <Badge tone={overdue ? "violet" : "grey"}>{overdue ? a.overdue : a.todo}</Badge>
                     )}
-                    {x.set_id && (
-                      <Link href={`/${lang}/practice/set/${x.set_id}`} className="font-semibold text-brand-700 hover:underline">
-                        {a.start} →
+                    {x.href && (
+                      <Link href={x.href} className="font-semibold text-brand-700 hover:underline">
+                        {x.done ? a.openAgain : a.start} →
                       </Link>
                     )}
                   </span>

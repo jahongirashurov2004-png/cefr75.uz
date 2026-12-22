@@ -4,6 +4,8 @@ import { createAdminClient } from "@/lib/supabase/admin";
 import type { Profile } from "@/modules/auth/session";
 import type { ItemKey } from "@/modules/practice/marking";
 import { questionResults, studentResults, type Attempt, type QuestionResult, type ReportItem, type StudentResult } from "./analytics";
+import { completions, type Done } from "./completion";
+import { homeworkHref, parseRef, type HomeworkRef } from "./kinds";
 
 type ContentRef = { kind?: string; id?: string };
 const setIdOf = (ref: unknown) => ((ref as ContentRef | null)?.kind === "item_group" ? ((ref as ContentRef).id ?? null) : null);
@@ -16,6 +18,7 @@ export type AssignmentRow = {
   created_at: string;
   group: { id: string; name: string };
   set: { id: string; exam_part: string; skill: string } | null;
+  ref: HomeworkRef | null;
   students: number;
   done: number;
 };
@@ -50,14 +53,18 @@ export async function listTeacherAssignments(profile: Profile): Promise<Assignme
   const setIds = [...new Set(rows.map((r) => setIdOf(r.content_ref)).filter(Boolean))] as string[];
   const admin = createAdminClient();
   const { data: sets } = setIds.length ? await admin.from("item_groups").select("id, exam_part, skill").in("id", setIds) : { data: [] };
-  const attempts = await attemptsFor(setIds, [...new Set((members ?? []).map((m) => m.student_id))]);
+  const targets = rows.flatMap((r) => {
+    const ref = parseRef(r.content_ref);
+    return ref ? [{ id: r.id, created_at: r.created_at, ref }] : [];
+  });
+  const doneBy = await completions(targets, [...new Set((members ?? []).map((m) => m.student_id))]);
 
   return rows.map((r) => {
     const group = (Array.isArray(r.group) ? r.group[0] : r.group) as { id: string; name: string };
     const setId = setIdOf(r.content_ref);
     const studentIds = (members ?? []).filter((m) => m.group_id === group?.id).map((m) => m.student_id);
-    const since = new Date(r.created_at).getTime();
-    const done = new Set(attempts.filter((a) => a.item_group_id === setId && studentIds.includes(a.student_id) && new Date(a.completed_at).getTime() >= since).map((a) => a.student_id)).size;
+    const finished = doneBy.get(r.id);
+    const done = finished ? studentIds.filter((id) => finished.has(id)).length : 0;
     return {
       id: r.id,
       title: r.title,
@@ -66,11 +73,18 @@ export async function listTeacherAssignments(profile: Profile): Promise<Assignme
       created_at: r.created_at,
       group,
       set: (sets ?? []).find((s) => s.id === setId) ?? null,
+      ref: parseRef(r.content_ref),
       students: studentIds.length,
       done,
     };
   });
 }
+
+/** Report for Grammar, Vocabulary, Writing and Speaking homework: who has done it, when, and the result. */
+export type SimpleReport = {
+  assignment: AssignmentRow;
+  students: { id: string; name: string; done: Done | null; late: boolean }[];
+};
 
 export type AssignmentReport = {
   assignment: AssignmentRow;
@@ -90,6 +104,44 @@ export async function getAssignmentReport(profile: Profile, id: string): Promise
   const owner = own.teacher_id === profile.id ? profile : ({ ...profile, id: own.teacher_id } as Profile);
   const row = (await listTeacherAssignments(owner)).find((a) => a.id === id);
   if (!row || !row.set) return null;
+  return itemSetReport(row);
+}
+
+/** The teacher's report for one piece of homework of any kind (null if not theirs). */
+export async function getHomeworkReport(profile: Profile, id: string): Promise<{ kind: "set"; report: AssignmentReport } | { kind: "simple"; report: SimpleReport } | null> {
+  const supabase = await createClient();
+  let q = supabase.from("assignments").select("id, teacher_id").eq("id", id);
+  if (profile.role !== "platform_admin") q = q.eq("teacher_id", profile.id);
+  const { data: own } = await q.maybeSingle();
+  if (!own) return null;
+  const owner = own.teacher_id === profile.id ? profile : ({ ...profile, id: own.teacher_id } as Profile);
+  const row = (await listTeacherAssignments(owner)).find((a) => a.id === id);
+  if (!row?.ref) return null;
+  if (row.ref.kind === "item_group") return row.set ? { kind: "set", report: await itemSetReport(row) } : null;
+
+  const { data: members } = await createAdminClient()
+    .from("group_members").select("student_id, student:profiles!group_members_student_id_fkey(full_name, email)").eq("group_id", row.group.id);
+  const people = (members ?? []).map((m) => {
+    const s = (Array.isArray(m.student) ? m.student[0] : m.student) as { full_name: string | null; email: string | null } | null;
+    return { id: m.student_id as string, name: s?.full_name || s?.email || "—" };
+  });
+  const done = (await completions([{ id: row.id, created_at: row.created_at, ref: row.ref }], people.map((p) => p.id))).get(row.id)!;
+  return {
+    kind: "simple",
+    report: {
+      assignment: row,
+      students: people
+        .map((p) => {
+          const d = done.get(p.id) ?? null;
+          return { id: p.id, name: p.name, done: d, late: !!d && !!row.due_at && d.at > row.due_at };
+        })
+        .sort((a, b) => a.name.localeCompare(b.name)),
+    },
+  };
+}
+
+async function itemSetReport(row: AssignmentRow): Promise<AssignmentReport> {
+  if (!row.set) throw new Error("not an item set");
 
   const admin = createAdminClient();
   const [{ data: members }, { data: items }] = await Promise.all([
@@ -126,30 +178,34 @@ export type StudentAssignment = {
   instructions: string | null;
   due_at: string | null;
   group_name: string;
+  /** Kept for item sets (older pages link by set id). */
   set_id: string | null;
-  done: { score: number; max: number } | null;
+  kind: HomeworkRef["kind"] | null;
+  href: string | null;
+  done: { score: number | null; max: number | null; marked?: boolean } | null;
   overdue: boolean;
 };
 
-/** Assignments for the student's groups, open ones first. */
-export async function listStudentAssignments(profile: Profile): Promise<StudentAssignment[]> {
+const clock = () => Date.now();
+
+/** Homework for the student's groups, open pieces first. */
+export async function listStudentAssignments(profile: Profile, lang = "uz"): Promise<StudentAssignment[]> {
   const supabase = await createClient(); // RLS: only assignments of the student's own groups
   const { data } = await supabase
     .from("assignments")
     .select("id, title, instructions, due_at, created_at, content_ref, group:groups(name)")
     .order("due_at", { ascending: true, nullsFirst: false });
   const rows = data ?? [];
-  const setIds = [...new Set(rows.map((r) => setIdOf(r.content_ref)).filter(Boolean))] as string[];
-  const { data: mine } = setIds.length
-    ? await supabase.from("exercise_attempts").select("item_group_id, score, max_score, completed_at").eq("student_id", profile.id).in("item_group_id", setIds).not("completed_at", "is", null)
-    : { data: [] };
+  const targets = rows.flatMap((r) => {
+    const ref = parseRef(r.content_ref);
+    return ref ? [{ id: r.id, created_at: r.created_at, ref }] : [];
+  });
+  const doneBy = await completions(targets, [profile.id]);
+  const now = clock();
   return rows
     .map((r) => {
-      const setId = setIdOf(r.content_ref);
-      const since = new Date(r.created_at).getTime();
-      const first = (mine ?? [])
-        .filter((a) => a.item_group_id === setId && new Date(a.completed_at!).getTime() >= since)
-        .sort((a, b) => a.completed_at!.localeCompare(b.completed_at!))[0];
+      const ref = parseRef(r.content_ref);
+      const d = doneBy.get(r.id)?.get(profile.id) ?? null;
       const group = (Array.isArray(r.group) ? r.group[0] : r.group) as { name: string } | null;
       return {
         id: r.id,
@@ -157,9 +213,11 @@ export async function listStudentAssignments(profile: Profile): Promise<StudentA
         instructions: r.instructions,
         due_at: r.due_at,
         group_name: group?.name ?? "",
-        set_id: setId,
-        done: first ? { score: Number(first.score ?? 0), max: Number(first.max_score ?? 0) } : null,
-        overdue: !first && !!r.due_at && new Date(r.due_at).getTime() < Date.now(),
+        set_id: ref?.kind === "item_group" ? ref.id : null,
+        kind: ref?.kind ?? null,
+        href: ref ? homeworkHref(lang, ref) : null,
+        done: d ? { score: d.score, max: d.max, marked: d.marked } : null,
+        overdue: !d && !!r.due_at && new Date(r.due_at).getTime() < now,
       };
     })
     .sort((a, b) => Number(!!a.done) - Number(!!b.done));

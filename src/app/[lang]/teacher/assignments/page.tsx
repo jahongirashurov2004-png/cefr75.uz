@@ -7,6 +7,9 @@ import { createClient } from "@/lib/supabase/server";
 import { listTeacherAssignments } from "@/modules/assignments/queries";
 import { Card, PageTitle } from "@/components/ui";
 import { CreateAssignmentForm } from "@/components/forms/panel-forms";
+import { createAdminClient } from "@/lib/supabase/admin";
+import { mockSetIds } from "@/modules/wsp/queries";
+import { encodeChoice } from "@/modules/assignments/kinds";
 
 export default async function TeacherAssignments({ params }: PageProps<"/[lang]/teacher/assignments">) {
   const { lang } = await params;
@@ -15,11 +18,28 @@ export default async function TeacherAssignments({ params }: PageProps<"/[lang]/
   if (!profile) notFound();
   const a = dict.assign;
   const supabase = await createClient();
-  const [{ data: groups }, { data: sets }, rows] = await Promise.all([
+  const admin = createAdminClient();
+  const [{ data: groups }, { data: sets }, rows, { data: topics }, { data: lists }, { data: wsets }, { data: ssets }, mocks] = await Promise.all([
     supabase.from("groups").select("id, name").eq("teacher_id", profile.id).order("name"),
     supabase.from("item_groups").select("id, skill, exam_part, title, level").eq("status", "published").eq("purpose", "practice").in("skill", ["reading", "listening"]).order("exam_part"),
     listTeacherAssignments(profile),
+    admin.from("grammar_topics").select("id, title, level, position").eq("status", "published").order("position"),
+    admin.from("vocab_topics").select("slug, title").eq("status", "published").order("slug"),
+    admin.from("writing_sets").select("id, title, level").eq("status", "published").order("title"),
+    admin.from("speaking_sets").select("id, title").eq("status", "published").order("title"),
+    mockSetIds(),
   ]);
+  const name = (t: unknown) => {
+    const m = (t ?? {}) as Record<string, string>;
+    return m[lang] || m.en || "";
+  };
+  const choices = [
+    ...(sets ?? []).map((s) => ({ id: encodeChoice("item_group", s.id), skill: s.skill, label: `${s.exam_part} · ${s.title ?? ""}${s.level ? ` (${s.level})` : ""}` })),
+    ...(topics ?? []).map((t) => ({ id: encodeChoice("grammar_topic", t.id), skill: "grammar", label: `${name(t.title)}${t.level ? ` (${t.level})` : ""}` })),
+    ...(lists ?? []).map((l) => ({ id: encodeChoice("vocab_list", l.slug), skill: "vocabulary", label: name(l.title) || l.slug })),
+    ...(wsets ?? []).filter((w) => !mocks.W.has(w.id)).map((w) => ({ id: encodeChoice("writing_set", w.id), skill: "writing", label: `${w.title}${w.level ? ` (${w.level})` : ""}` })),
+    ...(ssets ?? []).filter((x) => !mocks.S.has(x.id)).map((x) => ({ id: encodeChoice("speaking_set", x.id), skill: "speaking", label: x.title })),
+  ];
   const date = new Intl.DateTimeFormat(lang === "uz" ? "uz-Latn" : lang, { dateStyle: "medium", timeZone: "Asia/Tashkent" });
 
   return (
@@ -32,14 +52,14 @@ export default async function TeacherAssignments({ params }: PageProps<"/[lang]/
             {a.noGroups}{" "}
             <Link href={`/${lang}/teacher/groups`} className="font-medium text-brand-700 hover:underline">{dict.nav.groups} →</Link>
           </p>
-        ) : !sets?.length ? (
+        ) : !choices.length ? (
           <p className="text-sm text-muted">{a.noSets}</p>
         ) : (
           <CreateAssignmentForm
             lang={lang}
-            m={{ ...a, ...dict.common, ...dict.auth.errors, reading: dict.nav.reading, listening: dict.nav.listening }}
+            m={{ ...a, ...dict.common, ...dict.auth.errors, reading: dict.nav.reading, listening: dict.nav.listening, grammar: dict.nav.grammar, vocabulary: dict.nav.vocabulary, writing: dict.nav.writing, speaking: dict.nav.speaking }}
             groups={groups}
-            sets={sets.map((s) => ({ id: s.id, skill: s.skill, label: `${s.exam_part} · ${s.title ?? ""}${s.level ? ` (${s.level})` : ""}` }))}
+            sets={choices}
           />
         )}
       </Card>
