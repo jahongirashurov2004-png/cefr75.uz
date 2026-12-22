@@ -1,0 +1,940 @@
+{
+ "_note": "CEFR75.uz original practice material. Reading set 05 (one set per official part R1–R5). Format: Stage 1 spec, A4.",
+ "purpose": "practice",
+ "groups": [
+  {
+   "slug": "r1-class-trip-khiva",
+   "exam_part": "R1",
+   "level": "B1",
+   "title": "Our class trip to Khiva",
+   "instructions": {
+    "en": "Read the text. Fill in each gap with ONE word. You must use a word which is somewhere in the rest of the text."
+   },
+   "stimulus": {
+    "title": "Our class trip to Khiva",
+    "passage": "Last May our class spent three days in Khiva with our history teacher, Mr Saidov. We travelled there by (1) ________, leaving Tashkent in the evening and arriving the next afternoon. Most of us had never slept on a train before, and nobody slept very much.\n\nThe old town of Khiva, Itchan Kala, is surrounded by thick (2) ________ made of mud bricks. Mr Saidov told us that people have lived inside these walls for many centuries. Walking through the gate felt like walking into a museum, except that people still live and work there.\n\nOn the second day we climbed the Islam Khoja minaret, the (3) ________ building in the old town. There are more than a hundred steps, and they are narrow and dark. From the top, the people in the square below looked tiny. My legs hurt for two days, but it was worth it – the minaret is the tallest thing you can see from anywhere in Itchan Kala.\n\nIn the afternoon we visited a workshop where craftsmen carve wooden doors and columns. One of them let us (4) ________ a small piece of wood ourselves. Mine looked terrible, but he said it was a good start.\n\nIn the evening we had dinner in a small (5) ________ near the west gate. The restaurant owner's son, who was our age, told us stories about the town that were not in any guidebook.\n\nOn the train home, everyone was tired but happy. Mr Saidov asked us to (6) ________ a short report about the trip. I decided to write about the craftsmen, because I had never seen anyone work so patiently."
+   },
+   "items": [
+    {
+     "number": 1,
+     "task_type": "gap_fill_open",
+     "accepted": [
+      "train"
+     ],
+     "rule": "ONE WORD",
+     "explanation": {
+      "en": "They travelled by train overnight. The paragraph says 'slept on a train'; the last paragraph says 'On the train home'.",
+      "uz": "Ular tunda poyezdda – train da yo‘l yurishgan. Xatboshida 'slept on a train', oxirgisida 'On the train home'.",
+      "ru": "Они ехали ночным поездом – train. В абзаце: «slept on a train», в последнем: «On the train home»."
+     },
+     "hint": {
+      "en": "Paragraph 1: how did they travel? Read the next sentence about sleeping.",
+      "uz": "1-xatboshi: ular qanday yo‘l yurishgan? Uxlash haqidagi keyingi gapni o‘qing.",
+      "ru": "Абзац 1: на чём они ехали? Прочитайте следующее предложение о сне."
+     }
+    },
+    {
+     "number": 2,
+     "task_type": "gap_fill_open",
+     "accepted": [
+      "walls"
+     ],
+     "rule": "ONE WORD",
+     "explanation": {
+      "en": "Itchan Kala is surrounded by thick walls. The next sentence: 'inside these walls'.",
+      "uz": "Ichan qal’a qalin devorlar – walls bilan o‘ralgan. Keyingi gap: 'inside these walls'.",
+      "ru": "Ичан-Кала окружена толстыми стенами – walls. Следующее предложение: «inside these walls»."
+     },
+     "hint": {
+      "en": "Paragraph 2: what is the old town surrounded by? You need a plural noun – the next sentence uses it.",
+      "uz": "2-xatboshi: eski shahar nima bilan o‘ralgan? Ko‘plikdagi ot kerak – keyingi gapda ishlatilgan.",
+      "ru": "Абзац 2: чем окружён старый город? Нужно существительное во множественном числе – оно есть в следующем предложении."
+     }
+    },
+    {
+     "number": 3,
+     "task_type": "gap_fill_open",
+     "accepted": [
+      "tallest"
+     ],
+     "rule": "ONE WORD",
+     "explanation": {
+      "en": "A superlative is needed: 'the tallest building'. The end of the paragraph: 'the tallest thing you can see'.",
+      "uz": "Orttirma daraja kerak: 'the tallest building'. Xatboshi oxirida: 'the tallest thing you can see'.",
+      "ru": "Нужна превосходная степень: «the tallest building». В конце абзаца: «the tallest thing you can see»."
+     },
+     "hint": {
+      "en": "Paragraph 3: after 'the' you need a superlative adjective about height. Read the last sentence of the paragraph.",
+      "uz": "3-xatboshi: 'the' dan keyin balandlik haqidagi orttirma sifat kerak. Xatboshining oxirgi gapini o‘qing.",
+      "ru": "Абзац 3: после «the» нужно прилагательное в превосходной степени о высоте. Прочитайте последнее предложение абзаца."
+     }
+    },
+    {
+     "number": 4,
+     "task_type": "gap_fill_open",
+     "accepted": [
+      "carve"
+     ],
+     "rule": "ONE WORD",
+     "explanation": {
+      "en": "The craftsman let them carve wood. The previous sentence: 'craftsmen carve wooden doors'.",
+      "uz": "Usta ularga yog‘och o‘yishga – carve ruxsat bergan. Oldingi gap: 'craftsmen carve wooden doors'.",
+      "ru": "Мастер разрешил им вырезать по дереву – carve. Предыдущее предложение: «craftsmen carve wooden doors»."
+     },
+     "hint": {
+      "en": "Paragraph 4: what do the craftsmen do with wood? You need the same verb as in the first sentence.",
+      "uz": "4-xatboshi: ustalar yog‘och bilan nima qiladi? Birinchi gapdagi xuddi shu fe’l kerak.",
+      "ru": "Абзац 4: что мастера делают с деревом? Нужен тот же глагол, что и в первом предложении."
+     }
+    },
+    {
+     "number": 5,
+     "task_type": "gap_fill_open",
+     "accepted": [
+      "restaurant"
+     ],
+     "rule": "ONE WORD",
+     "explanation": {
+      "en": "They had dinner in a restaurant; the next sentence mentions 'The restaurant owner's son'.",
+      "uz": "Ular restoranda – restaurant da kechki ovqat qilishgan; keyingi gapda 'The restaurant owner's son'.",
+      "ru": "Они ужинали в ресторане – restaurant; в следующем предложении: «The restaurant owner's son»."
+     },
+     "hint": {
+      "en": "Paragraph 5: where do people usually have dinner when they travel? The next sentence names the place.",
+      "uz": "5-xatboshi: sayohatda odamlar odatda qayerda kechki ovqat qiladi? Keyingi gap bu joyni nomlaydi.",
+      "ru": "Абзац 5: где обычно ужинают в поездке? Следующее предложение называет это место."
+     }
+    },
+    {
+     "number": 6,
+     "task_type": "gap_fill_open",
+     "accepted": [
+      "write"
+     ],
+     "rule": "ONE WORD",
+     "explanation": {
+      "en": "The teacher asked them to write a report. The last sentence: 'I decided to write about the craftsmen'.",
+      "uz": "O‘qituvchi ulardan hisobot yozishni – write so‘ragan. Oxirgi gap: 'I decided to write about the craftsmen'.",
+      "ru": "Учитель попросил написать отчёт – write. Последнее предложение: «I decided to write about the craftsmen»."
+     },
+     "hint": {
+      "en": "Last paragraph: what do you do with a report? The same verb appears in the final sentence.",
+      "uz": "Oxirgi xatboshi: hisobot bilan nima qilasiz? Xuddi shu fe’l oxirgi gapda bor.",
+      "ru": "Последний абзац: что делают с отчётом? Тот же глагол есть в последнем предложении."
+     }
+    }
+   ]
+  },
+  {
+   "slug": "r2-books-for-teenagers",
+   "exam_part": "R2",
+   "level": "B1",
+   "title": "Books for teenagers",
+   "instructions": {
+    "en": "Read the texts 7–14 and the statements A–J. Decide which text matches the situation described in the statements. Each statement can be used ONCE only. There are TWO extra statements which you do not need to use."
+   },
+   "stimulus": {
+    "texts": [
+     {
+      "number": 7,
+      "title": "The Night Garden",
+      "body": "A world of magic, talking animals and a lost princess. At over six hundred pages, this is the first book in a series of five – and readers say you will want all of them."
+     },
+     {
+      "number": 8,
+      "title": "Ten Days Without Wi-Fi",
+      "body": "Fourteen-year-old Timur is sent to his grandparents' village with no internet. His diary of disasters with goats, cousins and a broken bicycle will have you laughing out loud."
+     },
+     {
+      "number": 9,
+      "title": "Beyond the Stars",
+      "body": "The true story of a woman who calculated flight paths for the first space missions, at a time when few people believed women could be scientists."
+     },
+     {
+      "number": 10,
+      "title": "The Lost Caravan",
+      "body": "A merchant disappears on the Silk Road, and only a twelve-year-old girl notices the clues. Follow the maps and try to solve the mystery before she does."
+     },
+     {
+      "number": 11,
+      "title": "Hero of the Steppe",
+      "body": "A graphic novel told almost entirely in pictures, with only a few words on each page. Perfect for readers who find long texts hard work."
+     },
+     {
+      "number": 12,
+      "title": "Easy Classics: The Hound",
+      "body": "A famous detective story rewritten for B1 learners. Every chapter has a word list with difficult words explained, and a free audio version."
+     },
+     {
+      "number": 13,
+      "title": "Short and Sweet",
+      "body": "Twenty short stories by different writers, none of them longer than ten pages – ideal for reading on the bus to school."
+     },
+     {
+      "number": 14,
+      "title": "Planet in Danger",
+      "body": "Clear, colourful facts about climate change, with a practical list of things young people can do at home and at school to help."
+     }
+    ],
+    "optionsTitle": "Statements",
+    "options": [
+     {
+      "key": "A",
+      "text": "You enjoy solving mysteries."
+     },
+     {
+      "key": "B",
+      "text": "You want a long story that continues in other books."
+     },
+     {
+      "key": "C",
+      "text": "You want to learn how to help the environment."
+     },
+     {
+      "key": "D",
+      "text": "You prefer true stories about real people."
+     },
+     {
+      "key": "E",
+      "text": "You are looking for a book about sport."
+     },
+     {
+      "key": "F",
+      "text": "You only have time to read on short journeys."
+     },
+     {
+      "key": "G",
+      "text": "You want something that will make you laugh."
+     },
+     {
+      "key": "H",
+      "text": "You want help with difficult words while you read."
+     },
+     {
+      "key": "I",
+      "text": "You prefer pictures to long texts."
+     },
+     {
+      "key": "J",
+      "text": "You want a book written by a teenager."
+     }
+    ]
+   },
+   "items": [
+    {
+     "number": 7,
+     "task_type": "matching_with_extras",
+     "correct": "B",
+     "stem": "Text 7",
+     "explanation": {
+      "en": "Over six hundred pages, the first of a series of five.",
+      "uz": "Olti yuz sahifadan ortiq, besh kitobli turkumning birinchisi.",
+      "ru": "Больше шестисот страниц, первая из пяти книг серии."
+     },
+     "hint": {
+      "en": "Text 7: how long is the book, and is it the only one?",
+      "uz": "7-matn: kitob qanchalik uzun va u yagonami?",
+      "ru": "Текст 7: какой длины книга и одна ли она?"
+     }
+    },
+    {
+     "number": 8,
+     "task_type": "matching_with_extras",
+     "correct": "G",
+     "stem": "Text 8",
+     "explanation": {
+      "en": "A diary of disasters that 'will have you laughing out loud'.",
+      "uz": "'Sizni qotib-qotib kuldiradigan' baxtsizliklar kundaligi.",
+      "ru": "Дневник неудач, который «заставит вас смеяться вслух»."
+     },
+     "hint": {
+      "en": "Text 8: what will this diary make you do?",
+      "uz": "8-matn: bu kundalik sizni nima qilishga majbur qiladi?",
+      "ru": "Текст 8: что с вами сделает этот дневник?"
+     }
+    },
+    {
+     "number": 9,
+     "task_type": "matching_with_extras",
+     "correct": "D",
+     "stem": "Text 9",
+     "explanation": {
+      "en": "'The true story of a woman who calculated flight paths.'",
+      "uz": "'Parvoz yo‘llarini hisoblagan ayolning haqiqiy hikoyasi.'",
+      "ru": "«Подлинная история женщины, рассчитывавшей траектории полётов»."
+     },
+     "hint": {
+      "en": "Text 9: is this story invented or real?",
+      "uz": "9-matn: bu hikoya to‘qilganmi yoki haqiqiy?",
+      "ru": "Текст 9: эта история вымышленная или реальная?"
+     }
+    },
+    {
+     "number": 10,
+     "task_type": "matching_with_extras",
+     "correct": "A",
+     "stem": "Text 10",
+     "explanation": {
+      "en": "A disappearance, clues, and 'try to solve the mystery'.",
+      "uz": "G‘oyib bo‘lish, izlar va 'sirni ochishga urinib ko‘ring'.",
+      "ru": "Исчезновение, улики и «попробуйте разгадать тайну»."
+     },
+     "hint": {
+      "en": "Text 10: what does only the girl notice, and what can the reader try to do?",
+      "uz": "10-matn: faqat qiz nimani sezadi va kitobxon nima qilishga urinishi mumkin?",
+      "ru": "Текст 10: что замечает только девочка и что может попробовать сделать читатель?"
+     }
+    },
+    {
+     "number": 11,
+     "task_type": "matching_with_extras",
+     "correct": "I",
+     "stem": "Text 11",
+     "explanation": {
+      "en": "'Told almost entirely in pictures' for readers who find long texts hard.",
+      "uz": "'Deyarli butunlay rasmlarda' – uzun matnni qiyin deb biladiganlar uchun.",
+      "ru": "«Почти полностью в картинках» – для тех, кому трудно читать длинные тексты."
+     },
+     "hint": {
+      "en": "Text 11: how is this story told – with many words or few?",
+      "uz": "11-matn: bu hikoya qanday aytilgan – ko‘p so‘z bilanmi yoki kam?",
+      "ru": "Текст 11: как рассказана эта история – много слов или мало?"
+     }
+    },
+    {
+     "number": 12,
+     "task_type": "matching_with_extras",
+     "correct": "H",
+     "stem": "Text 12",
+     "explanation": {
+      "en": "A word list with difficult words explained in every chapter.",
+      "uz": "Har bobda qiyin so‘zlar tushuntirilgan lug‘at.",
+      "ru": "В каждой главе список трудных слов с объяснениями."
+     },
+     "hint": {
+      "en": "Text 12: what does every chapter have?",
+      "uz": "12-matn: har bir bobda nima bor?",
+      "ru": "Текст 12: что есть в каждой главе?"
+     }
+    },
+    {
+     "number": 13,
+     "task_type": "matching_with_extras",
+     "correct": "F",
+     "stem": "Text 13",
+     "explanation": {
+      "en": "Stories of under ten pages, 'ideal for reading on the bus'.",
+      "uz": "O‘n sahifadan qisqa hikoyalar, 'avtobusda o‘qish uchun ideal'.",
+      "ru": "Рассказы короче десяти страниц, «идеально для чтения в автобусе»."
+     },
+     "hint": {
+      "en": "Text 13: how long are the stories, and where are they ideal to read?",
+      "uz": "13-matn: hikoyalar qanchalik uzun va ularni qayerda o‘qish ideal?",
+      "ru": "Текст 13: какой длины рассказы и где их идеально читать?"
+     }
+    },
+    {
+     "number": 14,
+     "task_type": "matching_with_extras",
+     "correct": "C",
+     "stem": "Text 14",
+     "explanation": {
+      "en": "A practical list of things young people can do to help.",
+      "uz": "Yoshlar yordam berish uchun qila oladigan amaliy ishlar ro‘yxati.",
+      "ru": "Практический список того, чем молодёжь может помочь."
+     },
+     "hint": {
+      "en": "Text 14: besides facts, what does the book give young people?",
+      "uz": "14-matn: faktlardan tashqari kitob yoshlarga nima beradi?",
+      "ru": "Текст 14: что, кроме фактов, книга даёт молодым людям?"
+     }
+    }
+   ]
+  },
+  {
+   "slug": "r3-working-from-home",
+   "exam_part": "R3",
+   "level": "B2",
+   "title": "The new way of working",
+   "instructions": {
+    "en": "Read the text and choose the correct heading for each paragraph from the list of headings below. There are more headings than paragraphs, so you will not use all of them. You cannot use any heading more than once."
+   },
+   "stimulus": {
+    "title": "The new way of working",
+    "paragraphs": [
+     {
+      "label": "I",
+      "text": "Before 2020, working from home was unusual in most countries – a privilege for a few freelancers and senior staff. Then, almost overnight, millions of office workers found themselves working from their kitchens and bedrooms. Years later, many of them have never gone back to the office full-time."
+     },
+     {
+      "label": "II",
+      "text": "For workers, the most obvious benefit is the end of the daily commute. Time once spent in traffic or on crowded buses can be used for sleep, family or exercise, and the money saved on transport and lunches adds up quickly. Many also value the freedom to organise their own day."
+     },
+     {
+      "label": "III",
+      "text": "Whether people actually get more done at home is still hotly debated. Some studies have found that home workers are more productive, perhaps because there are fewer interruptions. Others suggest that teamwork suffers and that new ideas, which often come from unplanned conversations, become rarer."
+     },
+     {
+      "label": "IV",
+      "text": "Not everyone enjoys the change. Some people feel lonely without colleagues around them, and young employees in particular say it is harder to learn from more experienced staff when they only see them on a screen. The line between work and home can also disappear, with emails arriving late into the evening."
+     },
+     {
+      "label": "V",
+      "text": "The effects reach beyond offices. In many large cities, cafés, sandwich shops and dry cleaners that depended on office workers lost much of their trade, while shops in residential areas gained new customers who were now at home during the day."
+     },
+     {
+      "label": "VI",
+      "text": "As a result, many organisations have settled on a 'hybrid' model, with staff spending two or three days a week in the office and the rest at home. Supporters say it combines flexibility with real contact; critics reply that it risks combining the disadvantages of both."
+     }
+    ],
+    "optionsTitle": "List of headings",
+    "options": [
+     {
+      "key": "A",
+      "text": "Missing the office"
+     },
+     {
+      "key": "B",
+      "text": "How to set up a home office"
+     },
+     {
+      "key": "C",
+      "text": "A sudden and lasting change"
+     },
+     {
+      "key": "D",
+      "text": "The best of both worlds?"
+     },
+     {
+      "key": "E",
+      "text": "Goodbye to the daily journey"
+     },
+     {
+      "key": "F",
+      "text": "Why bosses love working from home"
+     },
+     {
+      "key": "G",
+      "text": "Do people work harder at home?"
+     },
+     {
+      "key": "H",
+      "text": "Quieter city centres"
+     }
+    ]
+   },
+   "items": [
+    {
+     "number": 15,
+     "task_type": "matching_with_extras",
+     "correct": "C",
+     "stem": "Paragraph I",
+     "explanation": {
+      "en": "Almost overnight millions started working at home, and many never went back.",
+      "uz": "Deyarli bir kechada millionlab odamlar uydan ishlay boshlagan va ko‘pchiligi qaytmagan.",
+      "ru": "Почти за ночь миллионы начали работать из дома, и многие не вернулись."
+     },
+     "hint": {
+      "en": "Paragraph I: how quickly did things change, and did people go back?",
+      "uz": "I xatboshi: o‘zgarish qanchalik tez bo‘lgan va odamlar qaytishganmi?",
+      "ru": "Абзац I: как быстро всё изменилось и вернулись ли люди?"
+     }
+    },
+    {
+     "number": 16,
+     "task_type": "matching_with_extras",
+     "correct": "E",
+     "stem": "Paragraph II",
+     "explanation": {
+      "en": "No commute: time and money saved.",
+      "uz": "Yo‘lga chiqish yo‘q: vaqt va pul tejaladi.",
+      "ru": "Не нужно ездить: экономия времени и денег."
+     },
+     "hint": {
+      "en": "Paragraph II: what is 'the most obvious benefit' for workers?",
+      "uz": "II xatboshi: xodimlar uchun 'eng aniq foyda' nima?",
+      "ru": "Абзац II: какое «самое очевидное преимущество» для работников?"
+     }
+    },
+    {
+     "number": 17,
+     "task_type": "matching_with_extras",
+     "correct": "G",
+     "stem": "Paragraph III",
+     "explanation": {
+      "en": "Whether people get more done at home 'is still hotly debated'.",
+      "uz": "Odamlar uyda ko‘proq ish qiladimi – 'hali ham qizg‘in bahs'.",
+      "ru": "Работают ли люди дома больше – «всё ещё горячо обсуждается»."
+     },
+     "hint": {
+      "en": "Paragraph III: is there one clear answer, or do studies disagree? What is the question?",
+      "uz": "III xatboshi: aniq bir javob bormi yoki tadqiqotlar bir-biriga zidmi? Savol nima?",
+      "ru": "Абзац III: есть ли один ясный ответ или исследования расходятся? В чём вопрос?"
+     }
+    },
+    {
+     "number": 18,
+     "task_type": "matching_with_extras",
+     "correct": "A",
+     "stem": "Paragraph IV",
+     "explanation": {
+      "en": "Loneliness without colleagues; harder to learn from experienced staff.",
+      "uz": "Hamkasblarsiz yolg‘izlik; tajribali xodimlardan o‘rganish qiyinroq.",
+      "ru": "Одиночество без коллег; труднее учиться у опытных сотрудников."
+     },
+     "hint": {
+      "en": "Paragraph IV: how do some people feel without colleagues around them?",
+      "uz": "IV xatboshi: ba’zi odamlar atrofida hamkasblari bo‘lmasa, o‘zini qanday his qiladi?",
+      "ru": "Абзац IV: как себя чувствуют некоторые люди без коллег рядом?"
+     }
+    },
+    {
+     "number": 19,
+     "task_type": "matching_with_extras",
+     "correct": "H",
+     "stem": "Paragraph V",
+     "explanation": {
+      "en": "City-centre cafés and shops lost office-worker customers.",
+      "uz": "Shahar markazidagi kafe va do‘konlar ofis xodimlaridan iborat mijozlarini yo‘qotgan.",
+      "ru": "Кафе и магазины в центре потеряли клиентов-офисных работников."
+     },
+     "hint": {
+      "en": "Paragraph V: which businesses lost customers, and where were they?",
+      "uz": "V xatboshi: qaysi bizneslar mijozlarini yo‘qotgan va ular qayerda edi?",
+      "ru": "Абзац V: какие заведения потеряли клиентов и где они находились?"
+     }
+    },
+    {
+     "number": 20,
+     "task_type": "matching_with_extras",
+     "correct": "D",
+     "stem": "Paragraph VI",
+     "explanation": {
+      "en": "Hybrid work: supporters see the best of both, critics the worst.",
+      "uz": "Gibrid ish: tarafdorlar ikkalasining yaxshi tomonini, tanqidchilar yomonini ko‘radi.",
+      "ru": "Гибрид: сторонники видят лучшее от обоих, критики – худшее."
+     },
+     "hint": {
+      "en": "Paragraph VI: what is the 'hybrid' model, and why do supporters and critics disagree about it?",
+      "uz": "VI xatboshi: 'gibrid' model nima va tarafdorlar bilan tanqidchilar nega kelisha olmaydi?",
+      "ru": "Абзац VI: что такое «гибридная» модель и почему сторонники и критики спорят о ней?"
+     }
+    }
+   ]
+  },
+  {
+   "slug": "r4-coding-at-fifty",
+   "exam_part": "R4",
+   "level": "B2",
+   "title": "Starting again at fifty",
+   "instructions": {
+    "en": "Read the following text for questions 21–29."
+   },
+   "stimulus": {
+    "title": "Starting again at fifty",
+    "passage": "For twenty-five years, Nargiza Usmonova worked as an accountant at a textile factory outside Tashkent. When the factory closed in 2023, she was fifty years old and, for the first time in her life, without a job. She applied for accounting positions all over the city, but the companies that replied seemed to want someone younger.\n\nIt was her daughter, a software developer, who suggested programming. Nargiza laughed. 'I thought computers were for young people,' she says. But with no other offers, she signed up for a free online course and began studying in the evenings, on the family laptop, after everyone else had gone to bed.\n\nThe hardest part, she says, was not the mathematics – she had always been good with numbers – but believing that she belonged. When she later joined an intensive course in a classroom, she was older than the other students by more than twenty years. After the first week, a younger student politely asked whether she was someone's mother, waiting for her child. 'I went home and almost didn't come back,' she admits.\n\nWhat kept her going was a practical idea. Many of her former colleagues had started small businesses and were struggling to keep track of their invoices. Nargiza wrote a simple program to do it for them. It was not elegant, but it worked, and when she showed it at an interview with a financial technology company in Tashkent in 2025, it got her the job: her new employer wanted someone who understood both the code and the accounting behind it.\n\nToday, at weekends, Nargiza runs a club for adults over forty who want to learn programming. Her message to them is always the same: 'Age is not the problem. Fear is.'",
+    "sections": [
+     {
+      "from": 21,
+      "to": 24,
+      "instructions": "For questions 21–24, choose the correct answer A, B, C or D."
+     },
+     {
+      "from": 25,
+      "to": 29,
+      "instructions": "For questions 25–29, decide if the following statements agree with the information given in the text."
+     }
+    ]
+   },
+   "items": [
+    {
+     "number": 21,
+     "task_type": "mcq",
+     "correct": "B",
+     "stem": "Why did Nargiza lose her job?",
+     "options": [
+      {
+       "key": "A",
+       "text": "She wanted to try a new career."
+      },
+      {
+       "key": "B",
+       "text": "The place where she worked closed down."
+      },
+      {
+       "key": "C",
+       "text": "She made a serious mistake at work."
+      },
+      {
+       "key": "D",
+       "text": "She moved to another city."
+      }
+     ],
+     "explanation": {
+      "en": "'When the factory closed in 2023… without a job.'",
+      "uz": "'Fabrika 2023-yilda yopilganda… ishsiz qoldi.'",
+      "ru": "«Когда фабрика закрылась в 2023 году… осталась без работы»."
+     },
+     "hint": {
+      "en": "Paragraph 1: what happened to the factory in 2023?",
+      "uz": "1-xatboshi: 2023-yilda fabrikaga nima bo‘ldi?",
+      "ru": "Абзац 1: что случилось с фабрикой в 2023 году?"
+     }
+    },
+    {
+     "number": 22,
+     "task_type": "mcq",
+     "correct": "D",
+     "stem": "How did Nargiza begin learning to program?",
+     "options": [
+      {
+       "key": "A",
+       "text": "She studied at a university."
+      },
+      {
+       "key": "B",
+       "text": "Her daughter gave her lessons every day."
+      },
+      {
+       "key": "C",
+       "text": "Her old employer paid for a course."
+      },
+      {
+       "key": "D",
+       "text": "She took a free course online in the evenings."
+      }
+     ],
+     "explanation": {
+      "en": "'She signed up for a free online course and began studying in the evenings.'",
+      "uz": "'U bepul onlayn kursga yozildi va kechqurunlari o‘qishni boshladi.'",
+      "ru": "«Она записалась на бесплатный онлайн-курс и занималась по вечерам»."
+     },
+     "hint": {
+      "en": "Paragraph 2, last sentence: what kind of course did she take, and when did she study?",
+      "uz": "2-xatboshi, oxirgi gap: u qanday kursda o‘qigan va qachon shug‘ullangan?",
+      "ru": "Абзац 2, последнее предложение: какой курс она выбрала и когда занималась?"
+     }
+    },
+    {
+     "number": 23,
+     "task_type": "mcq",
+     "correct": "A",
+     "stem": "According to Nargiza, what was most difficult?",
+     "options": [
+      {
+       "key": "A",
+       "text": "believing in herself"
+      },
+      {
+       "key": "B",
+       "text": "understanding the mathematics"
+      },
+      {
+       "key": "C",
+       "text": "paying for her studies"
+      },
+      {
+       "key": "D",
+       "text": "finding a laptop to use"
+      }
+     ],
+     "explanation": {
+      "en": "Not the mathematics, but 'believing that she belonged'.",
+      "uz": "Matematika emas, balki 'o‘zini shu yerga tegishli deb ishonish'.",
+      "ru": "Не математика, а «поверить, что она здесь на своём месте»."
+     },
+     "hint": {
+      "en": "Paragraph 3, first sentence: the writer says what the hardest part was not, and then what it was.",
+      "uz": "3-xatboshi, birinchi gap: muallif eng qiyin qism nima emasligini, keyin nima ekanini aytadi.",
+      "ru": "Абзац 3, первое предложение: автор говорит, что самым трудным было не…, а…"
+     }
+    },
+    {
+     "number": 24,
+     "task_type": "mcq",
+     "correct": "C",
+     "stem": "Why did the company give Nargiza the job?",
+     "options": [
+      {
+       "key": "A",
+       "text": "She was the youngest person they interviewed."
+      },
+      {
+       "key": "B",
+       "text": "Her daughter already worked there."
+      },
+      {
+       "key": "C",
+       "text": "She combined programming with knowledge of accounting."
+      },
+      {
+       "key": "D",
+       "text": "She had a university degree in programming."
+      }
+     ],
+     "explanation": {
+      "en": "Her employer 'wanted someone who understood both the code and the accounting'.",
+      "uz": "Ish beruvchi 'ham kodni, ham buxgalteriyani tushunadigan odam'ni xohlagan.",
+      "ru": "Работодатель «хотел человека, понимающего и код, и бухгалтерию»."
+     },
+     "hint": {
+      "en": "Paragraph 4, last sentence: what kind of person did her new employer want?",
+      "uz": "4-xatboshi, oxirgi gap: yangi ish beruvchi qanday odamni xohlagan?",
+      "ru": "Абзац 4, последнее предложение: какого человека хотел новый работодатель?"
+     }
+    },
+    {
+     "number": 25,
+     "task_type": "tfni",
+     "correct": "A",
+     "stem": "Nargiza's daughter works in software.",
+     "explanation": {
+      "en": "True: her daughter is 'a software developer'.",
+      "uz": "To‘g‘ri: qizi 'dasturiy ta’minot ishlab chiquvchi'.",
+      "ru": "Верно: её дочь – «разработчик программ»."
+     },
+     "hint": {
+      "en": "Paragraph 2, first sentence: what is her daughter's job?",
+      "uz": "2-xatboshi, birinchi gap: qizining kasbi nima?",
+      "ru": "Абзац 2, первое предложение: кем работает её дочь?"
+     }
+    },
+    {
+     "number": 26,
+     "task_type": "tfni",
+     "correct": "B",
+     "stem": "Nargiza had always found numbers difficult.",
+     "explanation": {
+      "en": "False: 'she had always been good with numbers'.",
+      "uz": "Noto‘g‘ri: 'u har doim raqamlar bilan yaxshi ishlagan'.",
+      "ru": "Неверно: «она всегда хорошо обращалась с числами»."
+     },
+     "hint": {
+      "en": "Paragraph 3: find what the text says about her and numbers.",
+      "uz": "3-xatboshi: matnda u va raqamlar haqida nima deyilganini toping.",
+      "ru": "Абзац 3: найдите, что сказано о ней и числах."
+     }
+    },
+    {
+     "number": 27,
+     "task_type": "tfni",
+     "correct": "C",
+     "stem": "The intensive classroom course lasted six months.",
+     "explanation": {
+      "en": "No information: the text does not say how long the course was.",
+      "uz": "Ma’lumot yo‘q: kurs qancha davom etgani aytilmagan.",
+      "ru": "Нет информации: длительность курса не указана."
+     },
+     "hint": {
+      "en": "Paragraph 3: what does the text tell you about the classroom course? Is its length mentioned?",
+      "uz": "3-xatboshi: matn sinfdagi kurs haqida nima deydi? Uning davomiyligi aytilganmi?",
+      "ru": "Абзац 3: что сказано о курсе в классе? Упоминается ли его длительность?"
+     }
+    },
+    {
+     "number": 28,
+     "task_type": "tfni",
+     "correct": "A",
+     "stem": "Nargiza's first programming job was in Tashkent.",
+     "explanation": {
+      "en": "True: a financial technology company in Tashkent.",
+      "uz": "To‘g‘ri: Toshkentdagi moliyaviy texnologiyalar kompaniyasi.",
+      "ru": "Верно: финтех-компания в Ташкенте."
+     },
+     "hint": {
+      "en": "Paragraph 4: where was the company that interviewed her?",
+      "uz": "4-xatboshi: uni suhbatga chaqirgan kompaniya qayerda edi?",
+      "ru": "Абзац 4: где находилась компания, которая провела с ней собеседование?"
+     }
+    },
+    {
+     "number": 29,
+     "task_type": "tfni",
+     "correct": "B",
+     "stem": "Nargiza now teaches programming to children.",
+     "explanation": {
+      "en": "False: her club is for adults over forty.",
+      "uz": "Noto‘g‘ri: uning klubi qirq yoshdan oshgan kattalar uchun.",
+      "ru": "Неверно: её клуб для взрослых старше сорока."
+     },
+     "hint": {
+      "en": "Last paragraph: who is her weekend club for?",
+      "uz": "Oxirgi xatboshi: uning dam olish kunlaridagi klubi kimlar uchun?",
+      "ru": "Последний абзац: для кого её клуб выходного дня?"
+     }
+    }
+   ]
+  },
+  {
+   "slug": "r5-placebo-effect",
+   "exam_part": "R5",
+   "level": "C1",
+   "title": "The power of expectation",
+   "instructions": {
+    "en": "Read the following text for questions 30–35."
+   },
+   "stimulus": {
+    "title": "The power of expectation",
+    "passage": "In medicine, a placebo is a treatment with no active ingredient – often nothing more than a sugar pill – which nevertheless makes some patients feel better, simply because they expect it to. For decades the placebo effect was treated mainly as a nuisance: any new drug has to prove in clinical trials that it works better than a placebo, and a large placebo response can make a genuinely useful medicine look ineffective.\n\nMore recently, researchers have begun to study the effect for its own sake, and what they have found is striking. Placebos have little or no effect on the underlying course of most diseases, but they can substantially reduce symptoms such as pain, nausea and fatigue. Brain-imaging studies suggest that this is not simply imagination: when a placebo relieves pain, the brain releases endorphins, the body's own natural painkillers.\n\nThe details of a treatment matter surprisingly much. Two placebo pills tend to work better than one, injections better than pills, and in one study patients reported more relief from a placebo they were told was expensive than from an identical one described as cheap. Colour, packaging and the confidence of the person handing it over all appear to play a part.\n\nPerhaps most surprising of all is the 'open-label' placebo. In a number of trials, patients with conditions such as irritable bowel syndrome were told plainly that they were receiving sugar pills with no medicine in them – and still reported significant improvement. The ritual of taking a treatment, it seems, can help even when the patient knows the truth.\n\nThe effect has a darker twin. The 'nocebo' effect occurs when negative expectations produce real symptoms: patients warned about possible side effects are more likely to report them, even when they have been given a placebo. Together, the two effects suggest that the way doctors communicate – the time they give, the words they choose, the warmth they show – is not a pleasant extra but part of the treatment itself.",
+    "sections": [
+     {
+      "from": 30,
+      "to": 33,
+      "instructions": "For questions 30–33, fill in the missing information in the numbered spaces. Write no more than ONE WORD and/or A NUMBER for each question."
+     },
+     {
+      "from": 34,
+      "to": 35,
+      "instructions": "For questions 34–35, choose the correct answer A, B, C or D."
+     }
+    ]
+   },
+   "items": [
+    {
+     "number": 30,
+     "task_type": "gap_fill_open",
+     "accepted": [
+      "sugar"
+     ],
+     "rule": "ONE WORD and/or A NUMBER",
+     "explanation": {
+      "en": "A placebo is 'often nothing more than a sugar pill'.",
+      "uz": "Platsebo 'ko‘pincha oddiy shakar – sugar tabletkasi'.",
+      "ru": "Плацебо – «часто просто сахарная (sugar) таблетка»."
+     },
+     "stem": "A placebo is often just a (30) ________ pill with no active ingredient.",
+     "hint": {
+      "en": "Paragraph 1, first sentence: what is a placebo often made of? Look inside the dashes.",
+      "uz": "1-xatboshi, birinchi gap: platsebo ko‘pincha nimadan iborat? Tire belgilari ichiga qarang.",
+      "ru": "Абзац 1, первое предложение: из чего часто состоит плацебо? Посмотрите внутри тире."
+     }
+    },
+    {
+     "number": 31,
+     "task_type": "gap_fill_open",
+     "accepted": [
+      "painkillers"
+     ],
+     "rule": "ONE WORD and/or A NUMBER",
+     "explanation": {
+      "en": "The brain releases endorphins, 'the body's own natural painkillers'.",
+      "uz": "Miya endorfinlar – 'tananing o‘z tabiiy og‘riq qoldiruvchilari'ni chiqaradi.",
+      "ru": "Мозг выделяет эндорфины – «собственные естественные обезболивающие организма»."
+     },
+     "stem": "When a placebo reduces pain, the brain releases the body's own natural (31) ________.",
+     "hint": {
+      "en": "Paragraph 2, last sentence: what are endorphins described as? You need a plural noun.",
+      "uz": "2-xatboshi, oxirgi gap: endorfinlar qanday ta’riflangan? Ko‘plikdagi ot kerak.",
+      "ru": "Абзац 2, последнее предложение: как описаны эндорфины? Нужно существительное во множественном числе."
+     }
+    },
+    {
+     "number": 32,
+     "task_type": "gap_fill_open",
+     "accepted": [
+      "expensive"
+     ],
+     "rule": "ONE WORD and/or A NUMBER",
+     "explanation": {
+      "en": "Patients felt more relief from a placebo they were told was expensive.",
+      "uz": "Bemorlar qimmat deb aytilgan platsebodan ko‘proq yengillik his qilishgan.",
+      "ru": "Пациенты чувствовали больше облегчения от плацебо, названного дорогим."
+     },
+     "stem": "Patients reported more relief from a placebo described as (32) ________ than from a cheap one.",
+     "hint": {
+      "en": "Paragraph 3: find the study about price. Which description gave more relief?",
+      "uz": "3-xatboshi: narx haqidagi tadqiqotni toping. Qaysi ta’rif ko‘proq yengillik bergan?",
+      "ru": "Абзац 3: найдите исследование о цене. Какое описание давало больше облегчения?"
+     }
+    },
+    {
+     "number": 33,
+     "task_type": "gap_fill_open",
+     "accepted": [
+      "told"
+     ],
+     "rule": "ONE WORD and/or A NUMBER",
+     "explanation": {
+      "en": "Patients 'were told plainly that they were receiving sugar pills' and still improved.",
+      "uz": "Bemorlarga 'shakar tabletkasi olayotgani ochiq aytilgan', baribir ahvoli yaxshilangan.",
+      "ru": "Пациентам «прямо сказали, что они получают сахарные таблетки», и им всё равно стало лучше."
+     },
+     "stem": "In open-label trials, patients were (33) ________ that their pills contained no medicine, but still improved.",
+     "hint": {
+      "en": "Paragraph 4, second sentence: what happened before patients took the pills? You need a verb in the past participle.",
+      "uz": "4-xatboshi, ikkinchi gap: bemorlar tabletkani ichishdan oldin nima bo‘lgan? Fe’lning III shakli kerak.",
+      "ru": "Абзац 4, второе предложение: что произошло до того, как пациенты приняли таблетки? Нужно причастие прошедшего времени."
+     }
+    },
+    {
+     "number": 34,
+     "task_type": "mcq",
+     "correct": "C",
+     "stem": "What do the brain-imaging studies show about the placebo effect?",
+     "options": [
+      {
+       "key": "A",
+       "text": "It is caused only by imagination."
+      },
+      {
+       "key": "B",
+       "text": "It changes the course of most diseases."
+      },
+      {
+       "key": "C",
+       "text": "It has a real physical basis in the body."
+      },
+      {
+       "key": "D",
+       "text": "It works only for nausea and fatigue."
+      }
+     ],
+     "explanation": {
+      "en": "It is 'not simply imagination': the brain releases endorphins.",
+      "uz": "Bu 'shunchaki tasavvur emas': miya endorfin chiqaradi.",
+      "ru": "Это «не просто воображение»: мозг выделяет эндорфины."
+     },
+     "hint": {
+      "en": "Paragraph 2, last sentence: what does the writer say the effect is not, and what happens in the brain?",
+      "uz": "2-xatboshi, oxirgi gap: muallif bu ta’sir nima emasligini aytadi va miyada nima sodir bo‘ladi?",
+      "ru": "Абзац 2, последнее предложение: чем, по словам автора, эффект не является и что происходит в мозге?"
+     }
+    },
+    {
+     "number": 35,
+     "task_type": "mcq",
+     "correct": "B",
+     "stem": "What does the writer conclude in the final paragraph?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Doctors should stop warning patients about side effects."
+      },
+      {
+       "key": "B",
+       "text": "How doctors communicate is part of the treatment."
+      },
+      {
+       "key": "C",
+       "text": "The nocebo effect is more powerful than the placebo effect."
+      },
+      {
+       "key": "D",
+       "text": "Placebos should replace real medicines."
+      }
+     ],
+     "explanation": {
+      "en": "Communication 'is not a pleasant extra but part of the treatment itself'.",
+      "uz": "Muloqot 'yoqimli qo‘shimcha emas, balki davolashning o‘zi bir qismi'.",
+      "ru": "Общение – «не приятное дополнение, а часть самого лечения»."
+     },
+     "hint": {
+      "en": "Last paragraph, last sentence: what does the writer say about the time, words and warmth of doctors?",
+      "uz": "Oxirgi xatboshi, oxirgi gap: muallif shifokorlarning vaqti, so‘zlari va iliqligi haqida nima deydi?",
+      "ru": "Последний абзац, последнее предложение: что автор говорит о времени, словах и теплоте врачей?"
+     }
+    }
+   ]
+  }
+ ]
+}

@@ -22,13 +22,18 @@ def write(name, note, purpose, groups):
     apply(path)
     print(name, sum(len(g["items"]) for g in groups), "questions")
 
-def mq(n, correct, stem, options, why):
-    return {"number": n, "task_type": "mcq", "correct": correct, "stem": stem, "options": opts(*options), "explanation": why}
-def tf(n, correct, stem, why):
-    return {"number": n, "task_type": "tfni", "correct": correct, "stem": stem, "explanation": why}
-def gap(n, accepted, why, rule="ONE WORD", stem=None):
+def _h(d, h):
+    if h:
+        d["hint"] = {"en": h[0], "uz": h[1], "ru": h[2]}
+    return d
+
+def mq(n, correct, stem, options, why, h=None):
+    return _h({"number": n, "task_type": "mcq", "correct": correct, "stem": stem, "options": opts(*options), "explanation": why}, h)
+def tf(n, correct, stem, why, h=None):
+    return _h({"number": n, "task_type": "tfni", "correct": correct, "stem": stem, "explanation": why}, h)
+def gap(n, accepted, why, rule="ONE WORD", stem=None, h=None):
     d = {"number": n, "task_type": "gap_fill_open", "accepted": accepted, "rule": rule, "explanation": why}
     if stem: d["stem"] = stem
-    return d
-def match(n, correct, stem, why):
-    return {"number": n, "task_type": "matching_with_extras", "correct": correct, "stem": stem, "explanation": why}
+    return _h(d, h)
+def match(n, correct, stem, why, h=None):
+    return _h({"number": n, "task_type": "matching_with_extras", "correct": correct, "stem": stem, "explanation": why}, h)

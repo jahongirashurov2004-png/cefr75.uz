@@ -1,0 +1,942 @@
+{
+ "_note": "CEFR75.uz original practice material. Reading set 03 (one set per official part R1–R5). Format: Stage 1 spec, A4.",
+ "purpose": "practice",
+ "groups": [
+  {
+   "slug": "r1-swim-at-thirty",
+   "exam_part": "R1",
+   "level": "B1",
+   "title": "Learning to swim at thirty",
+   "instructions": {
+    "en": "Read the text. Fill in each gap with ONE word. You must use a word which is somewhere in the rest of the text."
+   },
+   "stimulus": {
+    "title": "Learning to swim at thirty",
+    "passage": "I grew up in Tashkent, far from the sea, and nobody in my family could swim. When my friends went to the pool, I always found a reason to stay at home. I was afraid of the water, and I was too embarrassed to ask anyone for help.\n\nLast year, when I turned thirty, I decided to stop making excuses. I found a swimming (1) ________ for adults at a sports centre near my office. On the first day, our teacher, a calm woman called Madina, told us that the first thing she has to teach adults is not to be afraid.\n\nIn the first lesson we did not swim at all. We stood in the shallow end and practised breathing: we put our faces in the (2) ________ and breathed out slowly through the nose. It felt silly, but it worked.\n\nAfter a few weeks I could float on my back, and by the end of the course I could swim twenty-five metres without stopping. It was not fast, but I was very (3) ________ of myself. The most important thing I learned was not how to swim, but that it is never too (4) ________ to learn something new.\n\nNow I go to the pool twice a week, usually late in the evening after work. I have even started to (5) ________ my nephew, who is eight, to swim. My mother, who still cannot swim, says she is proud of me. Maybe next year I will (6) ________ her to come with me."
+   },
+   "items": [
+    {
+     "number": 1,
+     "task_type": "gap_fill_open",
+     "accepted": [
+      "course"
+     ],
+     "rule": "ONE WORD",
+     "explanation": {
+      "en": "You can find a swimming course for adults. Paragraph 4 uses the word: 'by the end of the course'.",
+      "uz": "Kattalar uchun suzish kursini topish mumkin. 4-xatboshida: 'by the end of the course'.",
+      "ru": "Можно найти курс плавания для взрослых. В 4-м абзаце: «by the end of the course»."
+     },
+     "hint": {
+      "en": "Paragraph 2: what kind of lessons can you find at a sports centre? Paragraph 4 uses the same word with 'by the end of the…'.",
+      "uz": "2-xatboshi: sport markazida qanday mashg‘ulot topish mumkin? 4-xatboshida xuddi shu so‘z 'by the end of the…' bilan ishlatilgan.",
+      "ru": "Абзац 2: какие занятия можно найти в спортивном центре? В абзаце 4 то же слово стоит после «by the end of the…»."
+     }
+    },
+    {
+     "number": 2,
+     "task_type": "gap_fill_open",
+     "accepted": [
+      "water"
+     ],
+     "rule": "ONE WORD",
+     "explanation": {
+      "en": "They put their faces in the water to practise breathing. Paragraph 1: 'afraid of the water'.",
+      "uz": "Nafas olishni mashq qilish uchun yuzlarini suvga – water ga botirishgan. 1-xatboshi: 'afraid of the water'.",
+      "ru": "Они опускали лицо в воду (water), чтобы тренировать дыхание. 1-й абзац: «afraid of the water»."
+     },
+     "hint": {
+      "en": "Paragraph 3: they are standing in a pool. Where do they put their faces? The word is in the first paragraph.",
+      "uz": "3-xatboshi: ular basseynda turibdi. Yuzlarini qayerga botirishadi? So‘z 1-xatboshida bor.",
+      "ru": "Абзац 3: они стоят в бассейне. Куда они опускают лицо? Слово есть в первом абзаце."
+     }
+    },
+    {
+     "number": 3,
+     "task_type": "gap_fill_open",
+     "accepted": [
+      "proud"
+     ],
+     "rule": "ONE WORD",
+     "explanation": {
+      "en": "'proud of myself'. The last paragraph uses it: 'she is proud of me'.",
+      "uz": "'proud of myself' – o‘zimdan faxrlandim. Oxirgi xatboshida: 'she is proud of me'.",
+      "ru": "«proud of myself» – гордился собой. В последнем абзаце: «she is proud of me»."
+     },
+     "hint": {
+      "en": "Paragraph 4: you need an adjective that goes with 'of myself'. Look at what the mother says in the last paragraph.",
+      "uz": "4-xatboshi: 'of myself' bilan keladigan sifat kerak. Oxirgi xatboshida onasi nima deganiga qarang.",
+      "ru": "Абзац 4: нужно прилагательное, которое сочетается с «of myself». Посмотрите, что говорит мама в последнем абзаце."
+     }
+    },
+    {
+     "number": 4,
+     "task_type": "gap_fill_open",
+     "accepted": [
+      "late"
+     ],
+     "rule": "ONE WORD",
+     "explanation": {
+      "en": "'It is never too late to learn.' The last paragraph: 'usually late in the evening'.",
+      "uz": "'Hech qachon kech emas' – never too late. Oxirgi xatboshida: 'usually late in the evening'.",
+      "ru": "«Никогда не поздно» – never too late. В последнем абзаце: «usually late in the evening»."
+     },
+     "hint": {
+      "en": "Paragraph 4: a common expression – it is never too … to learn. The same word describes the time she goes to the pool.",
+      "uz": "4-xatboshi: mashhur ibora – it is never too … to learn. Xuddi shu so‘z u basseynga boradigan vaqtni tasvirlaydi.",
+      "ru": "Абзац 4: известное выражение – it is never too … to learn. Это же слово описывает время, когда она ходит в бассейн."
+     }
+    },
+    {
+     "number": 5,
+     "task_type": "gap_fill_open",
+     "accepted": [
+      "teach"
+     ],
+     "rule": "ONE WORD",
+     "explanation": {
+      "en": "'start to teach someone to swim'. Paragraph 2: 'the first thing she has to teach adults'.",
+      "uz": "'kimgadir suzishni o‘rgatish' – teach. 2-xatboshi: 'the first thing she has to teach adults'.",
+      "ru": "«начать учить кого-то плавать» – teach. 2-й абзац: «the first thing she has to teach adults»."
+     },
+     "hint": {
+      "en": "Paragraph 5: now she helps her nephew learn. You need a verb – Madina uses the same verb in paragraph 2.",
+      "uz": "5-xatboshi: endi u jiyaniga o‘rganishga yordam beradi. Fe’l kerak – Madina 2-xatboshida xuddi shu fe’lni ishlatadi.",
+      "ru": "Абзац 5: теперь она помогает племяннику учиться. Нужен глагол – Мадина использует его в абзаце 2."
+     }
+    },
+    {
+     "number": 6,
+     "task_type": "gap_fill_open",
+     "accepted": [
+      "ask"
+     ],
+     "rule": "ONE WORD",
+     "explanation": {
+      "en": "'ask her to come with me'. Paragraph 1: 'too embarrassed to ask anyone for help'.",
+      "uz": "'undan men bilan borishni so‘rash' – ask. 1-xatboshi: 'too embarrassed to ask anyone for help'.",
+      "ru": "«попросить её пойти со мной» – ask. 1-й абзац: «too embarrassed to ask anyone for help»."
+     },
+     "hint": {
+      "en": "Last sentence: you need a verb before 'her to come with me'. Paragraph 1 uses it with 'for help'.",
+      "uz": "Oxirgi gap: 'her to come with me' dan oldin fe’l kerak. 1-xatboshida u 'for help' bilan ishlatilgan.",
+      "ru": "Последнее предложение: перед «her to come with me» нужен глагол. В абзаце 1 он стоит с «for help»."
+     }
+    }
+   ]
+  },
+  {
+   "slug": "r2-apps-for-learners",
+   "exam_part": "R2",
+   "level": "B1",
+   "title": "Apps for English learners",
+   "instructions": {
+    "en": "Read the texts 7–14 and the statements A–J. Decide which text matches the situation described in the statements. Each statement can be used ONCE only. There are TWO extra statements which you do not need to use."
+   },
+   "stimulus": {
+    "texts": [
+     {
+      "number": 7,
+      "title": "WordStack",
+      "body": "Learn new words with flashcards that come back just before you forget them. Download your word lists once and study anywhere – the app works without an internet connection."
+     },
+     {
+      "number": 8,
+      "title": "TalkBuddy",
+      "body": "Book a 30-minute video call with a native speaker from the UK, the USA or Australia. Choose a topic, talk, and pay only for the lessons you take."
+     },
+     {
+      "number": 9,
+      "title": "Grammar Gym",
+      "body": "One short grammar quiz every day – it takes about five minutes. Keep your streak going and watch your level rise week by week."
+     },
+     {
+      "number": 10,
+      "title": "NewsEasy",
+      "body": "Real news stories from around the world, rewritten in simple English at three levels. Every article also has an audio version read by a professional."
+     },
+     {
+      "number": 11,
+      "title": "Pronounce It",
+      "body": "Say a word or sentence into your phone. The app compares your voice with a model speaker and shows you exactly which sounds you need to improve."
+     },
+     {
+      "number": 12,
+      "title": "StoryTime",
+      "body": "Colourful interactive stories with games and songs, made for children aged 7 to 12 who are starting to learn English."
+     },
+     {
+      "number": 13,
+      "title": "ExamPrep Pro",
+      "body": "Full practice tests with a timer and detailed explanations. A monthly subscription is needed, but you can use every feature free for the first seven days."
+     },
+     {
+      "number": 14,
+      "title": "Penfriend",
+      "body": "Write letters to learners in other countries. Before your letter is sent, a volunteer teacher corrects your mistakes and explains them."
+     }
+    ],
+    "optionsTitle": "Statements",
+    "options": [
+     {
+      "key": "A",
+      "text": "You often study in places where there is no internet."
+     },
+     {
+      "key": "B",
+      "text": "You want someone to correct your written English."
+     },
+     {
+      "key": "C",
+      "text": "You can only study for a few minutes each day."
+     },
+     {
+      "key": "D",
+      "text": "You want to try the app completely before paying for it."
+     },
+     {
+      "key": "E",
+      "text": "You want feedback on how you say words."
+     },
+     {
+      "key": "F",
+      "text": "You want to practise conversation with people from English-speaking countries."
+     },
+     {
+      "key": "G",
+      "text": "You are looking for something for a younger brother or sister."
+     },
+     {
+      "key": "H",
+      "text": "You want to learn about world events at your level."
+     },
+     {
+      "key": "I",
+      "text": "You want to learn several languages in one app."
+     },
+     {
+      "key": "J",
+      "text": "You want to learn English through films and TV series."
+     }
+    ]
+   },
+   "items": [
+    {
+     "number": 7,
+     "task_type": "matching_with_extras",
+     "correct": "A",
+     "stem": "Text 7",
+     "explanation": {
+      "en": "'The app works without an internet connection.'",
+      "uz": "'Ilova internetsiz ishlaydi.'",
+      "ru": "«Приложение работает без интернета»."
+     },
+     "hint": {
+      "en": "Text 7: read the last sentence – what does the app not need?",
+      "uz": "7-matn: oxirgi gapni o‘qing – ilovaga nima kerak emas?",
+      "ru": "Текст 7: прочитайте последнее предложение – что не нужно приложению?"
+     }
+    },
+    {
+     "number": 8,
+     "task_type": "matching_with_extras",
+     "correct": "F",
+     "stem": "Text 8",
+     "explanation": {
+      "en": "Video calls with native speakers from the UK, the USA or Australia.",
+      "uz": "Buyuk Britaniya, AQSh yoki Avstraliyadagi ona tili egalari bilan video qo‘ng‘iroq.",
+      "ru": "Видеозвонки с носителями языка из Великобритании, США или Австралии."
+     },
+     "hint": {
+      "en": "Text 8: who do you talk to, and where are they from?",
+      "uz": "8-matn: kim bilan gaplashasiz va ular qayerdan?",
+      "ru": "Текст 8: с кем вы разговариваете и откуда эти люди?"
+     }
+    },
+    {
+     "number": 9,
+     "task_type": "matching_with_extras",
+     "correct": "C",
+     "stem": "Text 9",
+     "explanation": {
+      "en": "One quiz a day that 'takes about five minutes'.",
+      "uz": "Kuniga bitta test – 'taxminan besh daqiqa'.",
+      "ru": "Один тест в день – «около пяти минут»."
+     },
+     "hint": {
+      "en": "Text 9: how long does one quiz take?",
+      "uz": "9-matn: bitta test qancha vaqt oladi?",
+      "ru": "Текст 9: сколько времени занимает один тест?"
+     }
+    },
+    {
+     "number": 10,
+     "task_type": "matching_with_extras",
+     "correct": "H",
+     "stem": "Text 10",
+     "explanation": {
+      "en": "Real news stories rewritten in simple English at three levels.",
+      "uz": "Haqiqiy yangiliklar oddiy ingliz tilida, uch darajada.",
+      "ru": "Настоящие новости простым английским на трёх уровнях."
+     },
+     "hint": {
+      "en": "Text 10: what kind of stories are they, and how are they changed?",
+      "uz": "10-matn: bu qanday hikoyalar va ular qanday o‘zgartirilgan?",
+      "ru": "Текст 10: что это за истории и как они изменены?"
+     }
+    },
+    {
+     "number": 11,
+     "task_type": "matching_with_extras",
+     "correct": "E",
+     "stem": "Text 11",
+     "explanation": {
+      "en": "It compares your voice with a model and shows which sounds to improve.",
+      "uz": "Ovozingizni namuna bilan solishtirib, qaysi tovushlarni yaxshilash kerakligini ko‘rsatadi.",
+      "ru": "Сравнивает ваш голос с образцом и показывает, какие звуки улучшить."
+     },
+     "hint": {
+      "en": "Text 11: what do you do with your phone, and what does the app show you?",
+      "uz": "11-matn: telefon bilan nima qilasiz va ilova sizga nimani ko‘rsatadi?",
+      "ru": "Текст 11: что вы делаете с телефоном и что показывает приложение?"
+     }
+    },
+    {
+     "number": 12,
+     "task_type": "matching_with_extras",
+     "correct": "G",
+     "stem": "Text 12",
+     "explanation": {
+      "en": "Made 'for children aged 7 to 12'.",
+      "uz": "'7–12 yoshli bolalar uchun' yaratilgan.",
+      "ru": "Сделано «для детей 7–12 лет»."
+     },
+     "hint": {
+      "en": "Text 12: who is this app made for?",
+      "uz": "12-matn: bu ilova kimlar uchun yaratilgan?",
+      "ru": "Текст 12: для кого сделано это приложение?"
+     }
+    },
+    {
+     "number": 13,
+     "task_type": "matching_with_extras",
+     "correct": "D",
+     "stem": "Text 13",
+     "explanation": {
+      "en": "'You can use every feature free for the first seven days.'",
+      "uz": "'Birinchi yetti kun barcha imkoniyatlardan bepul foydalanasiz.'",
+      "ru": "«Первые семь дней все функции бесплатны»."
+     },
+     "hint": {
+      "en": "Text 13: read the second sentence – what happens in the first week?",
+      "uz": "13-matn: ikkinchi gapni o‘qing – birinchi haftada nima bo‘ladi?",
+      "ru": "Текст 13: прочитайте второе предложение – что происходит в первую неделю?"
+     }
+    },
+    {
+     "number": 14,
+     "task_type": "matching_with_extras",
+     "correct": "B",
+     "stem": "Text 14",
+     "explanation": {
+      "en": "A volunteer teacher corrects your letters and explains the mistakes.",
+      "uz": "Ko‘ngilli o‘qituvchi xatlaringizni tuzatadi va xatolarni tushuntiradi.",
+      "ru": "Учитель-волонтёр исправляет ваши письма и объясняет ошибки."
+     },
+     "hint": {
+      "en": "Text 14: what happens to your letter before it is sent?",
+      "uz": "14-matn: xatingiz yuborilishidan oldin unga nima bo‘ladi?",
+      "ru": "Текст 14: что происходит с вашим письмом перед отправкой?"
+     }
+    }
+   ]
+  },
+  {
+   "slug": "r3-why-we-put-things-off",
+   "exam_part": "R3",
+   "level": "B2",
+   "title": "Why we put things off",
+   "instructions": {
+    "en": "Read the text and choose the correct heading for each paragraph from the list of headings below. There are more headings than paragraphs, so you will not use all of them. You cannot use any heading more than once."
+   },
+   "stimulus": {
+    "title": "Why we put things off",
+    "paragraphs": [
+     {
+      "label": "I",
+      "text": "Almost everyone puts things off sometimes: the essay that is due tomorrow, the phone call we do not want to make, the room that needs cleaning. Surveys suggest that around one adult in five does it so often that it causes real problems, and among university students the figure is much higher."
+     },
+     {
+      "label": "II",
+      "text": "For a long time, people saw procrastination as a sign of laziness or poor time management. Psychologists now believe that it has more to do with emotions. We delay a task not because we have no time, but because the task makes us feel bad – bored, anxious or afraid of failing – and avoiding it makes the bad feeling go away, at least for a while."
+     },
+     {
+      "label": "III",
+      "text": "Our brains are also designed to prefer rewards that come quickly. The good feeling of finishing an essay is weeks away; the pleasure of checking a phone is immediate. When we have to choose between the two, the present usually wins, even when we know that the future will make us pay for it."
+     },
+     {
+      "label": "IV",
+      "text": "And pay we do. Studies of students have found that those who regularly delay work get lower marks, feel more stressed and even sleep worse and catch more colds towards the end of term. The short break from discomfort is followed by a much bigger period of discomfort later."
+     },
+     {
+      "label": "V",
+      "text": "One of the most effective strategies is surprisingly simple: make the first step so small that it is hard to say no. Instead of 'write the essay', the goal becomes 'open the document and write one sentence'. Once people have started, they usually continue, because starting is the hardest part."
+     },
+     {
+      "label": "VI",
+      "text": "Finally, researchers recommend being kind to yourself. In one study, students who forgave themselves for putting off revision before one exam delayed less before the next one. Criticising ourselves, it seems, only adds to the bad feelings that made us procrastinate in the first place."
+     }
+    ],
+    "optionsTitle": "List of headings",
+    "options": [
+     {
+      "key": "A",
+      "text": "Why now beats later"
+     },
+     {
+      "key": "B",
+      "text": "A very common habit"
+     },
+     {
+      "key": "C",
+      "text": "Technology will solve the problem"
+     },
+     {
+      "key": "D",
+      "text": "Starting small"
+     },
+     {
+      "key": "E",
+      "text": "A problem of feelings, not time"
+     },
+     {
+      "key": "F",
+      "text": "Famous people who never delayed"
+     },
+     {
+      "key": "G",
+      "text": "Forgive and move on"
+     },
+     {
+      "key": "H",
+      "text": "The price we pay"
+     }
+    ]
+   },
+   "items": [
+    {
+     "number": 15,
+     "task_type": "matching_with_extras",
+     "correct": "B",
+     "stem": "Paragraph I",
+     "explanation": {
+      "en": "Almost everyone does it; one adult in five does it often.",
+      "uz": "Deyarli hamma shunday qiladi; har besh kattadan biri tez-tez.",
+      "ru": "Почти все так делают; каждый пятый взрослый – часто."
+     },
+     "hint": {
+      "en": "Paragraph I: how many people put things off, and how often?",
+      "uz": "I xatboshi: qancha odam ishni ortga suradi va qanchalik tez-tez?",
+      "ru": "Абзац I: сколько людей откладывают дела и как часто?"
+     }
+    },
+    {
+     "number": 16,
+     "task_type": "matching_with_extras",
+     "correct": "E",
+     "stem": "Paragraph II",
+     "explanation": {
+      "en": "It is not laziness but emotions: we avoid tasks that make us feel bad.",
+      "uz": "Bu dangasalik emas, his-tuyg‘u: yomon his uyg‘otadigan ishdan qochamiz.",
+      "ru": "Дело не в лени, а в эмоциях: мы избегаем задач, вызывающих плохие чувства."
+     },
+     "hint": {
+      "en": "Paragraph II: what did people believe before, and what do psychologists think now?",
+      "uz": "II xatboshi: oldin odamlar nimaga ishonishgan va hozir psixologlar nima deb o‘ylaydi?",
+      "ru": "Абзац II: что думали раньше и что считают психологи сейчас?"
+     }
+    },
+    {
+     "number": 17,
+     "task_type": "matching_with_extras",
+     "correct": "A",
+     "stem": "Paragraph III",
+     "explanation": {
+      "en": "The brain prefers quick rewards: 'the present usually wins'.",
+      "uz": "Miya tez mukofotni afzal ko‘radi: 'hozirgi zamon odatda yutadi'.",
+      "ru": "Мозг предпочитает быстрые награды: «настоящее обычно побеждает»."
+     },
+     "hint": {
+      "en": "Paragraph III compares a reward weeks away with one that comes immediately. Which one wins?",
+      "uz": "III xatboshi bir necha hafta keyingi mukofotni darhol keladigan mukofot bilan solishtiradi. Qaysi biri yutadi?",
+      "ru": "Абзац III сравнивает награду через несколько недель с немедленной. Какая побеждает?"
+     }
+    },
+    {
+     "number": 18,
+     "task_type": "matching_with_extras",
+     "correct": "H",
+     "stem": "Paragraph IV",
+     "explanation": {
+      "en": "Lower marks, stress, poor sleep, more colds – the cost of delaying.",
+      "uz": "Past baholar, stress, yomon uyqu, ko‘proq shamollash – kechiktirish narxi.",
+      "ru": "Низкие оценки, стресс, плохой сон, простуды – цена откладывания."
+     },
+     "hint": {
+      "en": "Paragraph IV begins 'And pay we do'. What happens to students who delay?",
+      "uz": "IV xatboshi 'And pay we do' bilan boshlanadi. Kechiktiradigan talabalarga nima bo‘ladi?",
+      "ru": "Абзац IV начинается с «And pay we do». Что происходит со студентами, которые откладывают?"
+     }
+    },
+    {
+     "number": 19,
+     "task_type": "matching_with_extras",
+     "correct": "D",
+     "stem": "Paragraph V",
+     "explanation": {
+      "en": "Make the first step tiny: 'open the document and write one sentence'.",
+      "uz": "Birinchi qadamni juda kichik qiling: 'hujjatni ochib, bitta gap yozing'.",
+      "ru": "Сделайте первый шаг крошечным: «откройте документ и напишите одно предложение»."
+     },
+     "hint": {
+      "en": "Paragraph V: how big should the first step be?",
+      "uz": "V xatboshi: birinchi qadam qanchalik katta bo‘lishi kerak?",
+      "ru": "Абзац V: каким должен быть первый шаг?"
+     }
+    },
+    {
+     "number": 20,
+     "task_type": "matching_with_extras",
+     "correct": "G",
+     "stem": "Paragraph VI",
+     "explanation": {
+      "en": "Students who forgave themselves delayed less next time.",
+      "uz": "O‘zini kechirgan talabalar keyingi safar kamroq kechiktirgan.",
+      "ru": "Студенты, простившие себя, в следующий раз откладывали меньше."
+     },
+     "hint": {
+      "en": "Paragraph VI: what did the students in the study do, and what happened before the next exam?",
+      "uz": "VI xatboshi: tadqiqotdagi talabalar nima qilgan va keyingi imtihon oldidan nima bo‘lgan?",
+      "ru": "Абзац VI: что сделали студенты в исследовании и что было перед следующим экзаменом?"
+     }
+    }
+   ]
+  },
+  {
+   "slug": "r4-mountain-rescue",
+   "exam_part": "R4",
+   "level": "B2",
+   "title": "Weekends on the mountain",
+   "instructions": {
+    "en": "Read the following text for questions 21–29."
+   },
+   "stimulus": {
+    "title": "Weekends on the mountain",
+    "passage": "On weekdays, Bekzod Rakhimov designs heating systems for an engineering company in Tashkent. At weekends, he swaps his laptop for a rucksack full of ropes and bandages and drives to the Chimgan mountains, where he is one of around thirty volunteers in a mountain rescue team.\n\nHis reason for joining is personal. At nineteen, he twisted his ankle badly on a trail above Beldersay and could not walk. Four members of the team carried him down the mountain on a stretcher – a journey that took three hours. 'They didn't know me, and they didn't ask for anything,' he says. 'I decided that one day I would do the same for someone else.'\n\nBecoming a volunteer is not easy. New members spend six months learning first aid, navigation and rope work, and everyone, however experienced, must pass a fitness test once a year. 'If you can't carry a stretcher up a steep slope, you're a danger to the team,' Bekzod explains.\n\nMost calls come in spring and summer, when the number of hikers rises. Very few involve experienced climbers. Far more often, the team is called out to help people who have started walking too late in the day, without enough water, or in ordinary trainers. 'The mountains look close and friendly from the road,' says Bekzod. 'They're not.'\n\nThe night he remembers best was in winter. A teenager had gone missing after a family picnic, and the team searched in the snow for hours before finding him at four in the morning, cold and frightened but alive. None of the volunteers is paid; they use their own cars and pay for their own fuel. Bekzod says that the boy's mother's face that morning was payment enough.\n\nHis advice to hikers is simple: tell someone where you are going, check the weather, and be ready to change your plans. 'Turning back is not a failure,' he says. 'The mountain will still be there next week.'",
+    "sections": [
+     {
+      "from": 21,
+      "to": 24,
+      "instructions": "For questions 21–24, choose the correct answer A, B, C or D."
+     },
+     {
+      "from": 25,
+      "to": 29,
+      "instructions": "For questions 25–29, decide if the following statements agree with the information given in the text."
+     }
+    ]
+   },
+   "items": [
+    {
+     "number": 21,
+     "task_type": "mcq",
+     "correct": "C",
+     "stem": "Why did Bekzod become a volunteer?",
+     "options": [
+      {
+       "key": "A",
+       "text": "The team offered him a good salary."
+      },
+      {
+       "key": "B",
+       "text": "A friend from work asked him to join."
+      },
+      {
+       "key": "C",
+       "text": "He wanted to repay the help he had once received."
+      },
+      {
+       "key": "D",
+       "text": "His engineering job required it."
+      }
+     ],
+     "explanation": {
+      "en": "Volunteers once carried him down; he 'decided that one day I would do the same for someone else'.",
+      "uz": "Ko‘ngillilar bir paytlar uni pastga olib tushgan; u 'bir kun men ham boshqaga shunday qilaman' deb qaror qilgan.",
+      "ru": "Когда-то волонтёры несли его вниз; он «решил, что когда-нибудь сделает то же для другого»."
+     },
+     "hint": {
+      "en": "Paragraph 2: what happened to him at nineteen, and what did he decide afterwards?",
+      "uz": "2-xatboshi: o‘n to‘qqiz yoshida unga nima bo‘lgan va keyin u nima qaror qilgan?",
+      "ru": "Абзац 2: что случилось с ним в девятнадцать лет и что он решил потом?"
+     }
+    },
+    {
+     "number": 22,
+     "task_type": "mcq",
+     "correct": "B",
+     "stem": "What does the text say about the team's training?",
+     "options": [
+      {
+       "key": "A",
+       "text": "It takes one weekend."
+      },
+      {
+       "key": "B",
+       "text": "Members' fitness is checked every year."
+      },
+      {
+       "key": "C",
+       "text": "Only engineers can take part."
+      },
+      {
+       "key": "D",
+       "text": "It happens only in winter."
+      }
+     ],
+     "explanation": {
+      "en": "'Everyone… must pass a fitness test once a year.'",
+      "uz": "'Har kim… yiliga bir marta jismoniy tayyorgarlik sinovidan o‘tishi kerak.'",
+      "ru": "«Каждый… должен раз в год сдавать тест на физическую форму»."
+     },
+     "hint": {
+      "en": "Paragraph 3: how long does training take, and what must everyone do once a year?",
+      "uz": "3-xatboshi: tayyorgarlik qancha davom etadi va har kim yiliga bir marta nima qilishi kerak?",
+      "ru": "Абзац 3: сколько длится обучение и что каждый должен делать раз в год?"
+     }
+    },
+    {
+     "number": 23,
+     "task_type": "mcq",
+     "correct": "D",
+     "stem": "According to Bekzod, most people the team helps",
+     "options": [
+      {
+       "key": "A",
+       "text": "are experienced climbers."
+      },
+      {
+       "key": "B",
+       "text": "are tourists from abroad."
+      },
+      {
+       "key": "C",
+       "text": "have been hurt by animals."
+      },
+      {
+       "key": "D",
+       "text": "are not properly prepared."
+      }
+     ],
+     "explanation": {
+      "en": "They start too late, without enough water, or in ordinary trainers.",
+      "uz": "Ular juda kech, yetarli suvsiz yoki oddiy krossovkada yo‘lga chiqishadi.",
+      "ru": "Они выходят слишком поздно, без воды или в обычных кроссовках."
+     },
+     "hint": {
+      "en": "Paragraph 4: what do the people who need help usually forget or do wrong?",
+      "uz": "4-xatboshi: yordamga muhtoj odamlar odatda nimani unutadi yoki noto‘g‘ri qiladi?",
+      "ru": "Абзац 4: что обычно забывают или делают неправильно люди, которым нужна помощь?"
+     }
+    },
+    {
+     "number": 24,
+     "task_type": "mcq",
+     "correct": "A",
+     "stem": "What is the main idea of Bekzod's advice?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Be ready to change your plans."
+      },
+      {
+       "key": "B",
+       "text": "Never go hiking alone."
+      },
+      {
+       "key": "C",
+       "text": "Only walk in summer."
+      },
+      {
+       "key": "D",
+       "text": "Always take a stretcher."
+      }
+     ],
+     "explanation": {
+      "en": "'Be ready to change your plans… Turning back is not a failure.'",
+      "uz": "'Rejangizni o‘zgartirishga tayyor bo‘ling… Ortga qaytish – mag‘lubiyat emas.'",
+      "ru": "«Будьте готовы изменить планы… Повернуть назад – не поражение»."
+     },
+     "hint": {
+      "en": "Last paragraph: read his three pieces of advice and what he says about turning back.",
+      "uz": "Oxirgi xatboshi: uning uchta maslahatini va ortga qaytish haqida nima deganini o‘qing.",
+      "ru": "Последний абзац: прочитайте три его совета и что он говорит о том, чтобы повернуть назад."
+     }
+    },
+    {
+     "number": 25,
+     "task_type": "tfni",
+     "correct": "B",
+     "stem": "Bekzod works full-time as a mountain rescuer.",
+     "explanation": {
+      "en": "False: he is an engineer on weekdays and a volunteer at weekends.",
+      "uz": "Noto‘g‘ri: u ish kunlari muhandis, dam olish kunlari ko‘ngilli.",
+      "ru": "Неверно: по будням он инженер, по выходным – волонтёр."
+     },
+     "hint": {
+      "en": "Paragraph 1: what does he do on weekdays?",
+      "uz": "1-xatboshi: u ish kunlari nima qiladi?",
+      "ru": "Абзац 1: чем он занимается по будням?"
+     }
+    },
+    {
+     "number": 26,
+     "task_type": "tfni",
+     "correct": "A",
+     "stem": "It took three hours to carry Bekzod down the mountain.",
+     "explanation": {
+      "en": "True: 'a journey that took three hours'.",
+      "uz": "To‘g‘ri: 'uch soat davom etgan yo‘l'.",
+      "ru": "Верно: «путь, который занял три часа»."
+     },
+     "hint": {
+      "en": "Paragraph 2: find the sentence about the stretcher.",
+      "uz": "2-xatboshi: zambil haqidagi gapni toping.",
+      "ru": "Абзац 2: найдите предложение про носилки."
+     }
+    },
+    {
+     "number": 27,
+     "task_type": "tfni",
+     "correct": "B",
+     "stem": "The team receives most of its calls in winter.",
+     "explanation": {
+      "en": "False: 'Most calls come in spring and summer.'",
+      "uz": "Noto‘g‘ri: 'Ko‘pchilik chaqiruvlar bahor va yozda keladi.'",
+      "ru": "Неверно: «Больше всего вызовов весной и летом»."
+     },
+     "hint": {
+      "en": "Paragraph 4, first sentence: when do most calls come?",
+      "uz": "4-xatboshi, birinchi gap: ko‘pchilik chaqiruvlar qachon keladi?",
+      "ru": "Абзац 4, первое предложение: когда приходит больше всего вызовов?"
+     }
+    },
+    {
+     "number": 28,
+     "task_type": "tfni",
+     "correct": "C",
+     "stem": "The teenager had been missing for two days.",
+     "explanation": {
+      "en": "No information: the text says he was found at four in the morning, but not how long he had been missing.",
+      "uz": "Ma’lumot yo‘q: u ertalab soat to‘rtda topilgani aytilgan, lekin qancha vaqt yo‘qolgani aytilmagan.",
+      "ru": "Нет информации: сказано, что его нашли в четыре утра, но не сколько он отсутствовал."
+     },
+     "hint": {
+      "en": "Paragraph 5: what exactly does the text say about time? Does it say how long he was missing?",
+      "uz": "5-xatboshi: matn vaqt haqida aynan nima deydi? Qancha vaqt yo‘qolgani aytilganmi?",
+      "ru": "Абзац 5: что именно сказано о времени? Сказано ли, сколько он отсутствовал?"
+     }
+    },
+    {
+     "number": 29,
+     "task_type": "tfni",
+     "correct": "A",
+     "stem": "The volunteers pay for their own fuel.",
+     "explanation": {
+      "en": "True: 'they use their own cars and pay for their own fuel'.",
+      "uz": "To‘g‘ri: 'ular o‘z mashinalaridan foydalanadi va yoqilg‘ini o‘zlari to‘laydi'.",
+      "ru": "Верно: «ездят на своих машинах и сами платят за топливо»."
+     },
+     "hint": {
+      "en": "Paragraph 5: read the sentence that begins 'None of the volunteers…'.",
+      "uz": "5-xatboshi: 'None of the volunteers…' bilan boshlanadigan gapni o‘qing.",
+      "ru": "Абзац 5: прочитайте предложение, которое начинается с «None of the volunteers…»."
+     }
+    }
+   ]
+  },
+  {
+   "slug": "r5-in-praise-of-boredom",
+   "exam_part": "R5",
+   "level": "C1",
+   "title": "In praise of boredom",
+   "instructions": {
+    "en": "Read the following text for questions 30–35."
+   },
+   "stimulus": {
+    "title": "In praise of boredom",
+    "passage": "For most of history, boredom has had a bad reputation. Moralists described it as a sign of a lazy mind, and parents treated it as a problem to be solved as quickly as possible. Today, with a smartphone in almost every pocket, many of us are hardly ever bored at all – and research suggests that we will go to remarkable lengths to keep it that way. In one well-known experiment, a large number of participants chose to give themselves a mild electric shock rather than sit alone with their thoughts for just fifteen minutes.\n\nYet a growing number of psychologists argue that boredom deserves a better press. They describe it as a signal, much like hunger or pain: an unpleasant feeling whose purpose is to tell us that our current activity is not meeting our needs. Just as hunger pushes us to look for food, boredom pushes us to look for something more meaningful, challenging or interesting to do.\n\nThere is also evidence that boredom can feed creativity. In one study, participants who first spent a quarter of an hour on a deliberately dull task – copying numbers from a telephone directory – were then asked to think of as many uses as possible for a pair of plastic cups. They produced more ideas, and more original ones, than a group who had skipped the dull task. The researchers suggested that boredom had encouraged the participants' minds to wander, and that wandering minds make unexpected connections.\n\nThis does not mean that all boredom is good. People who are bored for long periods, especially those who feel trapped in their situation, are more likely to take risks, eat unhealthily or feel low. The crucial difference, researchers believe, may lie in what we do with the feeling. Boredom that we escape immediately by reaching for a screen teaches us nothing; boredom that we tolerate long enough for the mind to drift can lead somewhere new.\n\nFor parents and teachers, the implication is not that children should be deliberately bored, but that not every minute needs to be filled. A little unstructured time – without lessons, clubs or devices – may be one of the more valuable things we can offer them.",
+    "sections": [
+     {
+      "from": 30,
+      "to": 33,
+      "instructions": "For questions 30–33, fill in the missing information in the numbered spaces. Write no more than ONE WORD and/or A NUMBER for each question."
+     },
+     {
+      "from": 34,
+      "to": 35,
+      "instructions": "For questions 34–35, choose the correct answer A, B, C or D."
+     }
+    ]
+   },
+   "items": [
+    {
+     "number": 30,
+     "task_type": "gap_fill_open",
+     "accepted": [
+      "15",
+      "fifteen"
+     ],
+     "rule": "ONE WORD and/or A NUMBER",
+     "explanation": {
+      "en": "Participants preferred a mild shock to sitting alone 'for just fifteen minutes'.",
+      "uz": "Ishtirokchilar 'atigi o‘n besh daqiqa' yolg‘iz o‘tirishdan ko‘ra yengil tok urishini afzal ko‘rgan.",
+      "ru": "Участники предпочли слабый удар током, чем сидеть одним «всего пятнадцать минут»."
+     },
+     "stem": "In one experiment, many people preferred a mild electric shock to sitting alone with their thoughts for (30) ________ minutes.",
+     "hint": {
+      "en": "Paragraph 1, last sentence: how long were people asked to sit alone?",
+      "uz": "1-xatboshi, oxirgi gap: odamlardan qancha vaqt yolg‘iz o‘tirish so‘ralgan?",
+      "ru": "Абзац 1, последнее предложение: сколько времени людей просили посидеть одним?"
+     }
+    },
+    {
+     "number": 31,
+     "task_type": "gap_fill_open",
+     "accepted": [
+      "signal"
+     ],
+     "rule": "ONE WORD and/or A NUMBER",
+     "explanation": {
+      "en": "Psychologists 'describe it as a signal, much like hunger or pain'.",
+      "uz": "Psixologlar uni 'ochlik yoki og‘riq kabi signal' deb ta’riflaydi.",
+      "ru": "Психологи «описывают её как сигнал, подобный голоду или боли»."
+     },
+     "stem": "Some psychologists see boredom as a (31) ________ that our current activity is not meeting our needs.",
+     "hint": {
+      "en": "Paragraph 2, second sentence: boredom is compared with hunger or pain. What do the psychologists call it?",
+      "uz": "2-xatboshi, ikkinchi gap: zerikish ochlik yoki og‘riq bilan solishtiriladi. Psixologlar uni nima deb atashadi?",
+      "ru": "Абзац 2, второе предложение: скуку сравнивают с голодом или болью. Как её называют психологи?"
+     }
+    },
+    {
+     "number": 32,
+     "task_type": "gap_fill_open",
+     "accepted": [
+      "cups"
+     ],
+     "rule": "ONE WORD and/or A NUMBER",
+     "explanation": {
+      "en": "Participants thought of uses 'for a pair of plastic cups'.",
+      "uz": "Ishtirokchilar 'bir juft plastik stakan' uchun foydalanish usullarini o‘ylashgan.",
+      "ru": "Участники придумывали применения «для пары пластиковых стаканчиков»."
+     },
+     "stem": "After a dull task, people thought of more uses for plastic (32) ________.",
+     "hint": {
+      "en": "Paragraph 3: after copying numbers, what objects did people have to think of uses for?",
+      "uz": "3-xatboshi: raqamlarni ko‘chirgandan keyin odamlar qaysi buyumlardan foydalanish usullarini o‘ylashi kerak edi?",
+      "ru": "Абзац 3: для каких предметов люди придумывали применения после переписывания номеров?"
+     }
+    },
+    {
+     "number": 33,
+     "task_type": "gap_fill_open",
+     "accepted": [
+      "wander",
+      "drift"
+     ],
+     "rule": "ONE WORD and/or A NUMBER",
+     "explanation": {
+      "en": "Boredom encourages minds 'to wander'; tolerated boredom lets the mind 'drift'.",
+      "uz": "Zerikish fikrni 'wander' – kezishga undaydi; chidalgan zerikish fikrni 'drift' qilishga imkon beradi.",
+      "ru": "Скука побуждает мысли «wander» – блуждать; выдержанная скука позволяет мыслям «drift»."
+     },
+     "stem": "Researchers think boredom may help because it allows our minds to (33) ________.",
+     "hint": {
+      "en": "Paragraph 3, last sentence, and paragraph 4, last sentence: what do the researchers say minds do when we are bored? You need a verb.",
+      "uz": "3-xatboshining va 4-xatboshining oxirgi gaplari: zerikkanda fikr nima qiladi deyiladi? Fe’l kerak.",
+      "ru": "Последние предложения абзацев 3 и 4: что, по словам исследователей, делают мысли, когда нам скучно? Нужен глагол."
+     }
+    },
+    {
+     "number": 34,
+     "task_type": "mcq",
+     "correct": "B",
+     "stem": "Why does the writer compare boredom with hunger?",
+     "options": [
+      {
+       "key": "A",
+       "text": "to show that bored people often eat too much"
+      },
+      {
+       "key": "B",
+       "text": "to suggest that boredom has a useful purpose"
+      },
+      {
+       "key": "C",
+       "text": "to prove that boredom is a physical illness"
+      },
+      {
+       "key": "D",
+       "text": "to explain why children are always hungry"
+      }
+     ],
+     "explanation": {
+      "en": "Like hunger, boredom 'pushes us to look for something more meaningful' – it has a purpose.",
+      "uz": "Ochlik kabi zerikish 'bizni mazmunliroq narsa izlashga undaydi' – uning maqsadi bor.",
+      "ru": "Как и голод, скука «подталкивает искать что-то более осмысленное» – у неё есть цель."
+     },
+     "hint": {
+      "en": "Paragraph 2: what does hunger push us to do, and what does boredom push us to do?",
+      "uz": "2-xatboshi: ochlik bizni nimaga undaydi, zerikish-chi?",
+      "ru": "Абзац 2: к чему подталкивает голод и к чему – скука?"
+     }
+    },
+    {
+     "number": 35,
+     "task_type": "mcq",
+     "correct": "D",
+     "stem": "What is the writer's main point in the final paragraph?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Children should be made to feel bored every day."
+      },
+      {
+       "key": "B",
+       "text": "Schools should offer more after-school clubs."
+      },
+      {
+       "key": "C",
+       "text": "Devices are the main cause of boredom in children."
+      },
+      {
+       "key": "D",
+       "text": "Children benefit from some time that is not planned."
+      }
+     ],
+     "explanation": {
+      "en": "'Not every minute needs to be filled'; a little unstructured time may be valuable.",
+      "uz": "'Har bir daqiqani to‘ldirish shart emas'; ozgina erkin vaqt qimmatli bo‘lishi mumkin.",
+      "ru": "«Не каждую минуту нужно заполнять»; немного свободного времени может быть ценным."
+     },
+     "hint": {
+      "en": "Last paragraph: the writer says what the implication is not, and then what it is. Focus on the second part.",
+      "uz": "Oxirgi xatboshi: muallif avval xulosa nima emasligini, keyin nima ekanini aytadi. Ikkinchi qismiga e’tibor bering.",
+      "ru": "Последний абзац: автор говорит, каким вывод не является, а затем – каков он. Сосредоточьтесь на второй части."
+     }
+    }
+   ]
+  }
+ ]
+}
